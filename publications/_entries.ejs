@@ -1,0 +1,19 @@
+```{=html}
+<div class="entries list">
+<%
+const md = s => String(s || '').replace(/\*(.+?)\*/g, '<em>$1</em>');
+for (const item of items) {
+  const ext = /^https?:/.test(item.path || '');
+  const year = String(item.year || (item.date ? new Date(item.date).getUTCFullYear() : ''));
+%>
+<div class="entry" <%= metadataAttrs(item) %>>
+  <div class="entry-year listing-date"><%= year %></div>
+  <div>
+    <p class="entry-title listing-title"><% if (ext) { %><a href="<%- item.path %>"><%= md(item.title) %></a><% } else { %><%= md(item.title) %><% } %></p>
+    <p class="entry-meta listing-author"><%= md(item.authors).replace(/Anholeto LA/g, '<strong>Anholeto LA</strong>') %></p>
+    <p class="entry-meta"><em><%= item.journal %></em><% if (item.details) { %>, <%= item.details %><% } %></p>
+  </div>
+</div>
+<% } %>
+</div>
+```

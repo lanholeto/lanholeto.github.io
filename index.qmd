@@ -1,24 +1,73 @@
 ---
-title: Dr. Luís Adriano Anholeto
-pagetitle: Dr. Luís Adriano Anholeto
-subtitle: Cellular and Molecular Biologist - Tick Biology & Control Specialist
-image: img/anholeto-profile.jpg # profile photo
-about:
-  template: jolla
-  image-shape: round
-  image-width: 12em
-  id: hero-heading
-
+pagetitle: "Luís Adriano Anholeto, tick biologist"
+description-meta: "Luís Adriano Anholeto is a cell and molecular biologist at Acadia University developing natural and biological ways to control ticks and prevent tick-borne disease."
 page-layout: full
-
-execute: 
-  freeze: false
-  echo: false
-  warning: false
+listing:
+  - id: recent-papers
+    contents: publications/publications.yml
+    template: publications/_entries.ejs
+    sort: "date desc"
+    max-items: 4
+    page-size: 100
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    field-required: [title]
 ---
 
-:::{#hero-heading .center}
-I am a researcher and educator with expertise in **cellular and molecular biology**. My research interests focus on tick biology, integrated pest management, and developing novel, more effective strategies for vector and disease control, particularly in the context of climate warming and other environmental changes.
+::::: {.hero}
+:::: {.hero-text}
+```{=html}
+<p class="hero-name" role="heading" aria-level="1">Luís Adriano Anholeto</p>
+```
 
-[Learn more about me →](/about){.about-links .subtitle}
+[Lab Manager, Canadian Tick Research & Innovation Centre, Acadia University]{.role}
+
+I am a cell and molecular biologist working on better ways to control ticks and prevent the diseases they carry. I develop plant-based repellents and acaricides, study fungi that kill ticks, and look at how ticks sense the world around them.
+
+::: {.actions}
+[Get in touch](contact/contact.qmd){.cta .solid} [See my CV](cv/cv.qmd){.cta}
 :::
+::::
+
+:::: {.hero-photo}
+![](img/luis-lab.jpg){fig-alt="Luís Anholeto in a white lab coat, standing in a laboratory beside analytical equipment."}
+::::
+:::::
+
+## What I work on
+
+:::: {.rows}
+### Natural repellents and acaricides
+
+Turning plant compounds into products that work. Our lemon eucalyptus fabric spray kept repelling blacklegged ticks for days after treatment, in the lab and in human trials.
+
+### Fungi that kill ticks
+
+When ticks collected in Nova Scotia died in our lab, we found a fungus on them. That fungus, *Clonostachys rosea*, killed about 70% of blacklegged ticks in our tests.
+
+### How ticks sense us
+
+Recording how ticks detect odours, and how repellents interfere with that detection.
+
+### Products that reach people and farms
+
+I am a co-inventor of a patented nanoemulsion against cattle ticks, developed at Embrapa in Brazil, and I work with companies on the data needed to register new repellents in Canada.
+::::
+
+[More about my research](research/research.qmd)
+
+## Recent papers
+
+::: {#recent-papers}
+:::
+
+[All publications](publications/publications.qmd)
+
+## In the news
+
+- [Lemon eucalyptus oil is an effective tick repellent as fabric spray](https://entomologytoday.org/2026/03/18/lemon-eucalyptus-oil-effective-tick-repellent-fabric-spray), *Entomology Today*, March 2026
+- [Acadia to be home to only dedicated tick-breeding facility in Canada](https://www.cbc.ca/news/canada/nova-scotia/acadia-university-canadian-tick-research-innovation-centre-9.6950462), *CBC News*, October 2025
+- [Fungus showing promise as tick killer, say Acadia researchers](https://www.cbc.ca/news/canada/nova-scotia/fungus-to-help-with-tick-control-1.7567273), *CBC News*, June 2025
+- [Tick-killing fungus research underway at N.S. university](https://www.cbc.ca/news/canada/nova-scotia/tick-killing-fungus-research-acadia-university-1.7237555), *CBC News*, June 2024
+- [Planta eclética](https://revistapesquisa.fapesp.br/planta-ecletica/), on jambu and tick control, *Pesquisa FAPESP* (in Portuguese)

@@ -1,0 +1,6 @@
+---
+title: "This page is not here"
+search: false
+---
+
+It may have moved when the site was rebuilt. Try the [home page](/index.qmd), the [publications](/publications/publications.qmd) or the [CV](/cv/cv.qmd).

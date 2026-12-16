@@ -1,8 +1,20 @@
 ---
-title: "contact"
-format: html
+title: "Contact"
+subtitle: "I would like to hear from you about jobs, collaborations, product testing, student projects, or a tick question."
+description-meta: "How to reach Luís Adriano Anholeto."
+aliases:
+  - /contact/index.html
 ---
 
-::::
-contact
-::::
+**Email:** [luis.anholeto@acadiau.ca](mailto:luis.anholeto@acadiau.ca) or [lanholeto@outlook.com](mailto:lanholeto@outlook.com)
+
+**Office:** Department of Chemistry, Acadia University, Wolfville, Nova Scotia, Canada
+
+## Find me online
+
+- [LinkedIn](https://www.linkedin.com/in/lanholeto)
+- [ORCID](https://orcid.org/0000-0001-8712-2630)
+- [Google Scholar](https://scholar.google.com/citations?user=dlkP2zUAAAAJ&hl=en)
+- [ResearchGate](https://www.researchgate.net/profile/Luis-Anholeto)
+- [Currículo Lattes](http://lattes.cnpq.br/5042405800596271) (in Portuguese)
+- [Faraone Lab, Acadia University](https://faraonelab.github.io/people/anholeto-luis/)

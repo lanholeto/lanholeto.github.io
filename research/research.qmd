@@ -1,6 +1,63 @@
 ---
-title: "research"
-format: html
+title: "Research"
+subtitle: "Ticks spread disease to people, pets and livestock, and they are becoming resistant to the chemicals used against them. I look for alternatives that work, and I study how they work."
+description-meta: "Plant-based repellents and acaricides, fungal biocontrol, tick sensory biology, and tick cells and microscopy."
+toc: true
+toc-title: "Research themes"
 ---
 
-under construction
+## Natural repellents and acaricides
+
+Plants have been defending themselves against arthropods for a very long time. I test what they make (essential oils, extracts and single molecules) against ticks, then work on formulations that keep those compounds stable and effective.
+
+- **Fabric spray.** With an industry partner, we tested a spray based on lemon eucalyptus oil. In arena tests it repelled every tick for up to three days on cotton, and in human trials repellency against blacklegged ticks stayed above 95% for up to a week. [Read the paper](https://doi.org/10.1093/jme/tjag011).
+- **Oil mixtures.** Mixing essential oils does not always help. We mapped which combinations work together against blacklegged ticks and which get in each other's way. [Read the paper](https://doi.org/10.1016/j.ttbdis.2024.102309).
+- **Jambu and spilanthol.** My PhD showed how an extract of the Amazonian herb jambu (*Acmella oleracea*) damages tick reproductive organs. At Embrapa, with chemists in Brazil, we moved on to a [synthetic derivative](https://doi.org/10.1016/j.vetpar.2024.110137) of its active molecule. This work also led to an acaricidal and repellent nanoemulsion (patent PCT/BR2023/050285, Embrapa and Unicamp).
+- **Nanotechnology.** We packaged acaricides in [zein nanoparticles](https://doi.org/10.1016/j.vetpar.2023.109918), made from a corn protein, aiming for a lower-impact way to control cattle ticks.
+
+## Fungi that kill ticks
+
+In 2023 we isolated a fungus, *Clonostachys rosea*, from dead ticks collected in Nova Scotia, and tested it on healthy ticks. After 14 days it had killed about 70% of female blacklegged ticks (*Ixodes scapularis*) and 30% of American dog ticks (*Dermacentor variabilis*).
+
+Because the fungus occurs naturally in Nova Scotia, it is a promising candidate for biological control here. There is more to learn first, including how it affects other species. The project was funded by the Canadian Lyme Disease Foundation.
+
+[Read the paper](https://doi.org/10.1016/j.ttbdis.2025.102599) or the [plain-language version](../science/clonostachys-tick-fungus/index.qmd).
+
+## How ticks sense the world
+
+Ticks find us largely by smell. Using electrophysiology, we record the response of their sensory organs to odours, then watch how they behave when given a choice.
+
+We found that DEET, lemongrass oil and two of its components stop blacklegged ticks from detecting butyric acid, an odour that attracts them. Whether the tick was infected made no significant difference to its host-seeking. Understanding this helps us design repellents on purpose rather than by trial and error.
+
+[Read the paper](https://doi.org/10.1016/j.cris.2024.100096).
+
+## Inside the tick: cells and microscopy
+
+To know how a treatment works, you have to look inside. I use histology, histochemistry, and confocal and electron microscopy to see what happens to ovaries, salivary glands, the gut and the nervous system after exposure.
+
+I also work with tick cell cultures, which let us study ticks and the microbes they carry without live animals. I contributed to two new cell lines from Brazilian ticks, [*Amblyomma sculptum*](https://doi.org/10.1016/j.ttbdis.2022.101951) and [*Rhipicephalus microplus*](https://doi.org/10.1016/j.ttbdis.2021.101770), and trained at the Tick Cell Biobank in Liverpool.
+
+## Methods
+
+**Bioassays:** immersion, repellency arena and Y-tube tests, human trials.
+**Chemistry and formulation:** HPLC, GC-MS, nanoparticle analysis, spray-drying and freeze-drying.
+**Microscopy:** histology, histochemistry, immunohistochemistry, confocal, SEM and TEM.
+**Cell and molecular biology:** tick and mammalian cell culture, DNA and RNA extraction, PCR, qPCR.
+**Data:** R, GraphPad Prism, SPSS, MedCalc, ImageJ.
+
+## Funding
+
+- **2024–2026:** Postdoctoral Fellowship. NSERC.
+- **2024–2025:** *Clonostachys rosea* as a novel tick biocontrol agent. Canadian Lyme Disease Foundation (CanLyme).
+- **2022–2023:** Nanotechnology for botanical acaricides and repellents. FAPESP 2021/10004-0.
+- **2020–2023:** Antiparasitic and antimicrobial activity of spilanthol. FAPESP 2019/20185-1.
+- **2018–2019:** Spilanthol against acaricide-resistant tick cell lines. FAPESP 2018/08166-9.
+- **2015–2019:** Acaricidal action of jambu on *Amblyomma cajennense*. FAPESP 2015/01496-5.
+- **2014–2015:** Tick salivary gland extract and tumour cell growth. FAPESP 2013/00654-0.
+
+## Collaborators
+
+- Dr. Nicoletta Faraone, Dr. Laura Ferguson and Dr. Kirk Hillier, Acadia University, Canada
+- Dr. Ana Carolina de Souza Chagas, Dr. Simone Méo Niciura and Dr. Alessandro Pelegrine Minho, Embrapa, Brazil
+- Dr. Maria Izabel Camargo-Mathias and Dr. Darci Moraes Barros-Battesti, São Paulo State University, Brazil
+- Dr. Lesley Bell-Sakyi, University of Liverpool, UK

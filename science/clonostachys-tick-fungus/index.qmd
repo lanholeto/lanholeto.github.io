@@ -1,0 +1,32 @@
+---
+title: "The fungus that was killing our ticks"
+description: "Some of the ticks we collected in Nova Scotia died in the lab. What we found on them may become a new way to control ticks."
+date: 2026-12-15
+order: 1
+---
+
+In the spring of 2023 we were collecting ticks in Nova Scotia the usual way: dragging a piece of cloth through the vegetation and picking off whatever grabbed on. Back in the lab, some of those ticks died, and some had a fungus growing on them.
+
+## Finding the culprit
+
+We isolated the fungus, grew it on its own, and identified it by its shape and its DNA. It was *Clonostachys rosea*, a common soil fungus.
+
+Finding a fungus on a dead tick does not prove that the fungus killed it. So we ran the test in reverse. We took healthy ticks reared in the lab, exposed them to the fungus's spores, and waited.
+
+After 14 days, the fungus had killed about **70% of the blacklegged ticks**, the species that carries Lyme disease here, and about **30% of the American dog ticks**. The fungus damaged their bodies too: claws and legs came off, and the outer shell lost its integrity.
+
+## Why it matters
+
+Most tick control relies on synthetic chemicals, which can harm other species, and ticks can become resistant to them. A fungus that already occurs naturally in Nova Scotia could become another tool.
+
+## What we do not know yet
+
+This was a laboratory study. We still need to learn how well the fungus works outdoors, how best to apply it, and whether it affects insects we want to keep. No single method will get rid of ticks. Several methods together could make a real difference.
+
+Until then, the best protection is still simple: use a repellent, and check your skin, clothes and shoes after being outside.
+
+::: {.note}
+**The study:** Anholeto LA, Jarvis CM, Ferguson L, Faraone N. *Ticks and Tick-borne Diseases*, 2026. [Free to read](https://doi.org/10.1016/j.ttbdis.2025.102599). Funded by the Canadian Lyme Disease Foundation.
+
+**In the news:** [CBC News, June 2025](https://www.cbc.ca/news/canada/nova-scotia/fungus-to-help-with-tick-control-1.7567273).
+:::

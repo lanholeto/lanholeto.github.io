@@ -1,1 +1,1 @@
-Sitemap: https://lanholeto.github.io/portfolio/sitemap.xml
+Sitemap: https://lanholeto.github.io/sitemap.xml

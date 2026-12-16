@@ -1,18 +1,25 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-CA" xml:lang="en-CA"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Peer-reviewed articles, book chapters and other publications by Luís Adriano Anholeto.">
 
-<title>Publications</title>
+<title>Publications – Luís Adriano Anholeto</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -35,15 +42,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f3fd2dfabce346f592c1dbc4340f4631.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-19d7fba696bffa206c3644a9c65edc9b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -56,7 +62,6 @@ ul.task-list li input[type="checkbox"] {
     "/",
     "s"
   ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -74,20 +79,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-pubs .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      valueNames: ['listing-title','listing-path','listing-date','listing-kind','listing-authors','listing-journal','listing-details','listing-doi','listing-categories','listing-project','listing-website','listing-format','listing-engines','listing-language','listing-freeze','listing-title-block-banner','listing-title-block-style','listing-sidebar','listing-page-layout','listing-date-format','listing-subtitle','listing-description-meta','listing-aliases','listing-listing','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author"],
+      searchColumns: ["listing-title","listing-path","listing-date","listing-kind","listing-authors","listing-journal","listing-details","listing-doi","listing-categories","listing-project","listing-website","listing-format","listing-engines","listing-language","listing-freeze","listing-title-block-banner","listing-title-block-style","listing-sidebar","listing-page-layout","listing-date-format","listing-subtitle","listing-description-meta","listing-aliases","listing-listing","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-pubs'] = new List('listing-pubs', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -102,7 +107,7 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -131,6 +136,16 @@ window.Quarto = {
 };
 </script>
 
+<meta property="og:title" content="Publications – Luís Adriano Anholeto">
+<meta property="og:description" content="Titles link to the paper. Use the filter to search by word or author.">
+<meta property="og:image" content="https://lanholeto.github.io/publications/img/luis-lab.jpg">
+<meta property="og:site_name" content="Luís Adriano Anholeto">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:title" content="Publications – Luís Adriano Anholeto">
+<meta name="twitter:description" content="Titles link to the paper. Use the filter to search by word or author.">
+<meta name="twitter:image" content="https://lanholeto.github.io/publications/img/luis-lab.jpg">
+<meta name="twitter:creator" content="@lanholeto">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -140,7 +155,8 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Luís A. Anholeto</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -148,11 +164,7 @@ window.Quarto = {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text"><i class="bi bi-house-door-fill"></i></span></a>
-  </li>  
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../about/about.html"> 
 <span class="menu-text">About</span></a>
@@ -166,6 +178,14 @@ window.Quarto = {
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../teaching/teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../science/science.html"> 
+<span class="menu-text">Science for everyone</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../cv/cv.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
@@ -175,35 +195,29 @@ window.Quarto = {
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools tools-wide">
-    <a href="mailto:luis.anholeto@cadiau.ca" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-envelope"></i></a>
-    <a href="https://github.com/lanholeto" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
-    <a href="https://twitter.com/lanholeto" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-twitter-x"></i></a>
-    <a href="https://www.linkedin.com/in/lanholeto" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-linkedin"></i></a>
-    <a href="https://scholar.google.com/citations?user=dlkP2zUAAAAJ&amp;hl=en" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-mortarboard-fill"></i></a>
-    <a href="https://orcid.org/0000-0001-8712-2630" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-person-circle"></i></a>
+            <div class="quarto-navbar-tools">
 </div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q29udHJvbA==">Control <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SmFtYnU=">Jambu <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TW9ycGhvbG9neQ==">Morphology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="T29jeXRlcw==">Oocytes <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGlja3M=">Ticks <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(53)</span></div><div class="category" data-category="RWR1Y2F0aW9uJTIwJTI2JTIwb3V0cmVhY2g=">Education &amp; outreach <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RnVuZ2FsJTIwYmlvY29udHJvbA==">Fungal biocontrol <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TGl2ZXN0b2NrJTIwcGFyYXNpdGVz">Livestock parasites <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=">Morphology &amp; microscopy <span class="quarto-category-count">(29)</span></div><div class="category" data-category="TmFub2Zvcm11bGF0aW9u">Nanoformulation <span class="quarto-category-count">(3)</span></div><div class="category" data-category="UGxhbnQtYmFzZWQlMjBjb250cm9s">Plant-based control <span class="quarto-category-count">(28)</span></div><div class="category" data-category="UmVwZWxsZW50cyUyMCUyNiUyMHRpY2slMjBzZW5zZXM=">Repellents &amp; tick senses <span class="quarto-category-count">(2)</span></div><div class="category" data-category="U3ludGhldGljJTIwYWNhcmljaWRlcw==">Synthetic acaricides <span class="quarto-category-count">(3)</span></div><div class="category" data-category="VGljayUyMGNlbGwlMjBsaW5lcw==">Tick cell lines <span class="quarto-category-count">(2)</span></div><div class="category" data-category="VGljayUyMHNhbGl2YSUyMCUyNiUyMHR1bW91ciUyMGNlbGxz">Tick saliva &amp; tumour cells <span class="quarto-category-count">(4)</span></div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Publications</h1>
+<p class="subtitle lead">Titles link to the paper. Use the filter to search by word or author.</p>
 </div>
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page-left">
 
     
   
@@ -215,41 +229,502 @@ window.Quarto = {
 </header>
 
 
+<p>You can also find my work on <a href="https://scholar.google.com/citations?user=dlkP2zUAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://orcid.org/0000-0001-8712-2630">ORCID</a>. If you cannot open a paper, <a href="../contact/contact.html">write to me</a> and I will gladly send you a copy.</p>
+<p><strong>Patent.</strong> Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto KM, Castro KNC, Minho AP, Brito ES, Alves TC, Rodrigues RAF, Rodrigues MVN, Santos AS. <em>Nanoemulsão acaricida e repelente</em> (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp, <a href="https://bv.fapesp.br/en/papi-nuplitec/1537/nanoemulsao-acaricida-e-repelente">PCT/BR2023/050285</a>.</p>
+<div id="listing-pubs" class="quarto-listing quarto-listing-container-custom">
+<div class="listing-actions-group">
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<div class="entries list">
 
+<div class="entry" data-index="0" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDRnVuZ2FsJTIwYmlvY29udHJvbA==" data-listing-date-sort="1791342000000">
+  <div class="entry-year listing-date">2026</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.3390/pathogens15101058">The Combined Effect of the Association of Extractives from <em>Schinus lentiscifolius</em> on the Fungus <em>Beauveria bassiana</em> Against the Tick <em>Rhipicephalus microplus</em></a></p>
+    <p class="entry-meta listing-author">Fantatto RR, Gainza YA, <strong>Anholeto LA</strong>, Castrogiovanni F, Sorrechia R, Minho AP, Chagas ACS, Pietro RCLR</p>
+    <p class="entry-meta"><em>Pathogens</em>, 15(10): 1058</p>
+  </div>
+</div>
 
+<div class="entry" data-index="1" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1780282800000">
+  <div class="entry-year listing-date">2026</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1007/s11829-026-10256-3">Histopathological alterations in the synganglion of female <em>Rhipicephalus linnaei</em> ticks treated with essential oils of <em>Egletes viscosa</em> and <em>Lippia schaueriana</em></a></p>
+    <p class="entry-meta listing-author">Pereira MC, <strong>Anholeto LA</strong>, de Abreu MR, Castro KNC, Canuto KM, de Souza ASQ, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Arthropod-Plant Interactions</em>, 20(3): 47</p>
+  </div>
+</div>
 
+<div class="entry" data-index="2" data-categories="TGl2ZXN0b2NrJTIwcGFyYXNpdGVz" data-listing-date-sort="1775012400000">
+  <div class="entry-year listing-date">2026</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.vetpar.2026.110708">Exploring new acaricidal compounds for environmental control of <em>Amblyomma sculptum</em> (Brazilian spotted fever agent): An <em>in vitro</em> and semi-field comparative study with <em>Rhipicephalus microplus</em></a></p>
+    <p class="entry-meta listing-author">Chagas ACS, Sousa GA, Kapritchkoff RTI, <strong>Anholeto LA</strong>, Santos LAL, de Castro VL, Barion-Júnior W, Minho AP</p>
+    <p class="entry-meta"><em>Veterinary Parasitology</em>, 343: 110708</p>
+  </div>
+</div>
 
-<div class="quarto-listing quarto-listing-container-table" id="listing-listing">
-<table class="quarto-listing-table table">
-<thead>
-<tr>
+<div class="entry" data-index="3" data-categories="UmVwZWxsZW50cyUyMCUyNiUyMHRpY2slMjBzZW5zZXMlMkNQbGFudC1iYXNlZCUyMGNvbnRyb2w=" data-listing-date-sort="1768881600000">
+  <div class="entry-year listing-date">2026</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1093/jme/tjag011">Repellent efficacy of a novel essential oil-based fabric spray formulation against <em>Ixodes scapularis</em> and <em>Dermacentor variabilis</em> ticks in laboratory conditions and human trials</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Jarvis CM, Delahunt J, Faraone N</p>
+    <p class="entry-meta"><em>Journal of Medical Entomology</em>, 63(1): tjag011</p>
+  </div>
+</div>
 
-<th>
-Date
-</th>
+<div class="entry" data-index="4" data-categories="RnVuZ2FsJTIwYmlvY29udHJvbA==" data-listing-date-sort="1767240000000">
+  <div class="entry-year listing-date">2026</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.ttbdis.2025.102599"><em>In vitro</em> assessment of entomopathogenic potential of <em>Clonostachys rosea</em> (Ascomycota: Hypocreales) against <em>Ixodes scapularis</em> (Acari: Ixodidae) and <em>Dermacentor variabilis</em> (Acari: Ixodidae) ticks</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Jarvis CM, Ferguson L, Faraone N</p>
+    <p class="entry-meta"><em>Ticks and Tick-borne Diseases</em>, 17(1): 102599</p>
+  </div>
+</div>
 
-<th>
-Title
-</th>
+<div class="entry" data-index="5" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTmFub2Zvcm11bGF0aW9u" data-listing-date-sort="1711940400000">
+  <div class="entry-year listing-date">2024</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.vetpar.2024.110137">Acaricidal activity of synthetic spilanthol derivative against ticks of medical and veterinary importance</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Brancaglion GA, Santos DM, Kapritchkoff RTI, Castro KNC, Canuto KM, Rodrigues RAF, Correa DS, Chagas ACS, Pastre JC</p>
+    <p class="entry-meta"><em>Veterinary Parasitology</em>, 327: 110137</p>
+  </div>
+</div>
 
-</tr>
-</thead>
-<tbody class="list">
+<div class="entry" data-index="6" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9s" data-listing-date-sort="1709265600000">
+  <div class="entry-year listing-date">2024</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.ttbdis.2024.102309"><em>In vitro</em> acaricidal activity of essential oils and their binary mixtures against <em>Ixodes scapularis</em> (Acari: Ixodidae)</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Blanchard S, Wang HV, Chagas ACS, Hillier NK, Faraone N</p>
+    <p class="entry-meta"><em>Ticks and Tick-borne Diseases</em>, 15(2): 102309</p>
+  </div>
+</div>
 
-<tr data-index="0" data-categories="Q29udHJvbCUyQ0phbWJ1JTJDTW9ycGhvbG9neSUyQ09vY3l0ZXMlMkNUaWNrcw==" data-listing-date-sort="1538967600000" data-listing-file-modified-sort="1745607014000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="268" data-listing-title-sort="Morphological alterations in the ovaries of *Amblyomma cajennense* semi-engorged ticks exposed to ethanolic extract of *Acmella oleracea*" data-listing-filename-sort="index.qmd">
-<td>
-<span class="listing-date">October 8, 2018</span>
-</td>
-<td>
-<a href="../publications/posts/1/index.html" class="title listing-title">Morphological alterations in the ovaries of <em>Amblyomma cajennense</em> semi-engorged ticks exposed to ethanolic extract of <em>Acmella oleracea</em></a>
-</td>
+<div class="entry" data-index="7" data-categories="UmVwZWxsZW50cyUyMCUyNiUyMHRpY2slMjBzZW5zZXMlMkNQbGFudC1iYXNlZCUyMGNvbnRyb2w=" data-listing-date-sort="1704081600000">
+  <div class="entry-year listing-date">2024</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.cris.2024.100096">Lemongrass essential oil and DEET inhibit attractant detection in infected and non-infected <em>Ixodes scapularis</em> ticks</a></p>
+    <p class="entry-meta listing-author">Gaudet K, <strong>Anholeto LA</strong>, Hillier NK, Faraone N</p>
+    <p class="entry-meta"><em>Current Research in Insect Science</em>, 6: 100096</p>
+  </div>
+</div>
 
-</tr>
+<div class="entry" data-index="8" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDRWR1Y2F0aW9uJTIwJTI2JTIwb3V0cmVhY2g=" data-listing-date-sort="1701403200000" data-listing-file-modified-sort="1797383965942" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
+  <div class="entry-year listing-date">2023</div>
+  <div>
+    <p class="entry-title listing-title">O uso de repelentes e acaricidas de origem natural contra carrapatos: uma abordagem One Health</p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Faraone N</p>
+    <p class="entry-meta"><em>Revista A Flora (magazine article)</em>, 3(2): 5–8</p>
+  </div>
+</div>
 
-</tbody>
-</table>
+<div class="entry" data-index="9" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1700452800000">
+  <div class="entry-year listing-date">2023</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1007/s10493-023-00867-3">Effect of <em>Tagetes minuta</em> essential oil on the central nervous system of unfed <em>Rhipicephalus sanguineus</em> <em>sensu lato</em> ‘tropical lineage’ ticks</a></p>
+    <p class="entry-meta listing-author">Cepeda DF, Ascari J, de Oliveira MS, Antonioli G, Barcellos T, <strong>Anholeto LA</strong>, Nunes PH</p>
+    <p class="entry-meta"><em>Experimental and Applied Acarology</em>, 91(4): 697–714</p>
+  </div>
+</div>
+
+<div class="entry" data-index="10" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1688180400000">
+  <div class="entry-year listing-date">2023</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.vetpar.2023.109938">Thymol and eugenol against <em>Rhipicephalus sanguineus</em> <em>sensu lato</em> engorged females: Biological, histopathological and bioinformatic analysis</a></p>
+    <p class="entry-meta listing-author">Silva IS, Vale L, Coutinho AL, Sousa LJMP, Marchesini P, Matos RS, <strong>Anholeto LA</strong>, Camargo-Mathias MI, Ferreira LL, Arruda W, Monteiro C</p>
+    <p class="entry-meta"><em>Veterinary Parasitology</em>, 319: 109938</p>
+  </div>
+</div>
+
+<div class="entry" data-index="11" data-categories="TmFub2Zvcm11bGF0aW9uJTJDUGxhbnQtYmFzZWQlMjBjb250cm9s" data-listing-date-sort="1685588400000">
+  <div class="entry-year listing-date">2023</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.vetpar.2023.109918">Acaricides containing zein nanoparticles: A tool for a lower impact control of the cattle tick <em>Rhipicephalus microplus</em></a></p>
+    <p class="entry-meta listing-author">Figueiredo A, <strong>Anholeto LA</strong>, Cola DF, Fantatto RR, Gainza YA, dos Santos IB, Viçozzi GP, Ávila DS, Fraceto LF, Chagas ACS</p>
+    <p class="entry-meta"><em>Veterinary Parasitology</em>, 318: 109918</p>
+  </div>
+</div>
+
+<div class="entry" data-index="12" data-categories="TGl2ZXN0b2NrJTIwcGFyYXNpdGVz" data-listing-date-sort="1675224000000">
+  <div class="entry-year listing-date">2023</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.ijpara.2022.12.004">Portable near-infrared spectroscopy: A rapid and accurate blood test for diagnosis of <em>Haemonchus contortus</em> infection and for targeted selective treatment of sheep</a></p>
+    <p class="entry-meta listing-author">Santos IB, Ferreira AUC, Rabelo MD, <strong>Anholeto LA</strong>, Sousa GA, Gaínza YA, Figueiredo A, Esteves SN, Chagas ACS</p>
+    <p class="entry-meta"><em>International Journal for Parasitology</em>, 53(2): 119–127</p>
+  </div>
+</div>
+
+<div class="entry" data-index="13" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1672545600000">
+  <div class="entry-year listing-date">2023</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.exppara.2022.108423">Efficacy of essential oils of <em>Egletes viscosa</em> and <em>Lippia schaueriana</em> on the reproductive biology of <em>Rhipicephalus sanguineus</em> <em>sensu lato</em> engorged females</a></p>
+    <p class="entry-meta listing-author">Pereira MC, <strong>Anholeto LA</strong>, Kasa GG, Castro KNC, Canuto KM, Souza ASQ, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Experimental Parasitology</em>, 244: 108423</p>
+  </div>
+</div>
+
+<div class="entry" data-index="14" data-categories="TGl2ZXN0b2NrJTIwcGFyYXNpdGVz" data-listing-date-sort="1672545600000">
+  <div class="entry-year listing-date">2023</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.13140/rg.2.2.28421.22249">Metodologia para avaliação da eficácia de antiparasitários na pastagem: carrapatos de interesse médico veterinário</a></p>
+    <p class="entry-meta listing-author">Minho AP, Sousa GA, Santos LAL, <strong>Anholeto LA</strong>, Chagas ACS</p>
+    <p class="entry-meta"><em>Embrapa, Comunicado Técnico 110 (technical bulletin)</em></p>
+  </div>
+</div>
+
+<div class="entry" data-index="15" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1669867200000">
+  <div class="entry-year listing-date">2022</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.35170/ss.ed.9786586283877.03">Ramnolipídios e sua ação no integumento de carrapatos <em>Rhipicephalus sanguineus</em> (Latreille, 1806)</a></p>
+    <p class="entry-meta listing-author">Oliveira PR, <strong>Anholeto LA</strong>, Souza JRL, Zerbo MAC, Contiero J, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Produção do Conhecimento em Educação, Ciência e Tecnologia</em>, pp. 42–53</p>
+  </div>
+</div>
+
+<div class="entry" data-index="16" data-categories="TmFub2Zvcm11bGF0aW9uJTJDUGxhbnQtYmFzZWQlMjBjb250cm9s" data-listing-date-sort="1662001200000">
+  <div class="entry-year listing-date">2022</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.vetpar.2022.109756">Nanoformulations with synthetic and plant-derived compounds for cattle tick control</a></p>
+    <p class="entry-meta listing-author">Figueiredo A, <strong>Anholeto LA</strong>, Cola DF, Fantatto RR, Santos IB, Gainza YA, Sousa GA, Pickett LJ, Fraceto LF, Chagas ACS</p>
+    <p class="entry-meta"><em>Veterinary Parasitology</em>, 309: 109756</p>
+  </div>
+</div>
+
+<div class="entry" data-index="17" data-categories="VGljayUyMGNlbGwlMjBsaW5lcw==" data-listing-date-sort="1656644400000">
+  <div class="entry-year listing-date">2022</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.ttbdis.2022.101951">Establishment and multiapproach characterization of <em>Amblyomma sculptum</em> (Acari: Ixodidae) cell line (ASE-14) from Brazil</a></p>
+    <p class="entry-meta listing-author">Lima-Duarte L, Castro-Santiago AC, Camargo JV, Ferretti ABSM, <strong>Anholeto LA</strong>, Pereira MC, Ikeda P, Perez CA, Sanches GS, Camargo-Mathias MI, Cabral-de-Mello DC, Machado RZ, André MR, Barros-Battesti DM</p>
+    <p class="entry-meta"><em>Ticks and Tick-borne Diseases</em>, 13(4): 101951</p>
+  </div>
+</div>
+
+<div class="entry" data-index="18" data-categories="TGl2ZXN0b2NrJTIwcGFyYXNpdGVz" data-listing-date-sort="1653706800000">
+  <div class="entry-year listing-date">2022</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1007/s00436-022-07549-w">Investigating the benefits of targeted selective treatment according to average daily weight gain against gastrointestinal nematodes in Morada Nova lambs</a></p>
+    <p class="entry-meta listing-author">dos Santos IB, <strong>Anholeto LA</strong>, de Sousa GA, da Silva Nucci A, Gainza YA, Figueiredo A, dos Santos LAL, Minho AP, Barioni-Junior W, Esteves SN, Niciura SCM, Chagas ACS</p>
+    <p class="entry-meta"><em>Parasitology Research</em>, 121(8): 2433–2444</p>
+  </div>
+</div>
+
+<div class="entry" data-index="19" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1641009600000">
+  <div class="entry-year listing-date">2022</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1002/jemt.24038">The bioactive compound carvacrol as a potential acaricide: An assessment of its effects on the integument of female <em>Rhipicephalus sanguineus</em> <em>sensu lato</em> ticks</a></p>
+    <p class="entry-meta listing-author">Lima-de-Souza JR, de Oliveira PR, <strong>Anholeto LA</strong>, Sodelli LF, Ferreira ARF, Remedio RN, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Microscopy Research and Technique</em>, 85(5): 1784–1790</p>
+  </div>
+</div>
+
+<div class="entry" data-index="20" data-categories="VGljayUyMGNlbGwlMjBsaW5lcw==" data-listing-date-sort="1630465200000">
+  <div class="entry-year listing-date">2021</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.ttbdis.2021.101770">Establishment and characterization of a cell line (RBME-6) of <em>Rhipicephalus (Boophilus) microplus</em> from Brazil</a></p>
+    <p class="entry-meta listing-author">Lima-Duarte L, Camargo JV, Castro-Santiago AC, Machado RZ, André MR, Cabral-de-Mello DC, Camargo-Mathias MI, Ikeda P, <strong>Anholeto LA</strong>, Pereira MC, da Costa AJ, Barros-Battesti DM</p>
+    <p class="entry-meta"><em>Ticks and Tick-borne Diseases</em>, 12(5): 101770</p>
+  </div>
+</div>
+
+<div class="entry" data-index="21" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1604199600000">
+  <div class="entry-year listing-date">2020</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.35170/ss.ed.9786586283297.05">Ação do extrato etanólico bruto de <em>Acmella oleracea</em> em carrapatos <em>Amblyomma cajennense</em> (Acari: Ixodidae): avaliação ultraestrutural do sistema reprodutor masculino</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Oliveira PR, Rodrigues RAF, Castro KNC, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Biodiversidade e Biotecnologia no Brasil 2</em>, pp. 71–89</p>
+  </div>
+</div>
+
+<div class="entry" data-index="22" data-categories="RWR1Y2F0aW9uJTIwJTI2JTIwb3V0cmVhY2g=" data-listing-date-sort="1584068400000">
+  <div class="entry-year listing-date">2020</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.36661/2358-0399.2020v11i1.10768">Projeto Primeiros Passos na Ciência: Rompendo barreiras sociais e estreitando laços entre a comunidade acadêmica e o Ensino Médio público</a></p>
+    <p class="entry-meta listing-author">Dorigo AS, Anjos A, Marcato ACC, Pires D, Gonçalves LR, <strong>Anholeto LA</strong>, Cholak LR, Ramalho MO, Borba RS, Ortelani MP, Mello DCC</p>
+    <p class="entry-meta"><em>Revista Brasileira de Extensão Universitária</em>, 11(1): 47–59</p>
+  </div>
+</div>
+
+<div class="entry" data-index="23" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1580529600000">
+  <div class="entry-year listing-date">2020</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.micron.2019.102780">Low concentrations of acetylcarvacrol induce drastic morphological damages in ovaries of surviving <em>Rhipicephalus sanguineus</em> <em>sensu lato</em> ticks (Acari: Ixodidae)</a></p>
+    <p class="entry-meta listing-author">Konig IFM, Oliveira MVS, Gonçalves RRP, Peconick AP, Thomasi SS, <strong>Anholeto LA</strong>, Lima-de-Souza JR, Camargo-Mathias MI, Remedio RN</p>
+    <p class="entry-meta"><em>Micron</em>, 129: 102780</p>
+  </div>
+</div>
+
+<div class="entry" data-index="24" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1577851200000" data-listing-file-modified-sort="1797383965942" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
+  <div class="entry-year listing-date">2020</div>
+  <div>
+    <p class="entry-title listing-title">Ramnolipídios no controle de pragas de importância médica-veterinária</p>
+    <p class="entry-meta listing-author">Oliveira PR, <strong>Anholeto LA</strong>, Contiero J, Rocha CQ, Monteiro OS, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Saúde do Ensino à Pesquisa (Editora Pasteur)</em>, 1: 307–316</p>
+  </div>
+</div>
+
+<div class="entry" data-index="25" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9s" data-listing-date-sort="1554087600000">
+  <div class="entry-year listing-date">2019</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.35170/ss.ed.9786580261062.06">Determinação da concentração letal média (CL50) do bioativo carvacrol para uso no controle de carrapatos <em>Rhipicephalus sanguineus</em> <em>sensu lato</em> (Acari: Ixodidae)</a></p>
+    <p class="entry-meta listing-author">Souza JRL, Oliveira PR, <strong>Anholeto LA</strong>, Sodelli LF, Remedio RN, Demetrio CGB, Ribeiro Junior EE, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Ciência da Saúde na Amazônia Ocidental</em>, pp. 74–87</p>
+  </div>
+</div>
+
+<div class="entry" data-index="26" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1546315200000">
+  <div class="entry-year listing-date">2019</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.4103/jmau.jmau_16_18">Cytotoxic effects of extract of <em>Acmella oleracea</em> in the ovaries and midgut of <em>Rhipicephalus sanguineus</em> Latreille, 1806 (Acari: Ixodidae) female ticks</a></p>
+    <p class="entry-meta listing-author">de Oliveira PR, <strong>Anholeto LA</strong>, Rodrigues RAF, Arnosti A, Bechara GH, Castro KNC, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Journal of Microscopy and Ultrastructure</em>, 7(1): 28</p>
+  </div>
+</div>
+
+<div class="entry" data-index="27" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1546315200000">
+  <div class="entry-year listing-date">2019</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.micron.2018.09.015">Effects of carvacrol on oocyte development in semi-engorged <em>Rhipicephalus sanguineus</em> <em>sensu lato</em> females ticks (Acari: Ixodidae)</a></p>
+    <p class="entry-meta listing-author">Lima de Souza JR, Oliveira PR, <strong>Anholeto LA</strong>, Arnosti A, Daemon E, Remedio RN, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Micron</em>, 116: 66–72</p>
+  </div>
+</div>
+
+<div class="entry" data-index="28" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1538967600000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1002/jemt.23145">Morphological alterations in the ovaries of <em>Amblyomma cajennense</em> semi-engorged ticks exposed to ethanolic extract of <em>Acmella oleracea</em></a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, de Oliveira PR, Rodrigues RAF, Yamane LT, Castro KNC, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Microscopy Research and Technique</em>, 81(11): 1347–1357</p>
+  </div>
+</div>
+
+<div class="entry" data-index="29" data-categories="VGljayUyMHNhbGl2YSUyMCUyNiUyMHR1bW91ciUyMGNlbGxzJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1538967600000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1002/jemt.23142">Morphological evaluation of the liver in Wistar rats inoculated with <em>Rhipicephalus sanguineus</em> (Latreille, 1806) (Acari: Ixodidae) salivary gland extracts</a></p>
+    <p class="entry-meta listing-author">de Abreu RMM, de Abreu MR, Santos JP, Hebling LMGF, <strong>Anholeto LA</strong>, de Souza JRL, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Microscopy Research and Technique</em>, 81(11): 1332–1338</p>
+  </div>
+</div>
+
+<div class="entry" data-index="30" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9s" data-listing-date-sort="1528081200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1080/01647954.2018.1472637">The potential of <em>Acmella oleracea</em> (Jambu) extract in the control of semi-engorged <em>Rhipicephalus sanguineus</em> (Latreille, 1806) (Acari: Ixodidae) female ticks</a></p>
+    <p class="entry-meta listing-author">de Oliveira PR, <strong>Anholeto LA</strong>, Rodrigues RAF, Bechara GH, Castro KNC, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>International Journal of Acarology</em>, 44(4–5): 192–197</p>
+  </div>
+</div>
+
+<div class="entry" data-index="31" data-categories="VGljayUyMHNhbGl2YSUyMCUyNiUyMHR1bW91ciUyMGNlbGxzJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.31783/elsr.2018.421121">Pre- and post-morphological evaluation of the kidneys of male Wistar rats inoculated with <em>Rhipicephalus sanguineus</em> (Latreille, 1806) (Acari: Ixodidade) salivary gland extract</a></p>
+    <p class="entry-meta listing-author">Abreu RMM, Pereira NRC, Abreu MR, Hebling LMGF, Nodari EF, Matos RS, <strong>Anholeto LA</strong>, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Emergent Life Sciences Research</em>, 4(2): 11–21</p>
+  </div>
+</div>
+
+<div class="entry" data-index="32" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.7476/9788595462861.0002">Microscopic techniques applied in tick research</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Oliveira PR, Souza JRL, Abreu RMM, Nodari EF, Pereira MC, Calligaris IB, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)</em>, pp. 11–23</p>
+  </div>
+</div>
+
+<div class="entry" data-index="33" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.7476/9788595462861.0003">Ticks on the magnifying glass</a></p>
+    <p class="entry-meta listing-author">Abreu MR, Travaglini RV, Oliveira PR, <strong>Anholeto LA</strong>, Matos RS, Sanches GS, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)</em>, pp. 25–33</p>
+  </div>
+</div>
+
+<div class="entry" data-index="34" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.7476/9788595462861.0005">Salivary glands in <em>Rhipicephalus sanguineus</em> s. l. ticks: morphostructural complexity and functional diversity</a></p>
+    <p class="entry-meta listing-author">Furquim KCS, <strong>Anholeto LA</strong>, Nodari EF, Abreu MR, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)</em>, pp. 39–53</p>
+  </div>
+</div>
+
+<div class="entry" data-index="35" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.7476/9788595462861.0008">Generating new individuals I (female reproductive system)</a></p>
+    <p class="entry-meta listing-author">Oliveira PR, <strong>Anholeto LA</strong>, Pereira NRC, Ferreira ARF, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)</em>, pp. 67–72</p>
+  </div>
+</div>
+
+<div class="entry" data-index="36" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.7476/9788595462861.0009">Generating new individuals II (male reproductive system)</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Sampieri BR, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)</em>, pp. 73–76</p>
+  </div>
+</div>
+
+<div class="entry" data-index="37" data-categories="U3ludGhldGljJTIwYWNhcmljaWRlcw==" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.7476/9788595462861.0012">Synthetic acaricides</a></p>
+    <p class="entry-meta listing-author">Oliveira PR, Nodari EF, Pereira MC, Pereira NRC, <strong>Anholeto LA</strong>, Abreu MR, Oliveira SAR, Arnosti A, Santos JP, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)</em>, pp. 87–117</p>
+  </div>
+</div>
+
+<div class="entry" data-index="38" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9s" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.7476/9788595462861.0013">Natural acaricides</a></p>
+    <p class="entry-meta listing-author">Oliveira PR, <strong>Anholeto LA</strong>, Souza JRL, Remedio RN, Matos RS, Cunha ELR, Arnosti A, Oliveira SAR, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)</em>, pp. 119–136</p>
+  </div>
+</div>
+
+<div class="entry" data-index="39" data-categories="VGljayUyMHNhbGl2YSUyMCUyNiUyMHR1bW91ciUyMGNlbGxz" data-listing-date-sort="1514779200000">
+  <div class="entry-year listing-date">2018</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.7476/9788595462861.0014">A new view on the biosynthetic/secretory plurality of the salivary glands: bioactive molecules in <em>Rhipicephalus sanguineus</em> s. l. ticks</a></p>
+    <p class="entry-meta listing-author">Furquim KCS, <strong>Anholeto LA</strong>, Abreu MR, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)</em>, pp. 137–158</p>
+  </div>
+</div>
+
+<div class="entry" data-index="40" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1504234800000">
+  <div class="entry-year listing-date">2017</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.vetpar.2017.07.031">Toxic action of <em>Acmella oleracea</em> extract on the male reproductive system of <em>Amblyomma cajennense</em> ticks</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Oliveira PR, Rodrigues RAF, Yamane LT, Castro KNC, Ferreira ARF, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Veterinary Parasitology</em>, 244: 164–171</p>
+  </div>
+</div>
+
+<div class="entry" data-index="41" data-categories="U3ludGhldGljJTIwYWNhcmljaWRlcyUyQ01vcnBob2xvZ3klMjAlMjYlMjBtaWNyb3Njb3B5" data-listing-date-sort="1485921600000">
+  <div class="entry-year listing-date">2017</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.actatropica.2016.11.017">Dinotefuran-induced morphophysiological changes in semi-engorged females <em>Rhipicephalus sanguineus</em> Latreille, 1806 (Acari: Ixodidae) ticks: Ultra-structural evaluation</a></p>
+    <p class="entry-meta listing-author">de Oliveira PR, <strong>Anholeto LA</strong>, Bechara GH, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Acta Tropica</em>, 166: 139–154</p>
+  </div>
+</div>
+
+<div class="entry" data-index="42" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9s" data-listing-date-sort="1483243200000">
+  <div class="entry-year listing-date">2017</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.ttbdis.2016.09.018">Potential action of extract of <em>Acmella oleracea</em> (L.) R.K. Jansen to control <em>Amblyomma cajennense</em> (Fabricius, 1787) (Acari: Ixodidae) ticks</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Oliveira PR, Rodrigues RAF, Spindola CS, Labruna MB, Pizano MA, Castro KNC, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Ticks and Tick-borne Diseases</em>, 8(1): 65–72</p>
+  </div>
+</div>
+
+<div class="entry" data-index="43" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1465182000000">
+  <div class="entry-year listing-date">2016</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1002/jemt.22693">Cytotoxic effects of extract of <em>Acmella oleraceae</em> (Jambú) in <em>Rhipicephalus microplus</em> females ticks</a></p>
+    <p class="entry-meta listing-author">de Oliveira PR, Castro KNC, <strong>Anholeto LA</strong>, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Microscopy Research and Technique</em>, 79(8): 744–753</p>
+  </div>
+</div>
+
+<div class="entry" data-index="44" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1459479600000">
+  <div class="entry-year listing-date">2016</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.micron.2016.01.004">Morphological alterations in salivary glands of <em>Rhipicephalus sanguineus</em> ticks (Acari: Ixodidae) exposed to neem seed oil with known azadirachtin concentration</a></p>
+    <p class="entry-meta listing-author">Remedio RN, Nunes PH, <strong>Anholeto LA</strong>, Oliveira PR, Sá ICG, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Micron</em>, 83: 19–31</p>
+  </div>
+</div>
+
+<div class="entry" data-index="45" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1456804800000">
+  <div class="entry-year listing-date">2016</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1016/j.jobaz.2016.10.004">The use of imidazole-osmium (C3H4N2/OsO4) to stain lipids in salivary gland histological sections of <em>Rhipicephalus sanguineus</em> <em>sensu lato</em> (Acari: Ixodidae) female ticks</a></p>
+    <p class="entry-meta listing-author">Pereira MC, Nodari EF, <strong>Anholeto LA</strong>, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>The Journal of Basic &amp; Applied Zoology</em>, 74: 68–74</p>
+  </div>
+</div>
+
+<div class="entry" data-index="46" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9s" data-listing-date-sort="1451620800000">
+  <div class="entry-year listing-date">2016</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1155/2016/3606820"><em>Acmella oleracea</em> and <em>Achyrocline satureioides</em> as Sources of Natural Products in Topical Wound Care</a></p>
+    <p class="entry-meta listing-author">Yamane LT, de Paula E, Jorge MP, de Freitas-Blanco VS, Junior ÍM, Figueira GM, <strong>Anholeto LA</strong>, de Oliveira PR, Rodrigues RAF</p>
+    <p class="entry-meta"><em>Evidence-Based Complementary and Alternative Medicine</em>, 2016: 3606820</p>
+  </div>
+</div>
+
+<div class="entry" data-index="47" data-categories="U3ludGhldGljJTIwYWNhcmljaWRlcyUyQ01vcnBob2xvZ3klMjAlMjYlMjBtaWNyb3Njb3B5" data-listing-date-sort="1451620800000">
+  <div class="entry-year listing-date">2016</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1007/s00436-015-4814-3">Dinotefuran-induced morphophysiological changes in the ovaries and midgut of semi-engorged females <em>Rhipicephalus sanguineus</em> Latreille, 1806 (Acari: Ixodidae) ticks</a></p>
+    <p class="entry-meta listing-author">de Oliveira PR, Remédio RN, Bechara GH, <strong>Anholeto LA</strong>, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Parasitology Research</em>, 115(2): 829–849</p>
+  </div>
+</div>
+
+<div class="entry" data-index="48" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1420084800000">
+  <div class="entry-year listing-date">2015</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1007/s00436-014-4200-6">Morphological effects of neem (<em>Azadirachta indica</em> A. Juss) seed oil with known azadirachtin concentrations on the oocytes of semi-engorged <em>Rhipicephalus sanguineus</em> ticks (Acari: Ixodidae)</a></p>
+    <p class="entry-meta listing-author">Remedio RN, Nunes PH, <strong>Anholeto LA</strong>, Oliveira PR, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Parasitology Research</em>, 114(2): 431–444</p>
+  </div>
+</div>
+
+<div class="entry" data-index="49" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1420084800000">
+  <div class="entry-year listing-date">2015</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1111/azo.12083">Testes of fed and unfed <em>Amblyomma cajennense</em> ticks (Acari: Ixodidae). First morphological data</a></p>
+    <p class="entry-meta listing-author"><strong>Anholeto LA</strong>, Nunes PH, Remédio RN, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Acta Zoologica</em>, 96(3): 375–382</p>
+  </div>
+</div>
+
+<div class="entry" data-index="50" data-categories="UGxhbnQtYmFzZWQlMjBjb250cm9sJTJDTW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1408330800000">
+  <div class="entry-year listing-date">2014</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1002/jemt.22427">Morphological alterations in the synganglion and integument of <em>Rhipicephalus sanguineus</em> ticks exposed to aqueous extracts of neem leaves (<em>Azadirachta indica</em> A. Juss)</a></p>
+    <p class="entry-meta listing-author">Remedio RN, Nunes PH, <strong>Anholeto LA</strong>, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Microscopy Research and Technique</em>, 77(12): 989–998</p>
+  </div>
+</div>
+
+<div class="entry" data-index="51" data-categories="VGljayUyMHNhbGl2YSUyMCUyNiUyMHR1bW91ciUyMGNlbGxz" data-listing-date-sort="1388548800000">
+  <div class="entry-year listing-date">2014</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.4172/2376-0419.1000121">Salivary Glands of Female Ticks <em>Rhipicephalus sanguineus</em> Like a Potential Source of Molecules with Inhibitory Action: <em>In vivo</em> study with Walker 256 Tumor Cells</a></p>
+    <p class="entry-meta listing-author">Abreu MR, Rocha FA, Furquim KCS, <strong>Anholeto LA</strong>, Novaes FCF, Morsoleto MJ, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Journal of Pharmaceutical Care &amp; Health Systems</em>, 1(4)</p>
+  </div>
+</div>
+
+<div class="entry" data-index="52" data-categories="TW9ycGhvbG9neSUyMCUyNiUyMG1pY3Jvc2NvcHk=" data-listing-date-sort="1357012800000">
+  <div class="entry-year listing-date">2013</div>
+  <div>
+    <p class="entry-title listing-title"><a href="https://doi.org/10.1007/s00436-012-3153-x">Morphology of the midgut of <em>Rhipicephalus sanguineus</em> (Latreille, 1806) (Acari: Ixodidae) adult ticks in different feeding stages</a></p>
+    <p class="entry-meta listing-author">Remedio RN, Sampieri BR, Vendramini MCR, Souza NM, <strong>Anholeto LA</strong>, Denardo TAGB, Camargo-Mathias MI</p>
+    <p class="entry-meta"><em>Parasitology Research</em>, 112(1): 415–425</p>
+  </div>
+</div>
+
+</div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+</div>
+
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -323,7 +798,7 @@ Title
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/lanholeto\.github\.io\/portfolio\/");
+        var filterRegex = new RegExp("https:\/\/lanholeto\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -337,6 +812,11 @@ Title
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -654,13 +1134,50 @@ Title
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© last modified April 28, 2025 - Luís Adriano Anholeto</p>
+<p>© 2026 Luís Adriano Anholeto · Wolfville, Nova Scotia</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      &nbsp;
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:luis.anholeto@acadiau.ca">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/lanholeto">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=dlkP2zUAAAAJ&amp;hl=en">
+      <i class="bi bi-mortarboard-fill" role="img" aria-label="Google Scholar">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://orcid.org/0000-0001-8712-2630">
+      <i class="bi bi-person-badge" role="img" aria-label="ORCID">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/lanholeto">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://twitter.com/lanholeto">
+      <i class="bi bi-twitter-x" role="img" aria-label="X">
+</i> 
+    </a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>

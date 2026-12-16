@@ -1,57 +1,69 @@
 project:
-  type: website #type of project
-  output-dir: docs #folder to save files
-  
-website:
-  site-url: https://lanholeto.github.io/portfolio/
-  description: "Researcher and educator with cell and molecular expertise "
-  favicon: img/icons8-human.svg
-  page-navigation: true
-  back-to-top-navigation: true
-  navbar:
-    left:
-    - href: index.qmd
-      text: <i class="bi bi-house-door-fill"></i>
-      
-    - href: about/about.qmd
-      text: "About"
-      
-    - href: research/research.qmd
-      text: "Research"
-          
-    - href: publications/publications.qmd
-      text: "Publications"
-          
-    - href: cv/cv.qmd
-      text: "CV"
+  type: website
+  output-dir: docs          # GitHub Pages publishes this folder
+  pre-render: scripts/cv-publications.lua   # builds the CV paper list from publications.yml
+  render:
+    - "*.qmd"
+    - "!README.md"
 
-    - href: contact/contact.qmd
-      text: "Contact"
-      
-    tools:
-    - icon: envelope
-      href: mailto:luis.anholeto@cadiau.ca
-    - icon: github
-      href: https://github.com/lanholeto
-    - icon: twitter-x
-      href: https://twitter.com/lanholeto
-    - icon: linkedin
-      href: https://www.linkedin.com/in/lanholeto
-    - icon: mortarboard-fill
-      href: https://scholar.google.com/citations?user=dlkP2zUAAAAJ&hl=en
-    - icon: person-circle
-      href: https://orcid.org/0000-0001-8712-2630
-      
-  
-  #control footpage 
+website:
+  title: "Luís Adriano Anholeto"
+  site-url: https://lanholeto.github.io
+  description: "Tick biologist developing natural and biological ways to control ticks and prevent tick-borne disease."
+  favicon: img/icons8-human.svg
+  image: img/luis-lab.jpg
+  open-graph:
+    locale: en_CA
+  twitter-card:
+    creator: "@lanholeto"
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    title: "Luís A. Anholeto"
+    collapse-below: lg
+    right:
+      - href: about/about.qmd
+        text: About
+      - href: research/research.qmd
+        text: Research
+      - href: publications/publications.qmd
+        text: Publications
+      - href: teaching/teaching.qmd
+        text: Teaching
+      - href: science/science.qmd
+        text: Science for everyone
+      - href: cv/cv.qmd
+        text: CV
+      - href: contact/contact.qmd
+        text: Contact
   page-footer:
     border: false
-    background: "#000000"
-    left: "© last modified April 28, 2025 - Luís Adriano Anholeto"
+    left: "© 2026 Luís Adriano Anholeto · Wolfville, Nova Scotia"
+    right:
+      - icon: envelope
+        href: mailto:luis.anholeto@acadiau.ca
+        aria-label: Email
+      - icon: linkedin
+        href: https://www.linkedin.com/in/lanholeto
+        aria-label: LinkedIn
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=dlkP2zUAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: person-badge
+        href: https://orcid.org/0000-0001-8712-2630
+        aria-label: ORCID
+      - icon: github
+        href: https://github.com/lanholeto
+        aria-label: GitHub
+      - icon: twitter-x
+        href: https://twitter.com/lanholeto
+        aria-label: X
 
-#control format for all pages 
 format:
   html:
-    theme: [lux, lux.scss]
-    toc: true
-    toc-floating: true
+    theme: [lux, theme.scss]
+    toc: false
+    link-external-newwindow: true
+    lang: en-CA

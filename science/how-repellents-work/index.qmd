@@ -1,0 +1,30 @@
+---
+title: "How do you hide from a tick? Block its sense of smell"
+description: "Ticks track us partly by odour. Some repellents seem to work by stopping them from noticing we are there."
+date: 2026-12-15
+order: 2
+---
+
+A tick cannot jump or fly. It climbs a blade of grass, holds out its front legs, and waits. Those legs carry its version of a nose: sensory organs that pick up heat, moisture and the odours animals give off.
+
+So if you want to keep a tick away, its sense of smell is a good place to start.
+
+## Listening to a tick's nose
+
+We used a technique called electrophysiology, which measures the tiny electrical signals a sensory organ produces when it detects an odour. First we gave blacklegged ticks butyric acid, an odour given off by animals that ticks are drawn to, and then measured what changed when a repellent was present.
+
+With DEET, lemongrass oil, or two of lemongrass oil's ingredients (citral and geraniol) in the air, the ticks' ability to detect butyric acid dropped significantly.
+
+Then we let ticks choose a path in a Y-shaped tube. The result agreed: exposed to a repellent, they responded less to the attractive odour.
+
+## Does infection change anything?
+
+We also tested wild ticks for the microbes that cause diseases such as Lyme. Infection made no significant difference to how they searched for a host.
+
+## Why it matters
+
+If we know *how* a repellent works, we can look for better ones on purpose. And it shows that a plant oil can act on the same sense as DEET, which helps when people ask us for natural options. Natural does not automatically mean effective, or safe, so every product still has to be tested.
+
+::: {.note}
+**The study:** Gaudet K, Anholeto LA, Hillier NK, Faraone N. *Current Research in Insect Science*, 2024. [Free to read](https://doi.org/10.1016/j.cris.2024.100096).
+:::

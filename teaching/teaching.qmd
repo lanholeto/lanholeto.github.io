@@ -1,0 +1,57 @@
+---
+title: "Teaching and outreach"
+subtitle: "I teach science by starting with a question, then letting students find out for themselves."
+description-meta: "Teaching, mentoring and science outreach by Luís Adriano Anholeto."
+toc: true
+---
+
+## How I teach
+
+In one biology class I took students to collect water from an artificial lake. Back in the lab, each of them looked at their own sample under the microscope. A single drop of water raised questions about biodiversity, ecology and cells before I explained any of those concepts. They then wrote up their methods and results like a short scientific paper.
+
+That is how I like to teach: curiosity first, then the concept, then practice. People learn in different ways and at different speeds, so I mix discussion, group work, hands-on laboratory sessions and different kinds of assessment, and I ask students regularly what is working.
+
+In the lab, mentoring follows the same principle. I set clear goals, meet regularly, and build an environment where it is safe to ask, to disagree and to be wrong.
+
+**Subjects I teach:** cell and molecular biology, histology and histochemistry, parasitology, developmental biology, and microscopy.
+
+## Courses
+
+:::: {.rows}
+### 2017: Course instructor
+
+**Aging and Cell Death**, undergraduate, São Paulo State University (UNESP). I designed and taught the full course, both lectures and laboratory.
+
+### 2022 to 2024: Guest lecturer
+
+**Alternative Control of Cattle and Sheep Parasites**, graduate programme in Veterinary Sciences, UNESP Jaboticabal. Lectures on morphology and electrophysiology in tick research, given three times.
+
+### 2014 to 2016: Teaching assistant
+
+**Histology**, **Cell Biology** and **Functional Histology**, undergraduate, UNESP. Also guest lectures in Biology and Developmental Biology.
+
+### 2016 and 2018: Workshops
+
+**Fundamentals of Histology and Light Microscopy** (2016) and **Biological Control of Pests and Vectors of Zoonoses** (2018), UNESP.
+::::
+
+## Students I have mentored
+
+- **Master's:** Melissa Carolina Pereira, UNESP, 2021 (co-advisor)
+- **Undergraduate, Acadia University (co-supervisor):** Jaclyn Delahunt, Creighton Jarvis, Kennedy Jefferson, Leilia Fraser, Bronwyn Naugler, Sophia Blanchard
+- **Undergraduate, UNESP:** Thais Scopinho Ceccato, honours thesis, 2021 (co-advisor)
+- **High school:** three public school students on research internships, 2019
+
+Several of them are co-authors on [our papers](../publications/publications.qmd).
+
+I have also served on five examination committees for undergraduate, master's and doctoral students in Brazil.
+
+## First Steps in Science
+
+I am the founder of *Primeiros Passos na Ciência* (First Steps in Science), which I organized in 2016 and 2017. Graduate students at UNESP worked with a public high school in Rio Claro to bring its students into the daily life of a university laboratory, where they learned the scientific method by using it.
+
+We described what we learned in a [paper on breaking social barriers](https://doi.org/10.36661/2358-0399.2020v11i1.10768) between universities and public schools (in Portuguese).
+
+## Invite me
+
+I am happy to talk about ticks, microscopy or life as a scientist with schools, community groups, farmers and the media. [Send me a message](../contact/contact.qmd).

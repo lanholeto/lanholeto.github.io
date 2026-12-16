@@ -1,0 +1,532 @@
+# Publication list for the website AND the CV.
+# To add a paper: copy one block, paste it at the top, change the text, then render the site.
+#   kind: article | chapter | other      topics: shown as filters on the Publications page
+#   *asterisks* make species names italic. `date` controls the order (newest first).
+
+- title: "The Combined Effect of the Association of Extractives from *Schinus lentiscifolius* on the Fungus *Beauveria bassiana* Against the Tick *Rhipicephalus microplus*"
+  path: https://doi.org/10.3390/pathogens15101058
+  date: 2026-10-07
+  kind: article
+  authors: "Fantatto RR, Gainza YA, Anholeto LA, Castrogiovanni F, Sorrechia R, Minho AP, Chagas ACS, Pietro RCLR"
+  journal: "Pathogens"
+  details: "15(10): 1058"
+  doi: 10.3390/pathogens15101058
+  categories: ["Plant-based control", "Fungal biocontrol"]
+
+- title: "Histopathological alterations in the synganglion of female *Rhipicephalus linnaei* ticks treated with essential oils of *Egletes viscosa* and *Lippia schaueriana*"
+  path: https://doi.org/10.1007/s11829-026-10256-3
+  date: 2026-06-01
+  kind: article
+  authors: "Pereira MC, Anholeto LA, de Abreu MR, Castro KNC, Canuto KM, de Souza ASQ, Camargo-Mathias MI"
+  journal: "Arthropod-Plant Interactions"
+  details: "20(3): 47"
+  doi: 10.1007/s11829-026-10256-3
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Exploring new acaricidal compounds for environmental control of *Amblyomma sculptum* (Brazilian spotted fever agent): An *in vitro* and semi-field comparative study with *Rhipicephalus microplus*"
+  path: https://doi.org/10.1016/j.vetpar.2026.110708
+  date: 2026-04-01
+  kind: article
+  authors: "Chagas ACS, Sousa GA, Kapritchkoff RTI, Anholeto LA, Santos LAL, de Castro VL, Barion-Júnior W, Minho AP"
+  journal: "Veterinary Parasitology"
+  details: "343: 110708"
+  doi: 10.1016/j.vetpar.2026.110708
+  categories: ["Livestock parasites"]
+
+- title: "Repellent efficacy of a novel essential oil-based fabric spray formulation against *Ixodes scapularis* and *Dermacentor variabilis* ticks in laboratory conditions and human trials"
+  path: https://doi.org/10.1093/jme/tjag011
+  date: 2026-01-20
+  kind: article
+  authors: "Anholeto LA, Jarvis CM, Delahunt J, Faraone N"
+  journal: "Journal of Medical Entomology"
+  details: "63(1): tjag011"
+  doi: 10.1093/jme/tjag011
+  categories: ["Repellents & tick senses", "Plant-based control"]
+
+- title: "*In vitro* assessment of entomopathogenic potential of *Clonostachys rosea* (Ascomycota: Hypocreales) against *Ixodes scapularis* (Acari: Ixodidae) and *Dermacentor variabilis* (Acari: Ixodidae) ticks"
+  path: https://doi.org/10.1016/j.ttbdis.2025.102599
+  date: 2026-01-01
+  kind: article
+  authors: "Anholeto LA, Jarvis CM, Ferguson L, Faraone N"
+  journal: "Ticks and Tick-borne Diseases"
+  details: "17(1): 102599"
+  doi: 10.1016/j.ttbdis.2025.102599
+  categories: ["Fungal biocontrol"]
+
+- title: "Acaricidal activity of synthetic spilanthol derivative against ticks of medical and veterinary importance"
+  path: https://doi.org/10.1016/j.vetpar.2024.110137
+  date: 2024-04-01
+  kind: article
+  authors: "Anholeto LA, Brancaglion GA, Santos DM, Kapritchkoff RTI, Castro KNC, Canuto KM, Rodrigues RAF, Correa DS, Chagas ACS, Pastre JC"
+  journal: "Veterinary Parasitology"
+  details: "327: 110137"
+  doi: 10.1016/j.vetpar.2024.110137
+  categories: ["Plant-based control", "Nanoformulation"]
+
+- title: "*In vitro* acaricidal activity of essential oils and their binary mixtures against *Ixodes scapularis* (Acari: Ixodidae)"
+  path: https://doi.org/10.1016/j.ttbdis.2024.102309
+  date: 2024-03-01
+  kind: article
+  authors: "Anholeto LA, Blanchard S, Wang HV, Chagas ACS, Hillier NK, Faraone N"
+  journal: "Ticks and Tick-borne Diseases"
+  details: "15(2): 102309"
+  doi: 10.1016/j.ttbdis.2024.102309
+  categories: ["Plant-based control"]
+
+- title: "Lemongrass essential oil and DEET inhibit attractant detection in infected and non-infected *Ixodes scapularis* ticks"
+  path: https://doi.org/10.1016/j.cris.2024.100096
+  date: 2024-01-01
+  kind: article
+  authors: "Gaudet K, Anholeto LA, Hillier NK, Faraone N"
+  journal: "Current Research in Insect Science"
+  details: "6: 100096"
+  doi: 10.1016/j.cris.2024.100096
+  categories: ["Repellents & tick senses", "Plant-based control"]
+
+- title: "Acaricides containing zein nanoparticles: A tool for a lower impact control of the cattle tick *Rhipicephalus microplus*"
+  path: https://doi.org/10.1016/j.vetpar.2023.109918
+  date: 2023-06-01
+  kind: article
+  authors: "Figueiredo A, Anholeto LA, Cola DF, Fantatto RR, Gainza YA, dos Santos IB, Viçozzi GP, Ávila DS, Fraceto LF, Chagas ACS"
+  journal: "Veterinary Parasitology"
+  details: "318: 109918"
+  doi: 10.1016/j.vetpar.2023.109918
+  categories: ["Nanoformulation", "Plant-based control"]
+
+- title: "Effect of *Tagetes minuta* essential oil on the central nervous system of unfed *Rhipicephalus sanguineus* *sensu lato* ‘tropical lineage’ ticks"
+  path: https://doi.org/10.1007/s10493-023-00867-3
+  date: 2023-11-20
+  kind: article
+  authors: "Cepeda DF, Ascari J, de Oliveira MS, Antonioli G, Barcellos T, Anholeto LA, Nunes PH"
+  journal: "Experimental and Applied Acarology"
+  details: "91(4): 697–714"
+  doi: 10.1007/s10493-023-00867-3
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Efficacy of essential oils of *Egletes viscosa* and *Lippia schaueriana* on the reproductive biology of *Rhipicephalus sanguineus* *sensu lato* engorged females"
+  path: https://doi.org/10.1016/j.exppara.2022.108423
+  date: 2023-01-01
+  kind: article
+  authors: "Pereira MC, Anholeto LA, Kasa GG, Castro KNC, Canuto KM, Souza ASQ, Camargo-Mathias MI"
+  journal: "Experimental Parasitology"
+  details: "244: 108423"
+  doi: 10.1016/j.exppara.2022.108423
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Portable near-infrared spectroscopy: A rapid and accurate blood test for diagnosis of *Haemonchus contortus* infection and for targeted selective treatment of sheep"
+  path: https://doi.org/10.1016/j.ijpara.2022.12.004
+  date: 2023-02-01
+  kind: article
+  authors: "Santos IB, Ferreira AUC, Rabelo MD, Anholeto LA, Sousa GA, Gaínza YA, Figueiredo A, Esteves SN, Chagas ACS"
+  journal: "International Journal for Parasitology"
+  details: "53(2): 119–127"
+  doi: 10.1016/j.ijpara.2022.12.004
+  categories: ["Livestock parasites"]
+
+- title: "Thymol and eugenol against *Rhipicephalus sanguineus* *sensu lato* engorged females: Biological, histopathological and bioinformatic analysis"
+  path: https://doi.org/10.1016/j.vetpar.2023.109938
+  date: 2023-07-01
+  kind: article
+  authors: "Silva IS, Vale L, Coutinho AL, Sousa LJMP, Marchesini P, Matos RS, Anholeto LA, Camargo-Mathias MI, Ferreira LL, Arruda W, Monteiro C"
+  journal: "Veterinary Parasitology"
+  details: "319: 109938"
+  doi: 10.1016/j.vetpar.2023.109938
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Nanoformulations with synthetic and plant-derived compounds for cattle tick control"
+  path: https://doi.org/10.1016/j.vetpar.2022.109756
+  date: 2022-09-01
+  kind: article
+  authors: "Figueiredo A, Anholeto LA, Cola DF, Fantatto RR, Santos IB, Gainza YA, Sousa GA, Pickett LJ, Fraceto LF, Chagas ACS"
+  journal: "Veterinary Parasitology"
+  details: "309: 109756"
+  doi: 10.1016/j.vetpar.2022.109756
+  categories: ["Nanoformulation", "Plant-based control"]
+
+- title: "Investigating the benefits of targeted selective treatment according to average daily weight gain against gastrointestinal nematodes in Morada Nova lambs"
+  path: https://doi.org/10.1007/s00436-022-07549-w
+  date: 2022-05-28
+  kind: article
+  authors: "dos Santos IB, Anholeto LA, de Sousa GA, da Silva Nucci A, Gainza YA, Figueiredo A, dos Santos LAL, Minho AP, Barioni-Junior W, Esteves SN, Niciura SCM, Chagas ACS"
+  journal: "Parasitology Research"
+  details: "121(8): 2433–2444"
+  doi: 10.1007/s00436-022-07549-w
+  categories: ["Livestock parasites"]
+
+- title: "Establishment and multiapproach characterization of *Amblyomma sculptum* (Acari: Ixodidae) cell line (ASE-14) from Brazil"
+  path: https://doi.org/10.1016/j.ttbdis.2022.101951
+  date: 2022-07-01
+  kind: article
+  authors: "Lima-Duarte L, Castro-Santiago AC, Camargo JV, Ferretti ABSM, Anholeto LA, Pereira MC, Ikeda P, Perez CA, Sanches GS, Camargo-Mathias MI, Cabral-de-Mello DC, Machado RZ, André MR, Barros-Battesti DM"
+  journal: "Ticks and Tick-borne Diseases"
+  details: "13(4): 101951"
+  doi: 10.1016/j.ttbdis.2022.101951
+  categories: ["Tick cell lines"]
+
+- title: "The bioactive compound carvacrol as a potential acaricide: An assessment of its effects on the integument of female *Rhipicephalus sanguineus* *sensu lato* ticks"
+  path: https://doi.org/10.1002/jemt.24038
+  date: 2022-01-01
+  kind: article
+  authors: "Lima-de-Souza JR, de Oliveira PR, Anholeto LA, Sodelli LF, Ferreira ARF, Remedio RN, Camargo-Mathias MI"
+  journal: "Microscopy Research and Technique"
+  details: "85(5): 1784–1790"
+  doi: 10.1002/jemt.24038
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Establishment and characterization of a cell line (RBME-6) of *Rhipicephalus (Boophilus) microplus* from Brazil"
+  path: https://doi.org/10.1016/j.ttbdis.2021.101770
+  date: 2021-09-01
+  kind: article
+  authors: "Lima-Duarte L, Camargo JV, Castro-Santiago AC, Machado RZ, André MR, Cabral-de-Mello DC, Camargo-Mathias MI, Ikeda P, Anholeto LA, Pereira MC, da Costa AJ, Barros-Battesti DM"
+  journal: "Ticks and Tick-borne Diseases"
+  details: "12(5): 101770"
+  doi: 10.1016/j.ttbdis.2021.101770
+  categories: ["Tick cell lines"]
+
+- title: "Projeto Primeiros Passos na Ciência: Rompendo barreiras sociais e estreitando laços entre a comunidade acadêmica e o Ensino Médio público"
+  path: https://doi.org/10.36661/2358-0399.2020v11i1.10768
+  date: 2020-03-13
+  kind: article
+  authors: "Dorigo AS, Anjos A, Marcato ACC, Pires D, Gonçalves LR, Anholeto LA, Cholak LR, Ramalho MO, Borba RS, Ortelani MP, Mello DCC"
+  journal: "Revista Brasileira de Extensão Universitária"
+  details: "11(1): 47–59"
+  doi: 10.36661/2358-0399.2020v11i1.10768
+  categories: ["Education & outreach"]
+
+- title: "Low concentrations of acetylcarvacrol induce drastic morphological damages in ovaries of surviving *Rhipicephalus sanguineus* *sensu lato* ticks (Acari: Ixodidae)"
+  path: https://doi.org/10.1016/j.micron.2019.102780
+  date: 2020-02-01
+  kind: article
+  authors: "Konig IFM, Oliveira MVS, Gonçalves RRP, Peconick AP, Thomasi SS, Anholeto LA, Lima-de-Souza JR, Camargo-Mathias MI, Remedio RN"
+  journal: "Micron"
+  details: "129: 102780"
+  doi: 10.1016/j.micron.2019.102780
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Cytotoxic effects of extract of *Acmella oleracea* in the ovaries and midgut of *Rhipicephalus sanguineus* Latreille, 1806 (Acari: Ixodidae) female ticks"
+  path: https://doi.org/10.4103/jmau.jmau_16_18
+  date: 2019-01-01
+  kind: article
+  authors: "de Oliveira PR, Anholeto LA, Rodrigues RAF, Arnosti A, Bechara GH, Castro KNC, Camargo-Mathias MI"
+  journal: "Journal of Microscopy and Ultrastructure"
+  details: "7(1): 28"
+  doi: 10.4103/jmau.jmau_16_18
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Effects of carvacrol on oocyte development in semi-engorged *Rhipicephalus sanguineus* *sensu lato* females ticks (Acari: Ixodidae)"
+  path: https://doi.org/10.1016/j.micron.2018.09.015
+  date: 2019-01-01
+  kind: article
+  authors: "Lima de Souza JR, Oliveira PR, Anholeto LA, Arnosti A, Daemon E, Remedio RN, Camargo-Mathias MI"
+  journal: "Micron"
+  details: "116: 66–72"
+  doi: 10.1016/j.micron.2018.09.015
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Morphological alterations in the ovaries of *Amblyomma cajennense* semi-engorged ticks exposed to ethanolic extract of *Acmella oleracea*"
+  path: https://doi.org/10.1002/jemt.23145
+  date: 2018-10-08
+  kind: article
+  authors: "Anholeto LA, de Oliveira PR, Rodrigues RAF, Yamane LT, Castro KNC, Camargo-Mathias MI"
+  journal: "Microscopy Research and Technique"
+  details: "81(11): 1347–1357"
+  doi: 10.1002/jemt.23145
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Morphological evaluation of the liver in Wistar rats inoculated with *Rhipicephalus sanguineus* (Latreille, 1806) (Acari: Ixodidae) salivary gland extracts"
+  path: https://doi.org/10.1002/jemt.23142
+  date: 2018-10-08
+  kind: article
+  authors: "de Abreu RMM, de Abreu MR, Santos JP, Hebling LMGF, Anholeto LA, de Souza JRL, Camargo-Mathias MI"
+  journal: "Microscopy Research and Technique"
+  details: "81(11): 1332–1338"
+  doi: 10.1002/jemt.23142
+  categories: ["Tick saliva & tumour cells", "Morphology & microscopy"]
+
+- title: "Pre- and post-morphological evaluation of the kidneys of male Wistar rats inoculated with *Rhipicephalus sanguineus* (Latreille, 1806) (Acari: Ixodidade) salivary gland extract"
+  path: https://doi.org/10.31783/elsr.2018.421121
+  date: 2018-01-01
+  kind: article
+  authors: "Abreu RMM, Pereira NRC, Abreu MR, Hebling LMGF, Nodari EF, Matos RS, Anholeto LA, Camargo-Mathias MI"
+  journal: "Emergent Life Sciences Research"
+  details: "4(2): 11–21"
+  doi: 10.31783/elsr.2018.421121
+  categories: ["Tick saliva & tumour cells", "Morphology & microscopy"]
+
+- title: "The potential of *Acmella oleracea* (Jambu) extract in the control of semi-engorged *Rhipicephalus sanguineus* (Latreille, 1806) (Acari: Ixodidae) female ticks"
+  path: https://doi.org/10.1080/01647954.2018.1472637
+  date: 2018-06-04
+  kind: article
+  authors: "de Oliveira PR, Anholeto LA, Rodrigues RAF, Bechara GH, Castro KNC, Camargo-Mathias MI"
+  journal: "International Journal of Acarology"
+  details: "44(4–5): 192–197"
+  doi: 10.1080/01647954.2018.1472637
+  categories: ["Plant-based control"]
+
+- title: "Dinotefuran-induced morphophysiological changes in semi-engorged females *Rhipicephalus sanguineus* Latreille, 1806 (Acari: Ixodidae) ticks: Ultra-structural evaluation"
+  path: https://doi.org/10.1016/j.actatropica.2016.11.017
+  date: 2017-02-01
+  kind: article
+  authors: "de Oliveira PR, Anholeto LA, Bechara GH, Camargo-Mathias MI"
+  journal: "Acta Tropica"
+  details: "166: 139–154"
+  doi: 10.1016/j.actatropica.2016.11.017
+  categories: ["Synthetic acaricides", "Morphology & microscopy"]
+
+- title: "Potential action of extract of *Acmella oleracea* (L.) R.K. Jansen to control *Amblyomma cajennense* (Fabricius, 1787) (Acari: Ixodidae) ticks"
+  path: https://doi.org/10.1016/j.ttbdis.2016.09.018
+  date: 2017-01-01
+  kind: article
+  authors: "Anholeto LA, Oliveira PR, Rodrigues RAF, Spindola CS, Labruna MB, Pizano MA, Castro KNC, Camargo-Mathias MI"
+  journal: "Ticks and Tick-borne Diseases"
+  details: "8(1): 65–72"
+  doi: 10.1016/j.ttbdis.2016.09.018
+  categories: ["Plant-based control"]
+
+- title: "Toxic action of *Acmella oleracea* extract on the male reproductive system of *Amblyomma cajennense* ticks"
+  path: https://doi.org/10.1016/j.vetpar.2017.07.031
+  date: 2017-09-01
+  kind: article
+  authors: "Anholeto LA, Oliveira PR, Rodrigues RAF, Yamane LT, Castro KNC, Ferreira ARF, Camargo-Mathias MI"
+  journal: "Veterinary Parasitology"
+  details: "244: 164–171"
+  doi: 10.1016/j.vetpar.2017.07.031
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "*Acmella oleracea* and *Achyrocline satureioides* as Sources of Natural Products in Topical Wound Care"
+  path: https://doi.org/10.1155/2016/3606820
+  date: 2016-01-01
+  kind: article
+  authors: "Yamane LT, de Paula E, Jorge MP, de Freitas-Blanco VS, Junior ÍM, Figueira GM, Anholeto LA, de Oliveira PR, Rodrigues RAF"
+  journal: "Evidence-Based Complementary and Alternative Medicine"
+  details: "2016: 3606820"
+  doi: 10.1155/2016/3606820
+  categories: ["Plant-based control"]
+
+- title: "Cytotoxic effects of extract of *Acmella oleraceae* (Jambú) in *Rhipicephalus microplus* females ticks"
+  path: https://doi.org/10.1002/jemt.22693
+  date: 2016-06-06
+  kind: article
+  authors: "de Oliveira PR, Castro KNC, Anholeto LA, Camargo-Mathias MI"
+  journal: "Microscopy Research and Technique"
+  details: "79(8): 744–753"
+  doi: 10.1002/jemt.22693
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Dinotefuran-induced morphophysiological changes in the ovaries and midgut of semi-engorged females *Rhipicephalus sanguineus* Latreille, 1806 (Acari: Ixodidae) ticks"
+  path: https://doi.org/10.1007/s00436-015-4814-3
+  date: 2016-01-01
+  kind: article
+  authors: "de Oliveira PR, Remédio RN, Bechara GH, Anholeto LA, Camargo-Mathias MI"
+  journal: "Parasitology Research"
+  details: "115(2): 829–849"
+  doi: 10.1007/s00436-015-4814-3
+  categories: ["Synthetic acaricides", "Morphology & microscopy"]
+
+- title: "Morphological alterations in salivary glands of *Rhipicephalus sanguineus* ticks (Acari: Ixodidae) exposed to neem seed oil with known azadirachtin concentration"
+  path: https://doi.org/10.1016/j.micron.2016.01.004
+  date: 2016-04-01
+  kind: article
+  authors: "Remedio RN, Nunes PH, Anholeto LA, Oliveira PR, Sá ICG, Camargo-Mathias MI"
+  journal: "Micron"
+  details: "83: 19–31"
+  doi: 10.1016/j.micron.2016.01.004
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "The use of imidazole-osmium (C3H4N2/OsO4) to stain lipids in salivary gland histological sections of *Rhipicephalus sanguineus* *sensu lato* (Acari: Ixodidae) female ticks"
+  path: https://doi.org/10.1016/j.jobaz.2016.10.004
+  date: 2016-03-01
+  kind: article
+  authors: "Pereira MC, Nodari EF, Anholeto LA, Camargo-Mathias MI"
+  journal: "The Journal of Basic & Applied Zoology"
+  details: "74: 68–74"
+  doi: 10.1016/j.jobaz.2016.10.004
+  categories: ["Morphology & microscopy"]
+
+- title: "Morphological effects of neem (*Azadirachta indica* A. Juss) seed oil with known azadirachtin concentrations on the oocytes of semi-engorged *Rhipicephalus sanguineus* ticks (Acari: Ixodidae)"
+  path: https://doi.org/10.1007/s00436-014-4200-6
+  date: 2015-01-01
+  kind: article
+  authors: "Remedio RN, Nunes PH, Anholeto LA, Oliveira PR, Camargo-Mathias MI"
+  journal: "Parasitology Research"
+  details: "114(2): 431–444"
+  doi: 10.1007/s00436-014-4200-6
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Testes of fed and unfed *Amblyomma cajennense* ticks (Acari: Ixodidae). First morphological data"
+  path: https://doi.org/10.1111/azo.12083
+  date: 2015-01-01
+  kind: article
+  authors: "Anholeto LA, Nunes PH, Remédio RN, Camargo-Mathias MI"
+  journal: "Acta Zoologica"
+  details: "96(3): 375–382"
+  doi: 10.1111/azo.12083
+  categories: ["Morphology & microscopy"]
+
+- title: "Morphological alterations in the synganglion and integument of *Rhipicephalus sanguineus* ticks exposed to aqueous extracts of neem leaves (*Azadirachta indica* A. Juss)"
+  path: https://doi.org/10.1002/jemt.22427
+  date: 2014-08-18
+  kind: article
+  authors: "Remedio RN, Nunes PH, Anholeto LA, Camargo-Mathias MI"
+  journal: "Microscopy Research and Technique"
+  details: "77(12): 989–998"
+  doi: 10.1002/jemt.22427
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Salivary Glands of Female Ticks *Rhipicephalus sanguineus* Like a Potential Source of Molecules with Inhibitory Action: *In vivo* study with Walker 256 Tumor Cells"
+  path: https://doi.org/10.4172/2376-0419.1000121
+  date: 2014-01-01
+  kind: article
+  authors: "Abreu MR, Rocha FA, Furquim KCS, Anholeto LA, Novaes FCF, Morsoleto MJ, Camargo-Mathias MI"
+  journal: "Journal of Pharmaceutical Care & Health Systems"
+  details: "1(4)"
+  doi: 10.4172/2376-0419.1000121
+  categories: ["Tick saliva & tumour cells"]
+
+- title: "Morphology of the midgut of *Rhipicephalus sanguineus* (Latreille, 1806) (Acari: Ixodidae) adult ticks in different feeding stages"
+  path: https://doi.org/10.1007/s00436-012-3153-x
+  date: 2013-01-01
+  kind: article
+  authors: "Remedio RN, Sampieri BR, Vendramini MCR, Souza NM, Anholeto LA, Denardo TAGB, Camargo-Mathias MI"
+  journal: "Parasitology Research"
+  details: "112(1): 415–425"
+  doi: 10.1007/s00436-012-3153-x
+  categories: ["Morphology & microscopy"]
+
+- title: "Ramnolipídios e sua ação no integumento de carrapatos *Rhipicephalus sanguineus* (Latreille, 1806)"
+  path: https://doi.org/10.35170/ss.ed.9786586283877.03
+  date: 2022-12-01
+  kind: chapter
+  authors: "Oliveira PR, Anholeto LA, Souza JRL, Zerbo MAC, Contiero J, Camargo-Mathias MI"
+  journal: "Produção do Conhecimento em Educação, Ciência e Tecnologia"
+  details: "pp. 42–53"
+  doi: 10.35170/ss.ed.9786586283877.03
+  categories: ["Morphology & microscopy"]
+
+- title: "Ação do extrato etanólico bruto de *Acmella oleracea* em carrapatos *Amblyomma cajennense* (Acari: Ixodidae): avaliação ultraestrutural do sistema reprodutor masculino"
+  path: https://doi.org/10.35170/ss.ed.9786586283297.05
+  date: 2020-11-01
+  kind: chapter
+  authors: "Anholeto LA, Oliveira PR, Rodrigues RAF, Castro KNC, Camargo-Mathias MI"
+  journal: "Biodiversidade e Biotecnologia no Brasil 2"
+  details: "pp. 71–89"
+  doi: 10.35170/ss.ed.9786586283297.05
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Determinação da concentração letal média (CL50) do bioativo carvacrol para uso no controle de carrapatos *Rhipicephalus sanguineus* *sensu lato* (Acari: Ixodidae)"
+  path: https://doi.org/10.35170/ss.ed.9786580261062.06
+  date: 2019-04-01
+  kind: chapter
+  authors: "Souza JRL, Oliveira PR, Anholeto LA, Sodelli LF, Remedio RN, Demetrio CGB, Ribeiro Junior EE, Camargo-Mathias MI"
+  journal: "Ciência da Saúde na Amazônia Ocidental"
+  details: "pp. 74–87"
+  doi: 10.35170/ss.ed.9786580261062.06
+  categories: ["Plant-based control"]
+
+- title: "Microscopic techniques applied in tick research"
+  path: https://doi.org/10.7476/9788595462861.0002
+  date: 2018-01-01
+  kind: chapter
+  authors: "Anholeto LA, Oliveira PR, Souza JRL, Abreu RMM, Nodari EF, Pereira MC, Calligaris IB, Camargo-Mathias MI"
+  journal: "Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)"
+  details: "pp. 11–23"
+  doi: 10.7476/9788595462861.0002
+  categories: ["Morphology & microscopy"]
+
+- title: "Ticks on the magnifying glass"
+  path: https://doi.org/10.7476/9788595462861.0003
+  date: 2018-01-01
+  kind: chapter
+  authors: "Abreu MR, Travaglini RV, Oliveira PR, Anholeto LA, Matos RS, Sanches GS, Camargo-Mathias MI"
+  journal: "Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)"
+  details: "pp. 25–33"
+  doi: 10.7476/9788595462861.0003
+  categories: ["Morphology & microscopy"]
+
+- title: "Salivary glands in *Rhipicephalus sanguineus* s. l. ticks: morphostructural complexity and functional diversity"
+  path: https://doi.org/10.7476/9788595462861.0005
+  date: 2018-01-01
+  kind: chapter
+  authors: "Furquim KCS, Anholeto LA, Nodari EF, Abreu MR, Camargo-Mathias MI"
+  journal: "Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)"
+  details: "pp. 39–53"
+  doi: 10.7476/9788595462861.0005
+  categories: ["Morphology & microscopy"]
+
+- title: "Generating new individuals I (female reproductive system)"
+  path: https://doi.org/10.7476/9788595462861.0008
+  date: 2018-01-01
+  kind: chapter
+  authors: "Oliveira PR, Anholeto LA, Pereira NRC, Ferreira ARF, Camargo-Mathias MI"
+  journal: "Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)"
+  details: "pp. 67–72"
+  doi: 10.7476/9788595462861.0008
+  categories: ["Morphology & microscopy"]
+
+- title: "Generating new individuals II (male reproductive system)"
+  path: https://doi.org/10.7476/9788595462861.0009
+  date: 2018-01-01
+  kind: chapter
+  authors: "Anholeto LA, Sampieri BR, Camargo-Mathias MI"
+  journal: "Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)"
+  details: "pp. 73–76"
+  doi: 10.7476/9788595462861.0009
+  categories: ["Morphology & microscopy"]
+
+- title: "Synthetic acaricides"
+  path: https://doi.org/10.7476/9788595462861.0012
+  date: 2018-01-01
+  kind: chapter
+  authors: "Oliveira PR, Nodari EF, Pereira MC, Pereira NRC, Anholeto LA, Abreu MR, Oliveira SAR, Arnosti A, Santos JP, Camargo-Mathias MI"
+  journal: "Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)"
+  details: "pp. 87–117"
+  doi: 10.7476/9788595462861.0012
+  categories: ["Synthetic acaricides"]
+
+- title: "Natural acaricides"
+  path: https://doi.org/10.7476/9788595462861.0013
+  date: 2018-01-01
+  kind: chapter
+  authors: "Oliveira PR, Anholeto LA, Souza JRL, Remedio RN, Matos RS, Cunha ELR, Arnosti A, Oliveira SAR, Camargo-Mathias MI"
+  journal: "Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)"
+  details: "pp. 119–136"
+  doi: 10.7476/9788595462861.0013
+  categories: ["Plant-based control"]
+
+- title: "A new view on the biosynthetic/secretory plurality of the salivary glands: bioactive molecules in *Rhipicephalus sanguineus* s. l. ticks"
+  path: https://doi.org/10.7476/9788595462861.0014
+  date: 2018-01-01
+  kind: chapter
+  authors: "Furquim KCS, Anholeto LA, Abreu MR, Camargo-Mathias MI"
+  journal: "Inside Ticks: Morphophysiology, Toxicology and Therapeutic Perspectives (Editora UNESP)"
+  details: "pp. 137–158"
+  doi: 10.7476/9788595462861.0014
+  categories: ["Tick saliva & tumour cells"]
+
+- title: "Ramnolipídios no controle de pragas de importância médica-veterinária"
+  path: publications.qmd
+  date: 2020-01-01
+  kind: chapter
+  authors: "Oliveira PR, Anholeto LA, Contiero J, Rocha CQ, Monteiro OS, Camargo-Mathias MI"
+  journal: "Saúde do Ensino à Pesquisa (Editora Pasteur)"
+  details: "1: 307–316"
+  categories: ["Morphology & microscopy"]
+
+- title: "O uso de repelentes e acaricidas de origem natural contra carrapatos: uma abordagem One Health"
+  path: publications.qmd
+  date: 2023-12-01
+  kind: other
+  authors: "Anholeto LA, Faraone N"
+  journal: "Revista A Flora (magazine article)"
+  details: "3(2): 5–8"
+  categories: ["Plant-based control", "Education & outreach"]
+
+- title: "Metodologia para avaliação da eficácia de antiparasitários na pastagem: carrapatos de interesse médico veterinário"
+  path: https://doi.org/10.13140/rg.2.2.28421.22249
+  date: 2023-01-01
+  kind: other
+  authors: "Minho AP, Sousa GA, Santos LAL, Anholeto LA, Chagas ACS"
+  journal: "Embrapa, Comunicado Técnico 110 (technical bulletin)"
+  details: ""
+  doi: 10.13140/rg.2.2.28421.22249
+  categories: ["Livestock parasites"]

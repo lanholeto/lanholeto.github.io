@@ -15,3 +15,5 @@ LaTeX: pdfLaTeX
 
 MarkdownWrap: Column
 MarkdownWrapAtColumn: 72
+
+SpellingDictionary: en_CA

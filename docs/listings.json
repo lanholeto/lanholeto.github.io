@@ -1,12 +1,22 @@
 [
   {
-    "listing": "/about/about.html",
-    "items": []
-  },
-  {
     "listing": "/publications/publications.html",
     "items": [
-      "/publications/posts/1/index.html"
+      "/publications/publications.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/publications/publications.html"
+    ]
+  },
+  {
+    "listing": "/science/science.html",
+    "items": [
+      "/science/clonostachys-tick-fungus/index.html",
+      "/science/how-repellents-work/index.html",
+      "/science/jambu-plant/index.html"
     ]
   }
 ]

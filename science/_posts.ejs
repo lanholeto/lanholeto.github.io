@@ -1,0 +1,13 @@
+```{=html}
+<div class="entries list">
+<% for (const item of items) { %>
+<div class="entry" <%= metadataAttrs(item) %>>
+  <div class="entry-year"><%= new Date(item.date).getUTCFullYear() || '' %></div>
+  <div>
+    <p class="entry-title listing-title"><a href="<%- item.path %>"><%= item.title %></a></p>
+    <p class="entry-meta listing-description"><%= item.description %></p>
+  </div>
+</div>
+<% } %>
+</div>
+```

@@ -1,0 +1,94 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Oswald:wght@400;500;600&display=swap');
+
+$paper:  #f0eeeb;   // page background (kept from the original site)
+$ink:    #1a1a1a;
+$soft:   #4d4b47;   // secondary text
+$line:   #d3cfc8;
+$moss:   #2f5a3c;   // the one accent colour: links and buttons
+
+$body-bg: $paper;
+$body-color: $ink;
+$primary: $ink;
+$link-color: $moss;
+$font-family-sans-serif: "Nunito Sans", -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Oswald", "Nunito Sans", sans-serif;
+$headings-font-weight: 500;
+$headings-color: $ink;
+$font-size-root: 17px;
+$navbar-bg: $ink;
+$navbar-fg: #ffffff;
+$navbar-hl: #ffffff;
+$footer-bg: $ink;
+$footer-fg: #e6e3de;
+$h1-font-size: 2.4rem;
+$h2-font-size: 1.6rem;
+$h3-font-size: 1.2rem;
+
+/*-- scss:rules --*/
+body { font-weight: 400; letter-spacing: normal; line-height: 1.65; }
+h1, h2, h3, h4 { letter-spacing: .01em; text-transform: none; text-wrap: balance; }
+h2, .h2 { border-bottom: 0; margin-top: 3rem; padding-bottom: 0; }
+h3 { margin-top: 1.8rem; }
+main p, main li { max-width: 68ch; }
+main a { text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 3px solid $moss; outline-offset: 3px; }
+
+.navbar { font-size: .88rem; }
+.navbar .nav-link { text-transform: none; font-weight: 600; letter-spacing: 0; padding: .5rem .75rem; }
+.navbar-brand { font-family: "Oswald", sans-serif; letter-spacing: .02em; text-transform: none; }
+.navbar-title { font-size: 1.1rem; }
+.nav-footer { font-size: .85rem; }
+.nav-footer a { color: #e6e3de !important; }
+
+.lead-text { font-size: 1.2rem; line-height: 1.55; color: $soft; max-width: 60ch; }
+.quarto-title .subtitle { color: $soft; font-size: 1.15rem; max-width: 60ch; }
+
+// Home: intro beside photo
+.hero { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; padding: clamp(1.5rem, 5vw, 4rem) 0 1rem; }
+.hero-name { font-family: "Oswald", sans-serif; font-weight: 500; font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.1; margin: 0 0 .6rem; }
+.hero .role { font-weight: 600; color: $moss; margin-bottom: 1.2rem; }
+.hero figure, .hero p:has(> img) { margin: 0; }
+.hero img { width: 100%; aspect-ratio: 5 / 6; object-fit: cover; object-position: center 25%; display: block; }
+.actions p { display: flex; flex-wrap: wrap; gap: .75rem; max-width: none; margin-top: 1.6rem; }
+.cta { display: inline-block; padding: .6rem 1.3rem; border: 2px solid $moss; text-decoration: none; font-weight: 700; color: $moss; }
+.cta:hover { background: $moss; color: #fff; }
+.cta.solid { background: $moss; color: #fff; }
+.cta.solid:hover { background: $ink; border-color: $ink; }
+
+// Two-column definition-style rows (home, about, cv)
+.rows > section, .rows > div { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0 2rem; border-top: 1px solid $line; padding: 1.3rem 0; }
+.rows > section > h3 { margin: 0; font-size: 1.1rem; line-height: 1.4; grid-row: span 8; }
+.rows > section > *:not(h3) { grid-column: 2; }
+.rows p:last-child, .rows ul:last-child { margin-bottom: 0; }
+
+.quarto-title-block .description { font-size: 1.15rem; color: $soft; }
+.quarto-listing-category-title { font-family: "Nunito Sans", sans-serif; font-size: .95rem; letter-spacing: 0; text-transform: none; }
+.quarto-listing-category .category { padding: .25rem .5rem; margin-bottom: .3rem; }
+.listing-actions-group .form-control, .input-group-text { background: #faf9f7; border-color: $line; color: $ink; }
+
+.about-photo img { width: 100%; }
+
+// Publication and post lists
+.entries { list-style: none; padding: 0; margin: 0; }
+.entry { border-top: 1px solid $line; padding: 1.1rem 0; display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 0 1rem; }
+.entry-year { font-family: "Oswald", sans-serif; color: $soft; font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.entry-title { font-weight: 700; line-height: 1.4; margin: 0; max-width: 75ch; }
+.entry-title a { text-decoration: none; }
+.entry-title a:hover { text-decoration: underline; }
+.entry-meta { font-size: .9rem; color: $soft; margin: .3rem 0 0; max-width: 80ch; }
+.entry-meta strong { color: $ink; }
+.quarto-listing-category .category { border: 1px solid $line; color: $ink; font-size: .82rem; background: transparent; }
+.quarto-listing-category .category.active, .quarto-listing-category .category:hover { background: $moss; border-color: $moss; color: #fff; }
+
+.note { font-size: .9rem; color: $soft; border-top: 1px solid $line; margin-top: 3rem; padding-top: 1rem; }
+
+@media (max-width: 767px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-photo { order: -1; max-width: 17rem; }
+  .rows > section, .rows > div { grid-template-columns: 1fr; }
+  .rows > section > h3 { grid-row: auto; margin-bottom: .5rem; }
+  .rows > section > *:not(h3) { grid-column: 1; }
+  .entry { grid-template-columns: 1fr; }
+}
+

@@ -1,0 +1,21 @@
+---
+title: "Science for everyone"
+subtitle: "Short, plain-language stories about ticks and the research behind them."
+description-meta: "Plain-language articles about ticks, repellents and tick control."
+author: ""
+listing:
+  id: posts
+  contents: "*/index.qmd"
+  template: _posts.ejs
+  sort: "order"
+  feed: true
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {#posts}
+:::
+
+::: {.note}
+Worried about a tick bite? This site shares research, not medical advice. Please see a health professional or the [Government of Canada's Lyme disease pages](https://www.canada.ca/en/public-health/services/diseases/lyme-disease.html).
+:::

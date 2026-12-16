@@ -1,166 +1,57 @@
 ---
-title: "Dr. Luis Anholeto"
-subtitle: Cellular and Molecular Biologist
-image: sidebar/anholeto.jpg
-toc: false
-
-about:
-  template: trestles
-  image-width: 20em
-  image-shape: rectangle
-  id: hero-heading
-  links:
-    - icon: envelope
-      href: mailto:luis.anholeto@cadiau.ca
-    - icon: github
-      href: https://github.com/lanholeto
-    - icon: twitter-x
-      href: https://twitter.com/lanholeto
-    - icon: linkedin
-      href: https://www.linkedin.com/in/lanholeto
-    - icon: mortarboard-fill
-      href: https://scholar.google.com/citations?user=dlkP2zUAAAAJ&hl=en
-    - icon: person-circle
-      href: https://orcid.org/0000-0001-8712-2630
-      
-listing: 
-- id: blog
-  contents: 
-    - "../blog/*/index.qmd"
-    - "../blog/*/index.markdown"
-  sort: date desc
-  type: grid
-  grid-columns: 1
-  categories: false
-  sort-ui: false
-  filter-ui: false
-  fields: [title, subtitle, image]
-  max-items: 1
-  image-height: "200"
-- id: talk
-  contents: 
-    - "../talk/*/index.qmd"
-    - "../talk/*/index.markdown"
-  sort: date desc
-  type: grid
-  grid-columns: 1
-  categories: false
-  sort-ui: false
-  filter-ui: false
-  fields: [title, subtitle, image]
-  max-items: 1
-  image-height: "200"
-- id: publication
-  contents: 
-    - "../publication/*/index.qmd"
-    - "../publication/*/index.markdown"
-  sort: date desc
-  type: grid
-  grid-columns: 1
-  categories: false
-  sort-ui: false
-  filter-ui: false
-  fields: [title, image]
-  max-items: 1
-  image-height: "200"
-  image-placeholder: ../publication/featured.jpg
-- id: project
-  contents: 
-    - "../project/*/index.qmd"
-    - "../project/*/index.markdown"
-  sort: date desc
-  type: grid
-  grid-columns: 1
-  categories: false
-  sort-ui: false
-  filter-ui: false
-  fields: [title, subtitle, image]
-  max-items: 1
-  image-height: "200"
-format: 
-  html: 
-    page-layout: full
-
-header-includes: >
-  <link rel="stylesheet" href="../assets/about.css">
-resources:
-  - ../assets/about.css
+title: "About me"
+description-meta: "Luís Adriano Anholeto: from São Paulo State University to Liverpool, Embrapa and Acadia University."
+aliases:
+  - /about/index.html
+page-layout: full
 ---
 
-::: {#hero-heading}
-<div class="h1">Hey, I'm happy you're here</div>
+::::: {.grid}
+:::: {.g-col-12 .g-col-md-8}
+[I fell in love with ticks as an undergraduate in Brazil. I have been trying to outsmart them ever since.]{.lead-text}
 
-Thanks for stopping by!
+I am a cell and molecular biologist trained in the toxicology, parasitology and morphology of arthropods that matter to human and animal health. Today I manage the laboratory at the [Canadian Tick Research & Innovation Centre](https://faraonelab.github.io/ctric/) (CTRIC) at Acadia University, in Wolfville, Nova Scotia, where I also work as a postdoctoral researcher in [Dr. Nicoletta Faraone's lab](https://faraonelab.github.io/).
 
-I work as a data scientist at the [Urban Health Lab](https://www.urbanhealthlab.org/) at the University of Pennsylvania. My research interests include applications of biomedical and spatial data science in the public and population health fields. 
+My work follows an idea from the bench to the field: find a promising plant compound or microorganism, understand what it does to a tick's cells, organs and behaviour, and help turn it into something people and farmers can use. That means bringing together biology, chemistry, microscopy, nanotechnology and regulation, and working with people from all of them.
 
-My current projects use electronic health record (EHR) and geospatial data to explore how the neighborhood environment and access to urban nature can impact the health of individuals in Philadelphia. Learn more about my research interests in [publications](/publication).
-
-Get in touch by [sending me a note](/contact.qmd)! {{< fa feather-pointed >}}
-
-:::
-
-## About me
-
-::: {.grid}
-
-::: {.g-col-6 #about-me-1}
-
-**Biomedical engineer turned informaticist, curious about all intersections of data and society.**
-
-I enjoy using [R](https://www.r-project.org/about.html) to optimize my data science workflow and have noticed it making guest appearances elsewhere in my life. I'm certified as an [RStudio Tidyverse Instructor](https://education.rstudio.com/trainers/people/canelon+silvia/) and am passionate about R education and data literacy as ways to build power in communities. Keep up with my R tinkering in my [blog](/blog) and presentations in [talks](/talk).
-
-<ul class="fa-ul">
-   <li><span class="fa-li"><i class="fa-solid fa-certificate"></i></span><a href="https://education.rstudio.com/trainers/people/canelon+silvia/">Tidyverse Instructor Certification</a> ∙ RStudio, PBC ∙ 2020</li>
-</ul>
-
-:::
-
-::: {.g-col-6 #about-me-2}
-
-Prior to joining the Urban Health Lab, I developed novel data mining methods to extract meaningful information from the EHR and study health outcomes and disparities in pregnant populations. I'm particularly interested in research that combines biomedical data science with open data sources in ways that prioritize health equity in communities.
-
-<ul class="fa-ul">
-   <li><span class="fa-li"><i class="fa-solid fa-certificate"></i></span><a href="https://www.med.upenn.edu/mbmi/certificate.html">Certificate in Biomedical Informatics</a> ∙ University of Pennsylvania ∙ 2019</li>
-   <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span>Ph.D. in Biomedical Engineering ∙ Purdue University ∙ 2018</li>
-   <li><span class="fa-li"><i class="fa-solid fa-graduation-cap"></i></span>B.S. in Biomedical Engineering ∙ University of Minnesota ∙ 2012</li>
-</ul>
-
-:::
-
-:::
-<!-- end grid -->
-
-## Lately ...
-
-:::: {.grid}
-
-::: {.g-col-3}
-#### Blog
-::: {#blog}
-:::
-[See all &rarr;](../blog){.about-links .subtitle}
-:::
-
-::: {.g-col-3}
-#### Talks
-::: {#talk}
-:::
-[See all &rarr;](../talk){.about-links .subtitle}
-:::
-
-::: {.g-col-3}
-#### Publications
-::: {#publication}
-:::
-[See all &rarr;](../publication){.about-links .subtitle}
-:::
-
-::: {.g-col-3}
-#### Projects
-::: {#project}
-:::
-[See all &rarr;](../project){.about-links .subtitle}
-:::
-
+I care about a One Health approach. Ticks move between wildlife, livestock, pets and people, and their range is growing as the climate warms. Controlling them should not come at the cost of the environment.
 ::::
+
+:::: {.g-col-8 .g-col-md-4 .about-photo}
+![](../img/luis-portrait.jpg){fig-alt="Portrait of Luís Anholeto outdoors, wearing a winter coat and scarf."}
+::::
+:::::
+
+## My path
+
+:::: {.rows}
+### Now: CTRIC
+
+Lab manager of the Canadian Tick Research & Innovation Centre, a new facility at Acadia University for rearing and studying ticks.
+
+### 2022 to now: Acadia
+
+Postdoctoral researcher in Wolfville, Canada. Plant-based repellents, tick-killing fungi, and the tick's sense of smell.
+
+### 2020 to 2022: Embrapa
+
+Postdoctoral researcher at the Brazilian Agricultural Research Corporation in São Carlos. Led the project behind a patented nanoemulsion for controlling cattle ticks.
+
+### 2020: Eurofins
+
+Analytical services specialist in Rio Claro, Brazil, reporting environmental analyses under ISO/IEC 17025.
+
+### 2018 to 2019: University of Liverpool
+
+Honorary research assistant at the Tick Cell Biobank, UK, with Dr. Lesley Bell-Sakyi. Testing a plant compound on tick cells resistant to acaricides.
+
+### 2008 to 2019: UNESP
+
+BSc, teaching degree, master's and PhD at São Paulo State University, Rio Claro, with Dr. Maria Izabel Camargo-Mathias.
+::::
+
+## Working together
+
+I enjoy collaborations that cross disciplines, and I am open to new ones: research projects, product development and testing, teaching, and talks for any audience. I work in English and Portuguese, with basic Spanish.
+
+[Get in touch](../contact/contact.qmd){.cta .solid}

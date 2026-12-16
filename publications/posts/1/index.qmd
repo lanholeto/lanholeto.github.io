@@ -13,14 +13,13 @@ author: Luís Adriano Anholeto;
         Karina Neoob de Carvalho Castro;
         Maria Izabel Camargo-Mathias.
 subtitle: Microscopy Research and Techniques
-date: 10/08/2018 # date is in mm/dd/yyyy
-toc: true
+date: 2018-10-08
+toc: false
 image: jambu.jpg
 ---
 
 ![*Acmella oleracea* plant](jambu.jpg){fig-align="center"}
 
-::: {style="text-align: justify"}
 The present study analyzed the effects of different concentrations of
 *Acmella oleracea* crude ethanolic extract (EEAO) on the development of
 germ cells from semi-engorged *Amblyomma cajennense* females in order to
@@ -43,26 +42,11 @@ The results obtained in this study confirm the cytotoxic potential of
 the ethanolic extract of *A. oleracea* on the germ cells of *A.
 cajennense* females, opening up the possibility to use this extract as
 an alternative to control these ectoparasites.
-:::
 
-:::: {.g-col-12 .g-col-sm-6}
-::: nav-btn
-[Back to Publications](/publications/index.qmd)
+## How to cite
 
- 
+Anholeto LA, de Oliveira PR, Rodrigues RAF, Yamane LT, Castro KNC, Camargo-Mathias MI. Morphological alterations in the ovaries of *Amblyomma cajennense* semi-engorged ticks exposed to ethanolic extract of *Acmella oleracea*. *Microscopy Research and Technique*, 81(11): 1347–1357, 2018. <https://doi.org/10.1002/jemt.23145>
 
-#### How to cite
+[Read the paper](https://doi.org/10.1002/jemt.23145){.cta .solid}
 
-Anholeto LA, Oliveira PR, Rodrigues RAF, Yamane LT, Castro Karina Neoob
-de Carvalho, Camargo-Mathias MI. Morphological alterations in the
-ovaries of *Amblyomma cajennense* semi-engorged ticks exposed to
-ethanolic extract of *Acmella oleracea*. *Microsc Res Tech*. 2018; 81:
-1347–1357. <https://doi.org/10.1002/jemt.23145>
-
- 
-
-<a href="https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/jemt.23145" style="text-decoration: none;">
-<button style="background-color: black; color: white; padding: 10px 20px; font-size: 16px; border-radius: 5px; font-family: 'Oswald', sans-serif; display: block; margin: auto;">
-Download </button> </a>
-:::
-::::
+[Back to publications](../../publications.qmd)
