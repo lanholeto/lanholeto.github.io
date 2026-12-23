@@ -42,7 +42,7 @@ Cell and molecular biologist specializing in tick biology and control. Experienc
 
 **Postdoctoral Researcher**, Veterinary Parasitology Laboratory, Embrapa Southeastern Livestock, São Carlos, Brazil. *July 2020 – February 2022*
 
-- Led the project behind an acaricidal and repellent nanoemulsion for tick control (patent application filed).
+- Led the project behind an acaricidal and repellent nanoemulsion for tick control (Brazilian patent granted in 2026).
 - Carried out toxicological and microscopy studies of natural products and nanoformulations against cattle ticks.
 
 **Analytical Services Specialist I**, Eurofins Brazil Environment Testing, Rio Claro, Brazil. *January 2020 – June 2020*
@@ -80,6 +80,15 @@ Cell and molecular biologist specializing in tick biology and control. Experienc
 - **FAPESP** 2018/08166-9, research internship abroad, 2018–2019. *In vitro* acaricidal activity of spilanthol against tick cell lines.
 - **FAPESP** 2015/01496-5, PhD fellowship, 2015–2019. The acaricide action of jambu.
 - **FAPESP** 2013/00654-0, master's fellowship, 2014–2015. Tick salivary gland extract and tumour cell proliferation.
+- **FAPESP** 2010/16280-9, undergraduate research fellowship, 2010–2012. Morphology and histology of the testes of *Amblyomma cajennense*.
+
+## Research projects
+
+- BIODEFENSE: alternative methods to control ectoparasites of veterinary interest. Embrapa, Brazil, 2019–present. Team member.
+- Parasite-host-environment approach to control anthelmintic resistance in sheep flocks. Embrapa, Brazil, 2021–2026. Team member.
+- Tick cell lines as a substrate for *Anaplasma marginale*. UNESP Jaboticabal, Brazil, 2020–2022. Collaborator.
+- Unraveling the *Ehrlichia canis* life cycle in the *Rhipicephalus sanguineus* tick. UNESP, Brazil, 2018–2019. Team member.
+- Direct and indirect actions of carvacrol and thymol as a control strategy for *Rhipicephalus sanguineus*. UNESP, Brazil, 2015–2018. Team member.
 
 ## Awards
 
@@ -89,9 +98,9 @@ Cell and molecular biologist specializing in tick biology and control. Experienc
 - Third place, bright-field category, III Life Sciences Image Contest, ICB/USP, 2016, for the photograph *Spermatids*.
 - Journal cover, *Microscopy Research and Technique* 79(8), 2016.
 
-## Patent application
+## Patent
 
-Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto KM, Castro KNC, Minho AP, Brito ES, Alves TC, Rodrigues RAF, Rodrigues MVN, Santos AS. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp. PCT/BR2023/050285.
+Pastre JC, Rodrigues RAF, Chagas ACS, Anholeto LA, Correa DS, Santos DM, Rodrigues MVN, Brancaglion GA, Oliveira ASS, Brito ES, Canuto KM, Alves TC, Minho AP, Castro KNC. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp. Brazilian patent BR 10 2022 017075-4, filed 2022, granted 3 March 2026. International application PCT/BR2023/050285.
 
 ## Journal articles
 
@@ -126,7 +135,7 @@ The [full list of courses and certificates](https://lanholeto.github.io/training
 ## Teaching
 
 - **Instructor:** Aging and Cell Death, UNESP, 2017.
-- **Guest lecturer, graduate:** Alternative Control of Cattle and Sheep Parasites, Veterinary Sciences, UNESP Jaboticabal, 2022, 2023 and 2024.
+- **Guest lecturer, graduate:** Alternative Control of Cattle and Sheep Parasites, Veterinary Sciences, UNESP Jaboticabal, 2022, 2023, 2024 and 2025.
 - **Guest lecturer, undergraduate:** Biology, Histology, Developmental Biology and Cell Biology, UNESP, 2014–2016.
 - **Teaching assistant:** Histology (2014–2016), Cell Biology (2015) and Functional Histology (2015), UNESP.
 - **Short courses and workshops:** Practical Training in Histology (2019); training for the UNESP Office of Research (2018); Biological Control Applied to Pests and Vectors of Zoonoses (2018); Cells Up Close, for high school students (2017); Unity and Diversity, for high school students (2016); Fundamentals of Histology and Light Microscopy (2016).
@@ -136,8 +145,8 @@ The [full list of courses and certificates](https://lanholeto.github.io/training
 - **Graduate:** Melissa Carolina Pereira, MSc, UNESP, 2021 (co-advisor).
 - **Undergraduate, Acadia University (co-supervisor):** Jaclyn Delahunt (2025), Creighton Jarvis (2024–2025), Kennedy Jefferson (2024), Leilia Fraser (2024), Bronwyn Naugler (2024), Sophia Blanchard (2023).
 - **Undergraduate, UNESP:** Thais Scopinho Ceccato, honours thesis, 2021 (co-advisor).
-- **High school:** three research interns from public schools, 2019.
-- **Examination committees:** five, at UNESP and UFRRJ, Brazil, 2019–2024.
+- **High school:** three research interns from public schools, 2018–2019.
+- **Examination committees:** undergraduate, master's and doctoral, at UNESP and UFRRJ, Brazil, 2019–2026.
 
 ## Service and outreach
 
