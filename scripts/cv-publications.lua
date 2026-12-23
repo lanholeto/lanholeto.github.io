@@ -1,6 +1,6 @@
 -- Writes cv/_articles.md, cv/_chapters.md and cv/_other.md from publications/publications.yml,
 -- so the website and the CV always show the same list. Runs automatically on render.
--- It also writes cv/_training.md (courses marked `cv: true`) and data/_stats.md (the counts on the home page).
+-- It also writes cv/_training.md (courses marked `cv: true`).
 local function load(path)
   local f = assert(io.open(path, "r"))
   local yml = f:read("*a"); f:close()
@@ -46,11 +46,3 @@ for _, c in ipairs(load("data/courses.yml")) do
   end
 end
 save("cv/_training.md", table.concat(rows))
-
-local function stat(n, label, href) return '<li><a href="' .. href .. '"><strong>' .. n .. "</strong><span>" .. label .. "</span></a></li>\n" end
-save("data/_stats.md", '```{=html}\n<ul class="stats">\n'
-  .. stat(#groups.article, "journal articles", "publications/publications.html")
-  .. stat(#groups.chapter, "book chapters", "publications/publications.html")
-  .. stat(#load("data/talks.yml"), "conference presentations and talks", "training/training.html")
-  .. stat(#load("data/courses.yml"), "courses and certificates", "training/training.html#courses-and-certificates")
-  .. "</ul>\n```\n")

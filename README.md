@@ -16,8 +16,8 @@ Everything that grows over time lives in a data file. Add one block to the file,
 | What is new | File to edit | Where it appears |
 |:--|:--|:--|
 | Paper, chapter, thesis, preprint | `publications/publications.yml` | Home, Publications, CV page, CV PDF |
-| Presentation, abstract, talk | `data/talks.yml` | Talks & training, count on the home page |
-| Course or certificate | `data/courses.yml` | Talks & training, count on the home page; also the CV and its PDF if marked `cv: true` |
+| Presentation, abstract, talk | `data/talks.yml` | Talks & training |
+| Course or certificate | `data/courses.yml` | Talks & training; also the CV and its PDF if marked `cv: true` |
 | Event organized or attended | `data/events.yml` | Talks & training |
 | News story or interview | `data/media.yml` | Home (newest four), Talks & training |
 

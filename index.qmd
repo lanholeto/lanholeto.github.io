@@ -54,12 +54,6 @@ I am a cell and molecular biologist working on better ways to control ticks and 
 ::::::
 :::::::
 
-:::: {.stats-band}
-::: {.wrap}
-{{< include /data/_stats.md >}}
-:::
-::::
-
 ::::: {.wrap}
 ## What I work on
 
