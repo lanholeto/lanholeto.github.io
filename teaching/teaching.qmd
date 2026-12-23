@@ -3,15 +3,32 @@ title: "Teaching and outreach"
 subtitle: "I teach science by starting with a question, then letting students find out for themselves."
 description-meta: "Teaching, mentoring and science outreach by Luís Adriano Anholeto."
 toc: true
+toc-depth: 2
 ---
 
-## How I teach
+## My teaching philosophy
 
-In one biology class I took students to collect water from an artificial lake. Back in the lab, each of them looked at their own sample under the microscope. A single drop of water raised questions about biodiversity, ecology and cells before I explained any of those concepts. They then wrote up their methods and results like a short scientific paper.
+One day I took a biology class outside to collect water from an artificial lake. Back in the lab, everyone put a drop of their own sample under the microscope. I asked questions before I explained anything. From one drop of water we got to biodiversity, ecology, cells and even the physics of how a microscope forms an image. Later they wrote it all up like a short scientific paper, about organisms they had chosen themselves.
 
-That is how I like to teach: curiosity first, then the concept, then practice. People learn in different ways and at different speeds, so I mix discussion, group work, hands-on laboratory sessions and different kinds of assessment, and I ask students regularly what is working.
+I have taught many kinds of classes since I started, and that is still how I want them to feel. People are curious by nature. My job is to give that curiosity something to work on, and to hold back the explanation until someone needs it.
 
-In the lab, mentoring follows the same principle. I set clear goals, meet regularly, and build an environment where it is safe to ask, to disagree and to be wrong.
+### Learning by doing
+
+I know this works because it worked on me. As an undergraduate I went on field courses in the Atlantic Forest, the Cerrado and the Pantanal, and those trips had a big influence on what I did next in my career. So I put as much practical work into a course as I can. When I taught Aging and Cell Death at UNESP, a student commented that the practical classes were "the coolest of all."
+
+### When it gets hard
+
+Histology can be frustrating at first. Every slide looks like the same pink and purple blur. In one lab the students were getting stuck and frustrated, so I stopped the class, gathered everyone around a single slide and worked through it with them, one feature at a time. They practised on simpler slides before moving on to the difficult ones, and by the end they were much more comfortable. I would rather slow down for a while than lose people for the rest of the term.
+
+People also learn at different speeds and show what they know in different ways. Some speak up in a discussion, and others do their best thinking in writing or at the bench. I mix group work, seminars, essays and lab work so that everyone gets a fair chance, and I ask students what is working while there is still time to change it.
+
+### In the lab
+
+Mentoring is teaching too, only slower and closer. I agree on clear goals and deadlines with each student, then I try to find out what they actually care about. I want them to feel safe asking a basic question, disagreeing with me or telling me an experiment went wrong. If they leave able to work and think without me, I have done my part.
+
+### Who gets to do science
+
+I trained as a school teacher as well as a biologist, and I believe education changes people's lives. It should not depend on where someone went to school. That is why I started [First Steps in Science](#first-steps-in-science), which brought public high school students into our university labs.
 
 **Subjects I teach:** cell and molecular biology, histology and histochemistry, parasitology, developmental biology, and microscopy.
 
