@@ -1,0 +1,40 @@
+---
+title: "Talks and training"
+subtitle: "Conference presentations, courses, events and media coverage."
+description-meta: "Conference presentations, courses and certificates, events and media coverage of Luís Adriano Anholeto."
+toc: true
+toc-depth: 2
+listing:
+  - {id: talks, contents: ../data/talks.yml, template: ../data/_talks.ejs, sort: false, page-size: 500, sort-ui: false, filter-ui: false, field-required: [title]}
+  - {id: courses, contents: ../data/courses.yml, template: ../data/_courses.ejs, sort: false, page-size: 500, sort-ui: false, filter-ui: false, field-required: [title]}
+  - {id: organized, contents: ../data/events.yml, include: {role: Organizer}, template: ../data/_events.ejs, sort: false, page-size: 500, sort-ui: false, filter-ui: false, field-required: [title]}
+  - {id: attended, contents: ../data/events.yml, include: {role: Attendee}, template: ../data/_events.ejs, sort: false, page-size: 500, sort-ui: false, filter-ui: false, field-required: [title]}
+  - {id: media, contents: ../data/media.yml, template: ../data/_media.ejs, sort: "date desc", page-size: 500, sort-ui: false, filter-ui: false, field-required: [title]}
+---
+
+## Presentations
+
+Titles are in the language in which the work was presented.
+
+::: {#talks}
+:::
+
+## Courses and certificates
+
+::: {#courses}
+:::
+
+## Events organized
+
+::: {#organized}
+:::
+
+## Events attended
+
+::: {#attended}
+:::
+
+## Media
+
+::: {#media}
+:::

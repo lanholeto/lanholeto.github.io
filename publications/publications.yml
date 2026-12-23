@@ -1,6 +1,6 @@
 # Publication list for the website AND the CV.
 # To add a paper: copy one block, paste it at the top, change the text, then render the site.
-#   kind: article | chapter | other      topics: shown as filters on the Publications page
+#   kind: article | chapter | other | thesis | preprint      topics: shown as filters on the Publications page
 #   *asterisks* make species names italic. `date` controls the order (newest first).
 
 - title: "The Combined Effect of the Association of Extractives from *Schinus lentiscifolius* on the Fungus *Beauveria bassiana* Against the Tick *Rhipicephalus microplus*"
@@ -529,4 +529,70 @@
   journal: "Embrapa, Comunicado Técnico 110 (technical bulletin)"
   details: ""
   doi: 10.13140/rg.2.2.28421.22249
+  categories: ["Livestock parasites"]
+
+- title: "The acaricide action of jambu (*Acmella oleracea*): study of the effects on the morphophysiology of the male and female reproductive systems of *Amblyomma cajennense*"
+  path: publications.qmd
+  date: 2019-01-01
+  kind: thesis
+  authors: "Anholeto LA"
+  journal: "PhD thesis, São Paulo State University (UNESP), Rio Claro (in Portuguese)"
+  details: ""
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Effect of the salivary gland extract of female *Rhipicephalus sanguineus* ticks on the inhibition and proliferation of tumour cells"
+  path: publications.qmd
+  date: 2015-01-01
+  kind: thesis
+  authors: "Anholeto LA"
+  journal: "Master's thesis, São Paulo State University (UNESP), Rio Claro (in Portuguese)"
+  details: ""
+  categories: ["Tick saliva & tumour cells"]
+
+- title: "Analysis of the film *Antz* as a resource for science teaching"
+  path: publications.qmd
+  date: 2014-01-01
+  kind: thesis
+  authors: "Anholeto LA"
+  journal: "Licentiate honours thesis, São Paulo State University (UNESP), Rio Claro (in Portuguese)"
+  details: ""
+  categories: ["Education & outreach"]
+
+- title: "Morpho-histological description of the testes of fed and unfed *Amblyomma cajennense* ticks"
+  path: publications.qmd
+  date: 2012-01-01
+  kind: thesis
+  authors: "Anholeto LA"
+  journal: "BSc honours thesis, São Paulo State University (UNESP), Rio Claro (in Portuguese)"
+  details: ""
+  categories: ["Morphology & microscopy"]
+
+- title: "Acaricidal compounds for *Amblyomma sculptum* control (Brazilian spotted fever agent): An *in vitro* and semi-field comparative study with *Rhipicephalus microplus*"
+  path: https://doi.org/10.2139/ssrn.5649553
+  date: 2025-01-01
+  kind: preprint
+  authors: "Chagas ACS, Sousa GA, Kapritchkoff RTI, Anholeto LA, Santos LAL, Castro VL, Barion-Júnior W, Minho AP"
+  journal: "SSRN"
+  details: "later published in Veterinary Parasitology, 2026"
+  doi: 10.2139/ssrn.5649553
+  categories: ["Livestock parasites"]
+
+- title: "Effect of *Tagetes minuta* essential oil on the central nervous system (synganglion) of unfed *Rhipicephalus sanguineus* sensu lato ticks"
+  path: https://doi.org/10.21203/rs.3.rs-2223090/v1
+  date: 2022-06-01
+  kind: preprint
+  authors: "Cepeda DF, Ascari J, Oliveira MS, Antonioli G, Barcellos T, Anholeto LA, Nunes PH"
+  journal: "Research Square"
+  details: "later published in Experimental and Applied Acarology, 2023"
+  doi: 10.21203/rs.3.rs-2223090/v1
+  categories: ["Plant-based control", "Morphology & microscopy"]
+
+- title: "Investigating the Benefits of Target Selective Treatment by Average Daily Weight Gain Against Gastrointestinal Nematodes in Morada Nova Lambs"
+  path: https://doi.org/10.21203/rs.3.rs-1499122/v1
+  date: 2022-01-01
+  kind: preprint
+  authors: "Santos IB, Anholeto LA, Sousa GA, Nucci AS, Gainza YA, Figueiredo A, Santos LAL, Minho AP, Barioni-Junior W, Esteves SN, Niciura SCM, Chagas ACS"
+  journal: "Research Square"
+  details: "later published in Parasitology Research, 2022"
+  doi: 10.21203/rs.3.rs-1499122/v1
   categories: ["Livestock parasites"]

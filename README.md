@@ -11,7 +11,16 @@ Personal website of Luís Adriano Anholeto, built with [Quarto](https://quarto.o
 
 ## Common changes
 
-- **New paper:** add one block to `publications/publications.yml`. It then appears on the home page, the Publications page, the CV page and the CV PDF.
+Everything that grows over time lives in a data file. Add one block to the file, render, and every page that uses it updates.
+
+| What is new | File to edit | Where it appears |
+|:--|:--|:--|
+| Paper, chapter, thesis, preprint | `publications/publications.yml` | Home, Publications, CV page, CV PDF |
+| Presentation, abstract, talk | `data/talks.yml` | Talks & training, count on the home page |
+| Course or certificate | `data/courses.yml` | Talks & training, count on the home page; also the CV and its PDF if marked `cv: true` |
+| Event organized or attended | `data/events.yml` | Talks & training |
+| News story or interview | `data/media.yml` | Home (newest four), Talks & training |
+
 - **New plain-language post:** copy a folder inside `science/` and edit its `index.qmd`.
-- **CV:** edit `cv/cv.qmd`. Rendering makes both the web page and the PDF.
-- **Colours and fonts:** `theme.scss`.
+- **Rest of the CV** (jobs, education, grants): edit `cv/cv.qmd`. Rendering makes both the web page and the PDF.
+- **Colours and fonts:** the first lines of `theme.scss`. The PDF font is in `fonts/`.

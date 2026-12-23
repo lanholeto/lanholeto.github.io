@@ -1,0 +1,13 @@
+- Project Management. Mitacs, Halifax, Canada, 2025 (16 hours).
+- Mitacs Accelerate Program. Mitacs, Canada, 2024.
+- Standard First Aid, CPR Level C with AED. St. John Ambulance, Canada, 2022 (16 hours).
+- Biological Control of Parasites. Brazilian College of Veterinary Parasitology, 2021 (10 hours).
+- Practical Biostatistics with R. Biorevisei, Brazil, 2020 (34 hours).
+- Tick Cell Culture: Techniques and Application in Research and Development. University of Liverpool, UK, 2019 (21 hours).
+- Use and Handling of Laboratory Animals. University of São Paulo (USP), Brazil, 2018–2019 (60 hours).
+- Real-Time Quantitative PCR (qPCR): Theory and Practice. UNESP, Brazil, 2018 (17 hours).
+- Electron Microscopy and Cell Ultrastructure. UNESP, Brazil, 2018 (60 hours).
+- Pathology and Microbial Control of Arthropods. University of São Paulo (ESALQ/USP), Brazil, 2017 (120 hours).
+- Data Analysis in Ecotoxicology. UNESP, Brazil, 2017 (30 hours).
+- Recombinant Protein Expression: From Gene to Biotechnological Product. UNESP, Brazil, 2016 (40 hours).
+- Microscopy: Basic and Advanced Techniques. TOXOPAT Science & Safety, Brazil, 2016 (22 hours).

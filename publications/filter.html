@@ -1,0 +1,25 @@
+<script>
+(() => {
+  const box = document.getElementById('pub-filters'), list = document.getElementById('pub-list');
+  if (!box || !list) return;
+  box.hidden = false;
+  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const rows = [...list.querySelectorAll('.entry')].map(el => ({ el, text: plain(el.textContent), kind: el.dataset.kind, topics: el.dataset.topics.split('|') }));
+  const state = { kind: '', topic: '' }, search = document.getElementById('pub-search'), count = document.getElementById('pub-count');
+  const update = () => {
+    const words = plain(search.value).split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const r of rows) {
+      const show = (!state.kind || r.kind === state.kind) && (!state.topic || r.topics.includes(state.topic)) && words.every(w => r.text.includes(w));
+      r.el.hidden = !show; r.el.style.display = show ? '' : 'none'; if (show) n++;
+    }
+    count.textContent = n ? `Showing ${n} of ${rows.length}` : 'Nothing matches. Try another word, or set Type and Topic to All.';
+  };
+  box.querySelectorAll('.chips').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    g.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === b));
+    state[g.dataset.group] = b.dataset.value; update();
+  }));
+  search.addEventListener('input', update); update();
+})();
+</script>

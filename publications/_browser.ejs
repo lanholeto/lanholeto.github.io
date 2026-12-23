@@ -1,0 +1,35 @@
+```{=html}
+<%
+const md = s => String(s || '').replace(/\*(.+?)\*/g, '<em>$1</em>');
+const kinds = [['article','Journal articles'],['chapter','Book chapters'],['thesis','Theses'],['preprint','Preprints'],['other','Other']];
+const topics = [...new Set(items.flatMap(i => i.categories || []))].sort();
+%>
+<div class="filters" id="pub-filters" hidden>
+  <label for="pub-search">Search by word or author</label>
+  <input type="search" id="pub-search" autocomplete="off">
+  <fieldset><legend>Type</legend><div class="chips" data-group="kind">
+    <button type="button" class="chip" data-value="" aria-pressed="true">All</button>
+    <% for (const [k, label] of kinds) { %><button type="button" class="chip" data-value="<%= k %>" aria-pressed="false"><%= label %> (<%= items.filter(i => i.kind === k).length %>)</button>
+    <% } %></div></fieldset>
+  <fieldset><legend>Topic</legend><div class="chips" data-group="topic">
+    <button type="button" class="chip" data-value="" aria-pressed="true">All</button>
+    <% for (const t of topics) { %><button type="button" class="chip" data-value="<%= t %>" aria-pressed="false"><%= t %></button>
+    <% } %></div></fieldset>
+</div>
+<p class="result-count" id="pub-count" role="status"></p>
+<div class="entries" id="pub-list">
+<% for (const item of items) {
+  const ext = /^https?:/.test(item.path || '');
+  const year = String(item.date ? new Date(item.date).getUTCFullYear() : '');
+%>
+<div class="entry" data-kind="<%= item.kind %>" data-topics="<%= (item.categories || []).join('|') %>">
+  <div class="entry-year"><%= year %></div>
+  <div>
+    <p class="entry-title"><% if (ext) { %><a href="<%- item.path %>"><%= md(item.title) %></a><% } else { %><%= md(item.title) %><% } %></p>
+    <p class="entry-meta"><%= md(item.authors).replace(/Anholeto LA/g, '<strong>Anholeto LA</strong>') %></p>
+    <p class="entry-meta"><% if (item.kind !== 'article') { %><span class="badge-kind"><%= ({chapter:'Book chapter',thesis:'Thesis',preprint:'Preprint',other:'Other'})[item.kind] %></span><% } %><em><%= item.journal %></em><% if (item.details) { %>, <%= item.details %><% } %></p>
+  </div>
+</div>
+<% } %>
+</div>
+```

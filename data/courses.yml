@@ -1,0 +1,42 @@
+# Courses and certificates. Shown on "Talks and training"; items with `cv: true` also go on the CV and its PDF.
+# To add one: copy a block, paste it at the top, change the text, then render the site.
+#   area: Research methods | Parasitology and control | Professional skills | General
+#   hours is optional. original = the name printed on the certificate (optional).
+
+- {title: "Project Management", original: "Project Management In-Person Workshop", institution: "Mitacs, Halifax, Canada", year: 2025, hours: 16, area: Professional skills, cv: true}
+- {title: "Mitacs Accelerate Program", institution: "Mitacs, Canada", year: 2024, area: Professional skills, cv: true}
+- {title: "Standard First Aid, CPR Level C with AED", institution: "St. John Ambulance, Canada", year: 2022, hours: 16, area: Professional skills, cv: true}
+- {title: "Biological Control of Parasites", original: "Controle biológico de parasitos", institution: "Brazilian College of Veterinary Parasitology", year: 2021, hours: 10, area: Parasitology and control, cv: true}
+- {title: "Practical Biostatistics with R", original: "Bioestatística na Prática Utilizando o Ambiente R", institution: "Biorevisei, Brazil", year: 2020, hours: 34, area: Research methods, cv: true}
+- {title: "Tick Cell Culture: Techniques and Application in Research and Development", institution: "University of Liverpool, UK", year: 2019, hours: 21, area: Parasitology and control, cv: true}
+- {title: "Use and Handling of Laboratory Animals", original: "Capacitação no uso e manejo de animais de laboratório", institution: "University of São Paulo (USP), Brazil", year: "2018–2019", hours: 60, area: Research methods, cv: true}
+- {title: "Real-Time Quantitative PCR (qPCR): Theory and Practice", original: "Fundamentos teóricos e práticos de PCR quantitativa em tempo real", institution: "UNESP, Brazil", year: 2018, hours: 17, area: Research methods, cv: true}
+- {title: "Electron Microscopy and Cell Ultrastructure", original: "Microscopia Eletrônica e Ultraestrutura Celular", institution: "UNESP, Brazil", year: 2018, hours: 60, area: Research methods, cv: true}
+- {title: "Pathology and Microbial Control of Arthropods", original: "Patologia e Controle Microbiano de Artrópodes", institution: "University of São Paulo (ESALQ/USP), Brazil", year: 2017, hours: 120, area: Parasitology and control, cv: true}
+- {title: "Data Analysis in Ecotoxicology", original: "Análises de dados em Ecotoxicologia", institution: "UNESP, Brazil", year: 2017, hours: 30, area: Research methods, cv: true}
+- {title: "XV International Course on Environmental Law", original: "XV Curso Internacional de Direito Ambiental", institution: "UNIMEP, Brazil", year: 2017, hours: 9, area: Professional skills}
+- {title: "XIV International Course on Environmental Law", original: "XIV Curso Internacional de Direito Ambiental", institution: "UNIMEP, Brazil", year: 2016, hours: 9, area: Professional skills}
+- {title: "Recombinant Protein Expression: From Gene to Biotechnological Product", original: "Expressão de proteínas recombinantes: do gene ao produto biotecnológico", institution: "UNESP, Brazil", year: 2016, hours: 40, area: Research methods, cv: true}
+- {title: "Microscopy: Basic and Advanced Techniques", original: "Microscopia - Técnicas Básicas e Avançadas", institution: "TOXOPAT Science & Safety, Brazil", year: 2016, hours: 22, area: Research methods, cv: true}
+- {title: "Fundamentals of Histology and Light Microscopy", original: "Fundamentos da histologia e da microscopia de luz", institution: "UNESP, Brazil", year: 2016, hours: 15, area: Research methods}
+- {title: "Bioinformatics", original: "Bioinformática", institution: "Center for Nuclear Energy in Agriculture (CENA/USP), Brazil", year: 2016, hours: 4, area: Research methods}
+- {title: "IELTS Preparation Course", original: "Curso de inglês preparatório para exame IELTS", institution: "UNESP, Brazil", year: 2016, hours: 24, area: Professional skills}
+- {title: "The Four Steps of the Lattes CV", original: "Os quatro passos do Currículo Lattes", institution: "UNESP, Brazil", year: 2015, hours: 1.5, area: Professional skills}
+- {title: "Bioinformatics", original: "Bioinformática", institution: "UNESP, Brazil", year: 2015, hours: 4, area: Research methods}
+- {title: "Scientific Writing", original: "Comunicação Científica Escrita", institution: "UNESP, Brazil", year: 2012, hours: 8, area: Professional skills}
+- {title: "3D Tools for the Study of Tumour Cells", original: "Ferramentas 3D Para Estudo de Células Tumorais", institution: "UNESP, Brazil", year: 2012, hours: 8, area: Research methods}
+- {title: "Public Employment System for People with Disabilities", original: "Sistema Público de Emprego Pessoas com Deficiência", institution: "São Paulo State Department of Employment and Labour Relations, Brazil", year: 2012, hours: 16, area: General}
+- {title: "Facilitator Training, Time do Emprego Programme", original: "Metodologia do Programa Time do Emprego", institution: "São Paulo State Department of Employment and Labour Relations, Brazil", year: 2011, hours: 80, area: Professional skills}
+- {title: "Excellence in Public Service", original: "Excelência no Atendimento ao Cidadão", institution: "FUMEP, Piracicaba, Brazil", year: 2011, hours: 16, area: Professional skills}
+- {title: "Arthropod Cytogenetics", original: "Citogenética de Artropoda", institution: "UNESP, Brazil", year: 2011, hours: 12, area: Research methods}
+- {title: "Epigenetics in Biology and Medicine", original: "Epigenética em Biologia e Medicina", institution: "UNESP, Brazil", year: 2011, hours: 8, area: Research methods}
+- {title: "Tests for Detecting Mutagenicity", original: "Testes para detecção de mutagenicidade", institution: "UNESP, Brazil", year: 2011, hours: 8, area: Research methods}
+- {title: "Stem Cells", original: "Células tronco", institution: "UNESP, Brazil", year: 2011, hours: 6, area: Research methods}
+- {title: "Macro- and Microevolutionary Processes", original: "Processos macro e micro evolutivos", institution: "UNESP, Brazil", year: 2011, hours: 6, area: Research methods}
+- {title: "Document Standards and Word Processing", original: "Normalização Documentária e Processadores de Texto", institution: "UNESP, Brazil", year: 2011, hours: 3, area: Professional skills}
+- {title: "The Art of Bonsai", original: "A Arte dos Bonsais", institution: "UNESP, Brazil", year: 2011, hours: 8, area: General}
+- {title: "Ikebana", institution: "UNESP, Brazil", year: 2011, hours: 2, area: General}
+- {title: "Study Group on Brazilian Sign Language", original: "Grupo de Estudo sobre Língua Brasileira de Sinais", institution: "CERSURDO, Brazil", year: 2010, hours: 20, area: General}
+- {title: "Antimicrobial Activity of Natural Products", original: "Atividade antimicrobiana de produtos naturais", institution: "UNESP, Brazil", year: 2010, hours: 12, area: Research methods}
+- {title: "Latin for Biologists", original: "Latim para biólogos", institution: "UNESP, Brazil", year: 2008, hours: 12, area: General}
+- {title: "Extraction and Analysis of Seed Reserves", original: "Extração e Análise de Reservas de Sementes", institution: "UNESP, Brazil", year: 2008, hours: 16, area: Research methods}

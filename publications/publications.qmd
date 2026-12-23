@@ -1,25 +1,26 @@
 ---
 title: "Publications"
-subtitle: "Titles link to the paper. Use the filter to search by word or author."
+subtitle: "Journal articles, book chapters, theses and more. Titles link to the paper."
 description-meta: "Peer-reviewed articles, book chapters and other publications by Luís Adriano Anholeto."
 aliases:
   - /publications/index.html
 page-layout: full
+include-after-body: filter.html
 listing:
   id: pubs
   contents: publications.yml
-  template: _entries.ejs
+  template: _browser.ejs
   sort: "date desc"
-  categories: true
+  categories: false
   sort-ui: false
-  filter-ui: true
+  filter-ui: false
   page-size: 100
   field-required: [title]
 ---
 
 You can also find my work on [Google Scholar](https://scholar.google.com/citations?user=dlkP2zUAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-8712-2630). If you cannot open a paper, [write to me](../contact/contact.qmd) and I will gladly send you a copy.
 
-**Patent.** Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto KM, Castro KNC, Minho AP, Brito ES, Alves TC, Rodrigues RAF, Rodrigues MVN, Santos AS. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp, [PCT/BR2023/050285](https://bv.fapesp.br/en/papi-nuplitec/1537/nanoemulsao-acaricida-e-repelente).
+**Patent application.** Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto KM, Castro KNC, Minho AP, Brito ES, Alves TC, Rodrigues RAF, Rodrigues MVN, Santos AS. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp, [PCT/BR2023/050285](https://bv.fapesp.br/en/papi-nuplitec/1537/nanoemulsao-acaricida-e-repelente).
 
 ::: {#pubs}
 :::

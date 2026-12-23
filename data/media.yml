@@ -1,0 +1,15 @@
+# `when` is the text shown; `date` only sets the order.
+# News coverage and interviews. The newest `max-items` in index.qmd show on the home page; all show on "Talks and training".
+- {title: "Lemon eucalyptus oil is an effective tick repellent as fabric spray", outlet: "Entomology Today", date: 2026-03-18, when: "March 2026", url: "https://entomologytoday.org/2026/03/18/lemon-eucalyptus-oil-effective-tick-repellent-fabric-spray"}
+- {title: "Acadia to be home to only dedicated tick-breeding facility in Canada", outlet: "CBC News", date: 2025-10-15, when: "October 2025", url: "https://www.cbc.ca/news/canada/nova-scotia/acadia-university-canadian-tick-research-innovation-centre-9.6950462"}
+- {title: "Fungus showing promise as tick killer, say Acadia researchers", outlet: "CBC News", date: 2025-06-15, when: "June 2025", url: "https://www.cbc.ca/news/canada/nova-scotia/fungus-to-help-with-tick-control-1.7567273"}
+- {title: "Tick-killing fungus research underway at N.S. university", outlet: "CBC News", date: 2024-06-15, when: "June 2024", url: "https://www.cbc.ca/news/canada/nova-scotia/tick-killing-fungus-research-acadia-university-1.7237555"}
+- {title: "Planta eclética, on jambu and tick control (pp. 72–73, in Portuguese)", outlet: "Pesquisa FAPESP", date: 2018-01-15, when: "2018", url: "https://revistapesquisa.fapesp.br/planta-ecletica/"}
+- {title: "Jambu, uma planta eclética", outlet: "Interview", date: 2018-01-10, when: "2018"}
+- {title: "Brasileira descobre que saliva de carrapato pode ser usada contra o câncer", outlet: "Interview", date: 2015-01-05, when: "2015"}
+- {title: "Carrapatos contra o câncer: testes com extrato da saliva do parasita têm obtido sucesso no controle de células tumorais", outlet: "Interview", date: 2015-01-04, when: "2015"}
+- {title: "Carrapato vira aliado contra o câncer", outlet: "Interview", date: 2015-01-03, when: "2015"}
+- {title: "Extrato da saliva do carrapato pode ser aliado no controle de células tumorais", outlet: "Interview", date: 2014-01-05, when: "2014"}
+- {title: "Extrato de glândula de carrapato pode controlar células tumorais", outlet: "Interview", date: 2014-01-04, when: "2014"}
+- {title: "Pesquisadores utilizam carrapatos para ajudar na cura do câncer", outlet: "Interview", date: 2014-01-03, when: "2014"}
+- {title: "Saliva de carrapato pode ajudar na luta contra o câncer", outlet: "Interview", date: 2014-01-02, when: "2014"}

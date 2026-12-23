@@ -1,0 +1,13 @@
+```{=html}
+<div class="entries">
+<% for (const item of items) { %>
+<div class="entry">
+  <div class="entry-year"><%= item.year %></div>
+  <div>
+    <p class="entry-title"><%= item.title %></p>
+    <% if (item.place) { %><p class="entry-meta"><%= item.place %></p><% } %>
+  </div>
+</div>
+<% } %>
+</div>
+```

@@ -1,0 +1,12 @@
+```{=html}
+<div class="entries list">
+<% for (const item of items) { %>
+<div class="entry" style="grid-template-columns:1fr">
+  <div>
+    <p class="entry-title listing-title"><% if (item.url) { %><a href="<%- item.url %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></p>
+    <p class="entry-meta"><%= item.outlet %>, <%= item.when %></p>
+  </div>
+</div>
+<% } %>
+</div>
+```

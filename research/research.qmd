@@ -12,7 +12,7 @@ Plants have been defending themselves against arthropods for a very long time. I
 
 - **Fabric spray.** With an industry partner, we tested a spray based on lemon eucalyptus oil. In arena tests it repelled every tick for up to three days on cotton, and in human trials repellency against blacklegged ticks stayed above 95% for up to a week. [Read the paper](https://doi.org/10.1093/jme/tjag011).
 - **Oil mixtures.** Mixing essential oils does not always help. We mapped which combinations work together against blacklegged ticks and which get in each other's way. [Read the paper](https://doi.org/10.1016/j.ttbdis.2024.102309).
-- **Jambu and spilanthol.** My PhD showed how an extract of the Amazonian herb jambu (*Acmella oleracea*) damages tick reproductive organs. At Embrapa, with chemists in Brazil, we moved on to a [synthetic derivative](https://doi.org/10.1016/j.vetpar.2024.110137) of its active molecule. This work also led to an acaricidal and repellent nanoemulsion (patent PCT/BR2023/050285, Embrapa and Unicamp).
+- **Jambu and spilanthol.** My PhD showed how an extract of the Amazonian herb jambu (*Acmella oleracea*) damages tick reproductive organs. At Embrapa, with chemists in Brazil, we moved on to a [synthetic derivative](https://doi.org/10.1016/j.vetpar.2024.110137) of its active molecule. This work also led to an acaricidal and repellent nanoemulsion (patent application PCT/BR2023/050285, Embrapa and Unicamp).
 - **Nanotechnology.** We packaged acaricides in [zein nanoparticles](https://doi.org/10.1016/j.vetpar.2023.109918), made from a corn protein, aiming for a lower-impact way to control cattle ticks.
 
 ## Fungi that kill ticks

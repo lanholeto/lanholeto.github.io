@@ -11,7 +11,8 @@ format:
     title: "Luís Adriano Anholeto"
     papersize: us-letter
     margin: {x: 1.9cm, y: 1.7cm}
-    mainfont: "Helvetica Neue"
+    mainfont: "Source Sans 3"
+    font-paths: /fonts
     fontsize: 9.2pt
     section-numbering: ""
 ---
@@ -41,7 +42,7 @@ Cell and molecular biologist specializing in tick biology and control. Experienc
 
 **Postdoctoral Researcher**, Veterinary Parasitology Laboratory, Embrapa Southeastern Livestock, São Carlos, Brazil. *July 2020 – February 2022*
 
-- Led the project behind a patented acaricidal and repellent nanoemulsion for tick control.
+- Led the project behind an acaricidal and repellent nanoemulsion for tick control (patent application filed).
 - Carried out toxicological and microscopy studies of natural products and nanoformulations against cattle ticks.
 
 **Analytical Services Specialist I**, Eurofins Brazil Environment Testing, Rio Claro, Brazil. *January 2020 – June 2020*
@@ -83,9 +84,12 @@ Cell and molecular biologist specializing in tick biology and control. Experienc
 ## Awards
 
 - Third place, best oral presentation, XIV Brazilian Symposium on Pharmacognosy, 2023.
+- Maurice Sabelis award, Latin American Society of Acarology, 2016 (two works, co-author).
 - Honourable mention, XXVIII UNESP Undergraduate Research Congress, 2016 (co-author).
+- Third place, bright-field category, III Life Sciences Image Contest, ICB/USP, 2016, for the photograph *Spermatids*.
+- Journal cover, *Microscopy Research and Technique* 79(8), 2016.
 
-## Patent
+## Patent application
 
 Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto KM, Castro KNC, Minho AP, Brito ES, Alves TC, Rodrigues RAF, Rodrigues MVN, Santos AS. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp. PCT/BR2023/050285.
 
@@ -111,13 +115,21 @@ Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto
 - Acaricidal activity of a synthetic spilanthol derivative. XV Jornada Científica, Embrapa São Carlos, Brazil, 2023 (oral).
 - Association of zein nanoparticles with botanical compounds for cattle tick control. Joint ESA, ESC and ESBC Annual Meeting, Vancouver, Canada, 2022 (oral).
 
+The [full list of presentations](https://lanholeto.github.io/training/training.html) is on my website.
+
+## Professional training
+
+{{< include _training.md >}}
+
+The [full list of courses and certificates](https://lanholeto.github.io/training/training.html#courses-and-certificates) is on my website.
+
 ## Teaching
 
 - **Instructor:** Aging and Cell Death, UNESP, 2017.
 - **Guest lecturer, graduate:** Alternative Control of Cattle and Sheep Parasites, Veterinary Sciences, UNESP Jaboticabal, 2022, 2023 and 2024.
 - **Guest lecturer, undergraduate:** Biology, Histology, Developmental Biology and Cell Biology, UNESP, 2014–2016.
 - **Teaching assistant:** Histology (2014–2016), Cell Biology (2015) and Functional Histology (2015), UNESP.
-- **Workshops:** Biological Control Applied to Pests and Vectors of Zoonoses (2018); Fundamentals of Histology and Light Microscopy (2016).
+- **Short courses and workshops:** Practical Training in Histology (2019); training for the UNESP Office of Research (2018); Biological Control Applied to Pests and Vectors of Zoonoses (2018); Cells Up Close, for high school students (2017); Unity and Diversity, for high school students (2016); Fundamentals of Histology and Light Microscopy (2016).
 
 ## Mentoring
 
@@ -131,8 +143,10 @@ Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto
 
 - Founder and organizer, First Steps in Science (*Primeiros Passos na Ciência*), UNESP, 2016 and 2017.
 - Graduate student representative, Graduate Council and Permanent Research Commission, UNESP, 2017–2019.
-- Organizer, UNESP Undergraduate Research Congress, 2016 and 2017; Symposium on Cell and Molecular Biology, 2013, 2015 and 2017.
-- **Reviewer for** *Veterinary Parasitology*, *Environmental Entomology*, *iScience*, *Parasitology International*, *International Journal of Acarology*, *Parasites & Vectors*, *Acta Parasitologica* and *Revista Brasileira de Parasitologia Veterinária*.
+- Organizer, UNESP Undergraduate Research Congress, 2016 and 2017; Symposium on Cell and Molecular Biology, 2013, 2015 and 2017; Workshop on 40 Years of Graduate Studies, Institute of Biosciences, 2016.
+- Reviewer of undergraduate research grants and abstracts, State University of Rio Grande do Sul (UERGS), 2019; judge, UNESP Undergraduate Research Congress, 2016 and 2019.
+- Member, Brazilian Central of Studies on Ticks Morphology (BCSTM) research group, since 2010.
+- **Reviewer for** *Experimental and Applied Acarology*, *Journal of Insect Science*, *Veterinary Parasitology*, *Environmental Entomology*, *iScience*, *Parasitology International*, *International Journal of Acarology*, *Parasites & Vectors*, *Acta Parasitologica* and *Revista Brasileira de Parasitologia Veterinária*.
 
 ## Languages
 

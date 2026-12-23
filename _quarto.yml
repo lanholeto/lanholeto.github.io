@@ -34,6 +34,8 @@ website:
         text: Teaching
       - href: science/science.qmd
         text: Science for everyone
+      - href: training/training.qmd
+        text: Talks & training
       - href: cv/cv.qmd
         text: CV
       - href: contact/contact.qmd
@@ -63,7 +65,7 @@ website:
 
 format:
   html:
-    theme: [lux, theme.scss]
+    theme: [cosmo, theme.scss]
     toc: false
     link-external-newwindow: true
     lang: en-CA
