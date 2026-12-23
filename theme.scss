@@ -1,20 +1,19 @@
 /*-- scss:defaults --*/
-// Palette taken from jambu, the plant of my PhD: deep leaf green with flower yellow.
 // Change the colours here and the whole site follows.
 @import url('https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap');
 
-$leaf:       #0f5a4a;   // main colour: links, buttons, headings accents
-$leaf-deep:  #0a3d33;   // hero, footer
-$leaf-soft:  #e6f1ed;   // tinted panels and chips
-$flower:     #f3b72e;   // accent: used on green only, never as text on white
-$ink:        #17302a;   // body text (a green-black, not pure black)
-$soft:       #4c625c;   // secondary text
-$line:       #d5e2dd;
+$main:       #1b5aa6;   // main colour: links, buttons, headings accents
+$main-deep:  #0e2f5a;   // hero, footer
+$main-soft:  #e9f1fa;   // tinted panels and chips
+$accent:     #7cc4f8;   // accent: used on dark blue only, never as text on white
+$ink:        #16263b;   // body text (a blue-black, not pure black)
+$soft:       #4a5b70;   // secondary text
+$line:       #d5e0ec;
 
 $body-bg: #ffffff;
 $body-color: $ink;
-$primary: $leaf;
-$link-color: $leaf;
+$primary: $main;
+$link-color: $main;
 $font-family-sans-serif: "Source Sans 3", -apple-system, "Segoe UI", sans-serif;
 $headings-font-family: "Figtree", "Source Sans 3", sans-serif;
 $headings-font-weight: 700;
@@ -22,9 +21,9 @@ $headings-color: $ink;
 $font-size-root: 18px;
 $navbar-bg: #ffffff;
 $navbar-fg: $ink;
-$navbar-hl: $leaf;
-$footer-bg: $leaf-deep;
-$footer-fg: #d9e8e3;
+$navbar-hl: $main;
+$footer-bg: $main-deep;
+$footer-fg: #d8e6f5;
 $h1-font-size: 2.3rem;
 $h2-font-size: 1.55rem;
 $h3-font-size: 1.15rem;
@@ -39,14 +38,14 @@ h3 { margin-top: 1.8rem; }
 main p, main li { max-width: 68ch; }
 main a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 main a:hover { text-decoration-thickness: 2px; }
-a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid $flower; outline-offset: 3px; box-shadow: 0 0 0 3px $leaf-deep; border-radius: 4px; }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid $accent; outline-offset: 3px; box-shadow: 0 0 0 3px $main-deep; border-radius: 4px; }
 
 // Navigation
 .navbar { border-bottom: 1px solid $line; font-family: "Figtree", sans-serif; font-size: .86rem; }
 .navbar .nav-link { font-weight: 600; padding: .5rem .7rem; border-radius: 6px; }
-.navbar .nav-link:hover { background: $leaf-soft; }
-.navbar .nav-link.active { color: $leaf; box-shadow: inset 0 -3px 0 $flower; border-radius: 0; }
-.navbar-title { font-weight: 800; font-size: 1.08rem; color: $leaf; letter-spacing: -.01em; }
+.navbar .nav-link:hover { background: $main-soft; }
+.navbar .nav-link.active { color: $main; box-shadow: inset 0 -3px 0 $accent; border-radius: 0; }
+.navbar-title { font-weight: 800; font-size: 1.08rem; color: $main; letter-spacing: -.01em; }
 .nav-footer { font-size: .88rem; border-top: 0; }
 .nav-footer a { color: #ffffff !important; }
 
@@ -54,53 +53,53 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .quarto-title-block .quarto-title .title { font-weight: 800; }
 .quarto-title-block { border-bottom: 1px solid $line; margin-bottom: 2rem; padding-bottom: .6rem; }
 .quarto-title .subtitle, .quarto-title-block .description { color: $soft; font-size: 1.15rem; max-width: 62ch; }
-.lead-text { font-size: 1.3rem; line-height: 1.45; color: $leaf; font-weight: 600; max-width: 46ch; display: block; }
+.lead-text { font-size: 1.3rem; line-height: 1.45; color: $main; font-weight: 600; max-width: 46ch; display: block; }
 
 // Buttons
-.cta { display: inline-block; padding: .62rem 1.25rem; border: 2px solid $leaf; border-radius: 8px; text-decoration: none; font-family: "Figtree", sans-serif; font-weight: 700; font-size: .95rem; color: $leaf; transition: background-color .15s, color .15s; }
-.cta:hover { background: $leaf-soft; color: $leaf-deep; }
-.cta.solid { background: $leaf; color: #fff; }
-.cta.solid:hover { background: $leaf-deep; border-color: $leaf-deep; }
+.cta { display: inline-block; padding: .62rem 1.25rem; border: 2px solid $main; border-radius: 8px; text-decoration: none; font-family: "Figtree", sans-serif; font-weight: 700; font-size: .95rem; color: $main; transition: background-color .15s, color .15s; }
+.cta:hover { background: $main-soft; color: $main-deep; }
+.cta.solid { background: $main; color: #fff; }
+.cta.solid:hover { background: $main-deep; border-color: $main-deep; }
 .actions p { display: flex; flex-wrap: wrap; gap: .75rem; max-width: none; margin: 1.6rem 0 0; }
 
 // Home
 .wrap { max-width: 1140px; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 2rem); }
-.hero-band { background: $leaf-deep; color: #e9f3ef; }
+.hero-band { background: $main-deep; color: #e8f0fa; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; padding-top: clamp(2.2rem, 5vw, 4.2rem); padding-bottom: clamp(2.2rem, 5vw, 4.2rem); }
 .hero h1 { color: #fff; font-weight: 800; font-size: clamp(2.2rem, 4.8vw, 3.5rem); line-height: 1.05; margin: 0 0 .9rem; }
-.hero .role { display: block; color: $flower; font-weight: 600; font-size: 1.08rem; line-height: 1.4; margin-bottom: 1.1rem; }
+.hero .role { display: block; color: $accent; font-weight: 600; font-size: 1.08rem; line-height: 1.4; margin-bottom: 1.1rem; }
 .hero p { font-size: 1.14rem; max-width: 54ch; }
 .hero figure, .hero-photo p { margin: 0; }
 .hero-photo { position: relative; }
-.hero-photo img { width: 100%; aspect-ratio: 1 / 1.08; object-fit: cover; object-position: center 20%; display: block; border-radius: 16px; border-bottom: 6px solid $flower; }
+.hero-photo img { width: 100%; aspect-ratio: 1 / 1.08; object-fit: cover; object-position: center 20%; display: block; border-radius: 16px; border-bottom: 6px solid $accent; }
 .hero .cta { border-color: #ffffff; color: #ffffff; }
 .hero .cta:hover { background: rgba(255,255,255,.12); color: #fff; }
-.hero .cta.solid { background: $flower; border-color: $flower; color: $leaf-deep; }
-.hero .cta.solid:hover { background: #ffcb52; border-color: #ffcb52; color: $leaf-deep; }
+.hero .cta.solid { background: $accent; border-color: $accent; color: $main-deep; }
+.hero .cta.solid:hover { background: #a5d7fb; border-color: #a5d7fb; color: $main-deep; }
 .profiles p { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .95rem; margin: 1.5rem 0 0; }
-.profiles a { color: #d9e8e3; }
+.profiles a { color: #d8e6f5; }
 .profiles a:hover { color: #fff; }
 
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); list-style: none; padding: 0; margin: 0; }
 .stats li { max-width: none; padding: 1.5rem 1rem 1.5rem 0; }
 .stats a { text-decoration: none; color: $soft; display: block; line-height: 1.3; }
 .stats a:hover span { text-decoration: underline; }
-.stats strong { display: block; font-family: "Figtree", sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1.1; color: $leaf; font-variant-numeric: tabular-nums; }
+.stats strong { display: block; font-family: "Figtree", sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1.1; color: $main; font-variant-numeric: tabular-nums; }
 .stats-band { border-bottom: 1px solid $line; }
 
 .themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
-.themes > section, .themes > div { background: $leaf-soft; border-radius: $radius; padding: 1.4rem 1.5rem; }
-.themes h3 { margin: 0 0 .5rem; color: $leaf-deep; font-size: 1.22rem; }
+.themes > section, .themes > div { background: $main-soft; border-radius: $radius; padding: 1.4rem 1.5rem; }
+.themes h3 { margin: 0 0 .5rem; color: $main-deep; font-size: 1.22rem; }
 .themes p:last-child { margin-bottom: 0; }
 
 .split { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 0 clamp(2rem, 5vw, 4rem); }
 
-.feature-band { background: $leaf-soft; margin: 3.5rem 0 0; }
+.feature-band { background: $main-soft; margin: 3.5rem 0 0; }
 .feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; padding-top: 3rem; padding-bottom: 3rem; }
 .feature h2 { margin-top: 0; }
 .feature img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px; display: block; }
 .feature figure, .feature-photo p { margin: 0; }
-.feature .entry { grid-template-columns: 1fr; border-color: #bfd6cd; }
+.feature .entry { grid-template-columns: 1fr; border-color: #c3d5ea; }
 .feature .entry-year { display: none; }
 .closing { padding-top: 3.2rem !important; padding-bottom: 3.5rem !important; }   // Quarto sets its own padding by id
 .closing h2 { margin-top: 0; }
@@ -109,34 +108,34 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 
 // Timeline rows (about, teaching)
 .rows > section, .rows > div { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0 2rem; border-top: 1px solid $line; padding: 1.2rem 0; }
-.rows > section > h3 { margin: 0; font-size: 1.05rem; line-height: 1.4; grid-row: span 8; color: $leaf; }
+.rows > section > h3 { margin: 0; font-size: 1.05rem; line-height: 1.4; grid-row: span 8; color: $main; }
 .rows > section > *:not(h3) { grid-column: 2; }
 .rows p:last-child, .rows ul:last-child { margin-bottom: 0; }
-.about-photo img { width: 100%; border-radius: 16px; border-bottom: 6px solid $flower; }
+.about-photo img { width: 100%; border-radius: 16px; border-bottom: 6px solid $accent; }
 
 // Lists of publications, talks, courses
 .entries { list-style: none; padding: 0; margin: 0; }
 .entry { border-top: 1px solid $line; padding: 1rem 0; display: grid; grid-template-columns: 5.4rem minmax(0, 1fr); gap: 0 1rem; }
-.entry-year { font-family: "Figtree", sans-serif; font-weight: 700; color: $leaf; font-variant-numeric: tabular-nums; }
+.entry-year { font-family: "Figtree", sans-serif; font-weight: 700; color: $main; font-variant-numeric: tabular-nums; }
 .entry-title { font-weight: 600; line-height: 1.4; margin: 0; max-width: 76ch; }
 .entry-title a { text-decoration: none; }
 .entry-title a:hover { text-decoration: underline; }
 .entry-meta { font-size: .93rem; color: $soft; margin: .25rem 0 0; max-width: 84ch; }
 .entry-meta strong { color: $ink; }
-.badge-kind { display: inline-block; background: $leaf-soft; color: $leaf-deep; border-radius: 5px; padding: .05rem .5rem; font-size: .82rem; font-weight: 600; margin-right: .5rem; }
+.badge-kind { display: inline-block; background: $main-soft; color: $main-deep; border-radius: 5px; padding: .05rem .5rem; font-size: .82rem; font-weight: 600; margin-right: .5rem; }
 
 #posts .entry:first-child { border-top: 0; }
 
 // Filters
-.filters { background: $leaf-soft; border-radius: $radius; padding: 1.1rem 1.2rem; margin: 1.5rem 0 1.2rem; }
+.filters { background: $main-soft; border-radius: $radius; padding: 1.1rem 1.2rem; margin: 1.5rem 0 1.2rem; }
 .filters label, .filters legend { font-family: "Figtree", sans-serif; font-weight: 600; font-size: .92rem; margin: 0 0 .35rem; float: none; }
 .filters label { display: block; }
 .filters fieldset { margin-top: .9rem; }
-.filters input { width: 100%; max-width: 32rem; border: 1px solid #8ba89f; border-radius: 8px; padding: .5rem .8rem; background: #fff; color: $ink; }
+.filters input { width: 100%; max-width: 32rem; border: 1px solid #8299b5; border-radius: 8px; padding: .5rem .8rem; background: #fff; color: $ink; }
 .chips { display: flex; flex-wrap: wrap; gap: .45rem; }
-.chip { border: 1px solid #8ba89f; background: #fff; color: $ink; border-radius: 8px; padding: .32rem .75rem; font-size: .9rem; font-weight: 600; }
-.chip:hover { border-color: $leaf; }
-.chip[aria-pressed="true"] { background: $leaf; border-color: $leaf; color: #fff; }
+.chip { border: 1px solid #8299b5; background: #fff; color: $ink; border-radius: 8px; padding: .32rem .75rem; font-size: .9rem; font-weight: 600; }
+.chip:hover { border-color: $main; }
+.chip[aria-pressed="true"] { background: $main; border-color: $main; color: #fff; }
 .result-count { color: $soft; font-size: .95rem; margin: 0 0 .6rem; }
 
 .note { font-size: .93rem; color: $soft; border-top: 1px solid $line; margin-top: 3rem; padding-top: 1rem; }
