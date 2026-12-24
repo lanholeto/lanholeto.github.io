@@ -1,0 +1,13 @@
+- **March 2026** [Lemon eucalyptus oil is an effective tick repellent as fabric spray](https://entomologytoday.org/2026/03/18/lemon-eucalyptus-oil-effective-tick-repellent-fabric-spray). Entomology Today.
+- **October 2025** [Acadia to be home to only dedicated tick-breeding facility in Canada](https://www.cbc.ca/news/canada/nova-scotia/acadia-university-canadian-tick-research-innovation-centre-9.6950462). CBC News.
+- **June 2025** [Fungus showing promise as tick killer, say Acadia researchers](https://www.cbc.ca/news/canada/nova-scotia/fungus-to-help-with-tick-control-1.7567273). CBC News.
+- **June 2024** [Tick-killing fungus research underway at N.S. university](https://www.cbc.ca/news/canada/nova-scotia/tick-killing-fungus-research-acadia-university-1.7237555). CBC News.
+- **2018** [Planta eclética, on jambu and tick control (pp. 72--73, in Portuguese)](https://revistapesquisa.fapesp.br/planta-ecletica/). Pesquisa FAPESP.
+- **2018** Jambu, uma planta eclética. Interview.
+- **2015** Brasileira descobre que saliva de carrapato pode ser usada contra o câncer. Interview.
+- **2015** Carrapatos contra o câncer: testes com extrato da saliva do parasita têm obtido sucesso no controle de células tumorais. Interview.
+- **2015** Carrapato vira aliado contra o câncer. Interview.
+- **2014** Extrato da saliva do carrapato pode ser aliado no controle de células tumorais. Interview.
+- **2014** Extrato de glândula de carrapato pode controlar células tumorais. Interview.
+- **2014** Pesquisadores utilizam carrapatos para ajudar na cura do câncer. Interview.
+- **2014** Saliva de carrapato pode ajudar na luta contra o câncer. Interview.

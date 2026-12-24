@@ -1,5 +1,5 @@
 # `when` is the text shown; `date` only sets the order.
-# News coverage and interviews. The newest `max-items` in index.qmd show on the home page; all show on "Talks and training".
+# News coverage and interviews. The newest `max-items` in index.qmd show on the home page; all show on the CV page and its PDF.
 - {title: "Lemon eucalyptus oil is an effective tick repellent as fabric spray", outlet: "Entomology Today", date: 2026-03-18, when: "March 2026", url: "https://entomologytoday.org/2026/03/18/lemon-eucalyptus-oil-effective-tick-repellent-fabric-spray"}
 - {title: "Acadia to be home to only dedicated tick-breeding facility in Canada", outlet: "CBC News", date: 2025-10-15, when: "October 2025", url: "https://www.cbc.ca/news/canada/nova-scotia/acadia-university-canadian-tick-research-innovation-centre-9.6950462"}
 - {title: "Fungus showing promise as tick killer, say Acadia researchers", outlet: "CBC News", date: 2025-06-15, when: "June 2025", url: "https://www.cbc.ca/news/canada/nova-scotia/fungus-to-help-with-tick-control-1.7567273"}

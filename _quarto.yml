@@ -34,8 +34,6 @@ website:
         text: Teaching
       - href: science/science.qmd
         text: Science communication
-      - href: training/training.qmd
-        text: Talks & training
       - href: cv/cv.qmd
         text: CV
       - href: contact/contact.qmd

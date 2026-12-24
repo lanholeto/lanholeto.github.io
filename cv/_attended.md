@@ -1,0 +1,16 @@
+- **2022** Recent advances in the use of secondary compounds to control animal parasites (symposium).
+- **2019** I Mental Health in Academic Life Day. UNESP Rio Claro, Brazil (8 hours).
+- **2019** VII Cattle Tick Control Workshop.
+- **2017** VI Cattle Tick Control Workshop. Instituto de Zootecnia, Nova Odessa, Brazil (8 hours).
+- **2013** Teaching Internship Meeting for Biology Licentiates. Federal University of São Carlos (UFSCar), Brazil (5 hours).
+- **2013** II Bio Logus Jr. Workshop: Entrepreneurial Lifestyle. UNESP Rio Claro, Brazil (3 hours).
+- **2012** II BioCelMol: Environment and Health. UNESP Rio Claro, Brazil (18 hours).
+- **2011** I BioCelMol: Cell and Molecular Biology Applied to Environmental Studies. UNESP Rio Claro, Brazil (18 hours).
+- **2011** I Cattle Tick Control Workshop. Instituto de Zootecnia, Nova Odessa, Brazil (8 hours).
+- **2011** I Piracicaba Environmental Exhibition. Piracicaba, Brazil.
+- **2011** I Lecture Series: Qualification, Development and Economy in Piracicaba. Piracicaba, Brazil.
+- **2011** I Municipal Workshop on Professional Training. Piracicaba, Brazil.
+- **2010** I Professional Qualification Forum. Piracicaba, Brazil.
+- **2008** Plant Biology Symposium. UNESP Rio Claro, Brazil (10 hours).
+- **2008** XIX Biology Studies Week. UNESP Rio Claro, Brazil (25 hours).
+- **2007** Workshop on Climate Change: Impacts on the Environment, Agriculture and Biodiversity. ESALQ, University of São Paulo, Piracicaba, Brazil (4 hours).

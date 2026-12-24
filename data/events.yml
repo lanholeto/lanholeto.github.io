@@ -1,4 +1,5 @@
-# Events organized and attended (without a presentation). Shown on "Talks and training".
+# Events organized and attended (without a presentation). Shown on the CV page and its PDF.
+#   place and hours are optional
 #   role: Organizer | Attendee
 
 - {title: "First Steps in Science (Primeiros Passos na Ciência)", place: "UNESP Rio Claro, Brazil", year: 2017, role: Organizer}
@@ -11,18 +12,18 @@
 - {title: "IV BioCelMol and I Brazilian Meeting of Graduate Programmes in Cell and Molecular Biology", place: "UNESP Rio Claro, Brazil", year: 2015, role: Organizer}
 - {title: "III BioCelMol, Symposium on Cell and Molecular Biology", place: "UNESP Rio Claro, Brazil", year: 2013, role: Organizer}
 - {title: "Recent advances in the use of secondary compounds to control animal parasites (symposium)", year: 2022, role: Attendee}
-- {title: "I Mental Health in Academic Life Day", year: 2019, role: Attendee}
+- {title: "I Mental Health in Academic Life Day", place: "UNESP Rio Claro, Brazil", year: 2019, hours: 8, role: Attendee}
 - {title: "VII Cattle Tick Control Workshop", year: 2019, role: Attendee}
-- {title: "VI Cattle Tick Control Workshop", year: 2017, role: Attendee}
-- {title: "Teaching Internship Meeting for Biology Licentiates", year: 2013, role: Attendee}
-- {title: "II Bio Logus Jr. Workshop: Entrepreneurial Lifestyle", year: 2013, role: Attendee}
-- {title: "II BioCelMol: Environment and Health", year: 2012, role: Attendee}
-- {title: "I BioCelMol: Cell and Molecular Biology Applied to Environmental Studies", year: 2011, role: Attendee}
-- {title: "I Cattle Tick Control Workshop", year: 2011, role: Attendee}
-- {title: "I Piracicaba Environmental Exhibition", year: 2011, role: Attendee}
-- {title: "I Lecture Series: Qualification, Development and Economy in Piracicaba", year: 2011, role: Attendee}
-- {title: "I Municipal Workshop on Professional Training, Piracicaba", year: 2011, role: Attendee}
-- {title: "I Professional Qualification Forum, Piracicaba", year: 2010, role: Attendee}
-- {title: "Plant Biology Symposium", year: 2008, role: Attendee}
-- {title: "XIX Biology Studies Week", year: 2008, role: Attendee}
-- {title: "Workshop on Climate Change: Impacts on the Environment, Agriculture and Biodiversity", year: 2007, role: Attendee}
+- {title: "VI Cattle Tick Control Workshop", place: "Instituto de Zootecnia, Nova Odessa, Brazil", year: 2017, hours: 8, role: Attendee}
+- {title: "Teaching Internship Meeting for Biology Licentiates", place: "Federal University of São Carlos (UFSCar), Brazil", year: 2013, hours: 5, role: Attendee}
+- {title: "II Bio Logus Jr. Workshop: Entrepreneurial Lifestyle", place: "UNESP Rio Claro, Brazil", year: 2013, hours: 3, role: Attendee}
+- {title: "II BioCelMol: Environment and Health", place: "UNESP Rio Claro, Brazil", year: 2012, hours: 18, role: Attendee}
+- {title: "I BioCelMol: Cell and Molecular Biology Applied to Environmental Studies", place: "UNESP Rio Claro, Brazil", year: 2011, hours: 18, role: Attendee}
+- {title: "I Cattle Tick Control Workshop", place: "Instituto de Zootecnia, Nova Odessa, Brazil", year: 2011, hours: 8, role: Attendee}
+- {title: "I Piracicaba Environmental Exhibition", place: "Piracicaba, Brazil", year: 2011, role: Attendee}
+- {title: "I Lecture Series: Qualification, Development and Economy in Piracicaba", place: "Piracicaba, Brazil", year: 2011, role: Attendee}
+- {title: "I Municipal Workshop on Professional Training", place: "Piracicaba, Brazil", year: 2011, role: Attendee}
+- {title: "I Professional Qualification Forum", place: "Piracicaba, Brazil", year: 2010, role: Attendee}
+- {title: "Plant Biology Symposium", place: "UNESP Rio Claro, Brazil", year: 2008, hours: 10, role: Attendee}
+- {title: "XIX Biology Studies Week", place: "UNESP Rio Claro, Brazil", year: 2008, hours: 25, role: Attendee}
+- {title: "Workshop on Climate Change: Impacts on the Environment, Agriculture and Biodiversity", place: "ESALQ, University of São Paulo, Piracicaba, Brazil", year: 2007, hours: 4, role: Attendee}

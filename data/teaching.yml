@@ -1,0 +1,31 @@
+# Teaching: courses, lectures, workshops. Shown on the CV page and its PDF.
+#   kind: Course | Assistant | Lecture | Workshop      hours and course are optional
+
+- {title: "Tick morphology and chemosensation: behavioural and electrotarsogram responses to natural products and synthetic odorants", kind: Lecture, course: "Alternative Control of Cattle and Sheep Parasites: Current Affairs and Practices", level: "Graduate, Veterinary Sciences", institution: "UNESP, Jaboticabal, and Embrapa, Brazil", year: "2026"}
+- {title: "Morphology and electrophysiology as tools in tick control studies", kind: Lecture, course: "Alternative Control of Cattle and Sheep Parasites: Current Affairs and Practices", level: "Graduate, Veterinary Sciences", institution: "UNESP, Jaboticabal, and Embrapa, Brazil", year: "2025", hours: "2"}
+- {title: "Morphology and electrophysiology as tools in tick control studies", kind: Lecture, course: "Alternative Control of Cattle and Sheep Parasites: Current Affairs and Practices", level: "Graduate, Veterinary Sciences", institution: "UNESP, Jaboticabal, and Embrapa, Brazil", year: "2024", hours: "2"}
+- {title: "Morphology and electrophysiology as tools in tick control studies", kind: Lecture, course: "Alternative Control of Cattle and Sheep Parasites: Current Affairs and Practices", level: "Graduate, Veterinary Sciences", institution: "UNESP, Jaboticabal, and Embrapa, Brazil", year: "2023"}
+- {title: "Laboratory bioassays with *Rhipicephalus microplus* (online short course)", kind: Workshop, level: "Undergraduate and graduate", institution: "Embrapa Southeast Livestock, São Carlos, Brazil", year: "2022", hours: "4"}
+- {title: "Morphology as a tool in toxicological studies in ticks", kind: Lecture, course: "Alternative Control of Cattle and Sheep Parasites: Current Affairs and Practices", level: "Graduate, Veterinary Sciences", institution: "UNESP, Jaboticabal, and Embrapa, Brazil", year: "2022", hours: "2.5"}
+- {title: "Practical classes: *in vitro* acaricide and repellency tests with *Rhipicephalus microplus*", kind: Lecture, course: "Alternative Control of Cattle and Sheep Parasites: Current Affairs and Practices", level: "Graduate, Veterinary Sciences", institution: "UNESP, Jaboticabal, and Embrapa, Brazil", year: "2022", hours: "4"}
+- {title: "Practical training in histology", kind: Workshop, institution: "UNESP, Rio Claro, Brazil", year: "2019"}
+- {title: "Biological control applied to pests and vectors of zoonoses", kind: Workshop, institution: "UNESP, Rio Claro, Brazil", year: "2018"}
+- {title: "Technical training for the staff of the UNESP Research Office", kind: Workshop, institution: "UNESP, Rio Claro, Brazil", year: "2018"}
+- {title: "Aging and Cell Death", kind: Course, level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2017", hours: "60"}
+- {title: "Assembly of histological slides and photo documentation in the bright-field microscope", kind: Lecture, course: "Developmental Biology: Regulatory Mechanisms", level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2016", hours: "4"}
+- {title: "Initial development of multicellular organisms", kind: Lecture, course: "Developmental Biology: Regulatory Mechanisms", level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2016", hours: "4"}
+- {title: "Sex determination mechanisms", kind: Lecture, course: "Developmental Biology: Regulatory Mechanisms", level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2016", hours: "4"}
+- {title: "Prokaryotic and eukaryotic cells", kind: Lecture, course: "Biology", level: "Undergraduate, Environmental Engineering", institution: "UNESP, Rio Claro, Brazil", year: "2016", hours: "4"}
+- {title: "Cell visualization and microscopy", kind: Lecture, course: "Biology", level: "Undergraduate, Environmental Engineering", institution: "UNESP, Rio Claro, Brazil", year: "2016", hours: "4"}
+- {title: "Fundamentals of histology and light microscopy", kind: Workshop, institution: "UNESP, Rio Claro, Brazil", year: "2016", hours: "15"}
+- {title: "Adipose tissue", kind: Lecture, course: "Histology", level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2015", hours: "4"}
+- {title: "Histology (2 semesters)", kind: Assistant, level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2014–2016", hours: "60 each"}
+- {title: "Aging and Cell Death (teaching internship)", kind: Assistant, level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2015", hours: "45"}
+- {title: "Cell staining and visualization techniques", kind: Lecture, course: "Cell Biology", level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2015"}
+- {title: "Fungi", kind: Lecture, course: "Biology", level: "Undergraduate, Environmental Engineering", institution: "UNESP, Rio Claro, Brazil", year: "2015", hours: "4"}
+- {title: "Bacteria", kind: Lecture, course: "Biology", level: "Undergraduate, Environmental Engineering", institution: "UNESP, Rio Claro, Brazil", year: "2015", hours: "3"}
+- {title: "Blood cells", kind: Lecture, course: "Histology", level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2015", hours: "4"}
+- {title: "Cell Biology", kind: Assistant, level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2015", hours: "60"}
+- {title: "Functional Histology", kind: Assistant, level: "Undergraduate, Biology", institution: "UNESP, Rio Claro, Brazil", year: "2015", hours: "60"}
+- {title: "Prokaryotic and eukaryotic cells", kind: Lecture, course: "Biology", level: "Undergraduate, Environmental Engineering", institution: "UNESP, Rio Claro, Brazil", year: "2014", hours: "4"}
+- {title: "Biology (teaching internship)", kind: Assistant, level: "Undergraduate, Environmental Engineering", institution: "UNESP, Rio Claro, Brazil", year: "2014", hours: "60"}

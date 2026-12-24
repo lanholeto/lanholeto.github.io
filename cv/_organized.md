@@ -1,0 +1,9 @@
+- **2017** First Steps in Science (Primeiros Passos na Ciência). UNESP Rio Claro, Brazil.
+- **2017** V BioCelMol, Symposium on Cell and Molecular Biology. UNESP Rio Claro, Brazil.
+- **2017** XXIX UNESP Undergraduate Research Congress. São Paulo, Brazil.
+- **2016** First Steps in Science (Primeiros Passos na Ciência). UNESP Rio Claro, Brazil.
+- **2016** XXVIII UNESP Undergraduate Research Congress, second phase. Rio Claro, Brazil.
+- **2016** Workshop: 40 Years of Graduate Studies at the Institute of Biosciences. UNESP Rio Claro, Brazil.
+- **2016** Fundamentals of Histology and Light Microscopy. UNESP Rio Claro, Brazil.
+- **2015** IV BioCelMol and I Brazilian Meeting of Graduate Programmes in Cell and Molecular Biology. UNESP Rio Claro, Brazil.
+- **2013** III BioCelMol, Symposium on Cell and Molecular Biology. UNESP Rio Claro, Brazil.

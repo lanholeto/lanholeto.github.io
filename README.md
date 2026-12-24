@@ -15,12 +15,13 @@ Everything that grows over time lives in a data file. Add one block to the file,
 
 | What is new | File to edit | Where it appears |
 |:--|:--|:--|
-| Paper, chapter, thesis, preprint | `publications/publications.yml` | Home, Publications, CV page, CV PDF |
-| Presentation, abstract, talk | `data/talks.yml` | Talks & training |
-| Course or certificate | `data/courses.yml` | Talks & training; also the CV and its PDF if marked `cv: true` |
-| Event organized or attended | `data/events.yml` | Talks & training |
-| News story or interview | `data/media.yml` | Home (newest four), Talks & training |
+| Paper, chapter, thesis | `publications/publications.yml` | Home, Publications, CV page, CV PDF |
+| Presentation, abstract, talk | `data/talks.yml` | CV page, CV PDF |
+| Lecture, course taught, workshop | `data/teaching.yml` | CV page, CV PDF |
+| Course or certificate | `data/courses.yml` | CV page, CV PDF |
+| Event organized or attended | `data/events.yml` | CV page, CV PDF |
+| News story or interview | `data/media.yml` | Home (newest four), CV page, CV PDF |
 
 - **New plain-language post:** copy a folder inside `science/` and edit its `index.qmd`.
-- **Rest of the CV** (jobs, education, grants): edit `cv/cv.qmd`. Rendering makes both the web page and the PDF.
+- **Rest of the CV** (jobs, education, grants, projects, supervision, committees, peer review, service): edit `cv/cv.qmd`. Rendering makes both the web page and the PDF.
 - **Colours and fonts:** the first lines of `theme.scss`. The PDF font is in `fonts/`.

@@ -1,6 +1,9 @@
 ---
 title: "Curriculum vitae"
-description-meta: "Curriculum vitae of Luís Adriano Anholeto: appointments, education, grants, publications and teaching."
+description-meta: "Full curriculum vitae of Luís Adriano Anholeto: appointments, education, grants, publications, presentations, teaching, courses, events and media."
+aliases:
+  - /training/training.html
+  - /cv/index.html
 format:
   html:
     toc: true
@@ -32,19 +35,23 @@ Cell and molecular biologist specializing in tick biology and control. Research 
 **Lab Manager**, Canadian Tick Research & Innovation Centre (CTRIC), Acadia University, Wolfville, NS, Canada. *April 2026 – present*
 
 - Manage the laboratory of a new centre dedicated to rearing and studying ticks.
-- Test ticks for pathogens by real-time PCR (qPCR).
+- Test ticks for pathogens by real-time PCR (qPCR), and develop and maintain the standard operating procedures for molecular and tick-rearing work.
+- Train and supervise laboratory users and support research projects.
 
 **Postdoctoral Fellow**, Department of Chemistry, Acadia University, Wolfville, NS, Canada. *March 2022 – March 2026*
 
 - Developed plant-based repellents and acaricides and fungal biocontrol agents against *Ixodes scapularis* and *Dermacentor variabilis*.
 - Designed bioassays and used HPLC, GC-MS, nanoparticle analysis, molecular biology, microscopy and electrophysiology to evaluate products.
 - Isolated a tick-killing strain of *Clonostachys rosea* from field-collected ticks in Nova Scotia.
+- Tested an essential oil fabric spray in laboratory conditions and human trials.
+- Co-supervised six undergraduate researchers.
 - Worked with companies, including AtlanTick and Maskwiomin, on efficacy data for registration with Health Canada's Pest Management Regulatory Agency.
 
 **Postdoctoral Fellow**, Veterinary Parasitology Laboratory, Embrapa Southeastern Livestock, São Carlos, Brazil. *July 2020 – July 2023*
 
 - Led the project behind an acaricidal and repellent nanoemulsion for tick control (Brazilian patent granted in 2026).
 - Carried out toxicological and microscopy studies of natural products and nanoformulations against cattle ticks.
+- Contributed to a five-year project on anthelmintic resistance in sheep.
 
 **Analytical Services Specialist I**, Eurofins ASL (environmental testing), Rio Claro, Brazil. *January 2020 – June 2020*
 
@@ -52,25 +59,34 @@ Cell and molecular biologist specializing in tick biology and control. Research 
 
 **Honorary Research Assistant**, Tick Cell Biobank, University of Liverpool, UK. *October 2018 – January 2019*
 
-- Tested spilanthol on *Rhipicephalus microplus* cell lines with different levels of acaricide resistance.
+- Tested spilanthol on *Rhipicephalus microplus* cell lines with different levels of acaricide resistance. Supervisor: Dr. Lesley Bell-Sakyi.
 
 **Adjunct Professor (limited term)**, São Paulo State University (UNESP), Rio Claro, Brazil. *August 2017 – December 2017*
 
-- Designed and taught the undergraduate course Aging and Cell Death.
+- Designed and taught the undergraduate course Aging and Cell Death (60 hours): lectures, laboratory classes and seminars.
 
 **Laboratory Manager (as PhD student)**, UNESP, Rio Claro, Brazil. *April 2015 – May 2019*
 
 - Managed tick colonies, equipment and a team of undergraduate and graduate students.
+- Designed bioassays with essential oils and plant extracts, and carried out DNA and RNA extraction, PCR, qPCR, cell culture and microscopy.
+
+**Research placement (as PhD student)**, Multidisciplinary Centre for Chemical, Biological and Agricultural Research (CPQBA), University of Campinas (Unicamp), Brazil. *2016*
+
+- Prepared the ethanolic extract of jambu (*Acmella oleracea*) used in the doctoral research.
+
+**Employment Officer**, City Hall of Piracicaba, Brazil. *2009 – 2013*
+
+- Identified job vacancies, built partnerships with employers and taught job-search groups in the public programme Time do Emprego.
 
 ## Education
 
-**PhD, Cell and Molecular Biology**, UNESP, Brazil, 2019. The acaricide action of jambu (*Acmella oleracea*): effects on the morphophysiology of the male and female reproductive systems of *Amblyomma cajennense* ticks. Advisor: Dr. Maria Izabel Camargo-Mathias. Research period at the University of Liverpool, UK, with Dr. Lesley Bell-Sakyi.
+**PhD, Cell and Molecular Biology**, UNESP, Brazil, 2019. The acaricide action of jambu (*Acmella oleracea*): effects on the morphophysiology of the male and female reproductive systems of *Amblyomma cajennense* ticks. Advisor: Dr. Maria Izabel Camargo-Mathias. Co-advisor: Dr. Patricia Rosa de Oliveira. Research period at the University of Liverpool, UK, with Dr. Lesley Bell-Sakyi.
 
-**MPhil, Cell and Molecular Biology**, UNESP, Brazil, 2015. Effect of the salivary gland extract of female *Rhipicephalus sanguineus* on the inhibition and proliferation of tumour cells. Advisor: Dr. Maria Izabel Camargo-Mathias.
+**MPhil, Cell and Molecular Biology**, UNESP, Brazil, 2015. Effect of the salivary gland extract of female *Rhipicephalus sanguineus* on the inhibition and proliferation of tumour cells. Advisor: Dr. Maria Izabel Camargo-Mathias. Co-advisor: Dr. Karen Cristiane Martinez de Moraes.
 
-**Licentiate degree, Biological Sciences (education)**, UNESP, Brazil, 2014.
+**Licentiate degree, Biological Sciences (education)**, UNESP, Brazil, 2014. Analysis of the film *Antz* as a resource for science teaching. Advisor: Dr. José Euzébio de Oliveira Souza Aragão.
 
-**BSc (Honours), Biological Sciences**, UNESP, Brazil, 2012.
+**BSc (Honours), Biological Sciences**, UNESP, Brazil, 2012. Morpho-histological description of the testes of fed and unfed *Amblyomma cajennense* ticks. Advisor: Dr. Maria Izabel Camargo-Mathias.
 
 ## Grants and fellowships
 
@@ -86,23 +102,31 @@ Cell and molecular biologist specializing in tick biology and control. Research 
 ## Research projects
 
 - NSERC Alliance grant ALLRP 586763-23, with Mitacs and AtlanTick. Acadia University, Canada, 2024–2026. Principal investigator: Dr. Nicoletta Faraone. Role: postdoctoral fellow.
-- BIODEFENSE: alternative methods to control ectoparasites of veterinary interest. Embrapa, Brazil, 2019–present. Team member.
-- Parasite-host-environment approach to control anthelmintic resistance in sheep flocks. Embrapa, Brazil, 2021–2026. Team member.
-- Tick cell lines as a substrate for *Anaplasma marginale*. UNESP Jaboticabal, Brazil, 2020–2022. Collaborator.
-- Unraveling the *Ehrlichia canis* life cycle in the *Rhipicephalus sanguineus* tick. UNESP, Brazil, 2018–2019. Team member.
-- Direct and indirect actions of carvacrol and thymol as a control strategy for *Rhipicephalus sanguineus*. UNESP, Brazil, 2015–2018. Team member.
+- Parasite-host-environment approach to control anthelmintic resistance in sheep flocks. Embrapa, São Carlos, Brazil, 2021–2026. With Dr. Simone Cristina Méo Niciura and Dr. Ana Carolina de Souza Chagas. Role: team member.
+- BIODEFENSE: alternative methods to control ectoparasites of veterinary interest. Embrapa, São Carlos, Brazil, 2019–present. Coordinator: Dr. Ana Carolina de Souza Chagas. Role: team member.
+- Nanotechnology applied for the development of botanical acaricides and repellents against ticks. Acadia University, Canada, 2022–2023. With Dr. Nicoletta Faraone and Dr. N. Kirk Hillier. Role: postdoctoral fellow.
+- Tick cell lines as a substrate for the growth, maintenance and protein expression profile of *Anaplasma marginale*. UNESP, Jaboticabal, Brazil, 2020–2022. With Dr. Darci Moraes Barros Battesti. Role: collaborator.
+- Unraveling the *Ehrlichia canis* life cycle in the *Rhipicephalus sanguineus* (tropical lineage) tick. UNESP, Rio Claro, Brazil, 2018–2019. Coordinator: Dr. Maria Izabel Camargo-Mathias. Role: team member.
+- *In vitro* acaricidal activity of spilanthol against tick cell lines. University of Liverpool, UK, 2018–2019. With Dr. Lesley Bell-Sakyi. Role: PhD fellow.
+- Effects of rhamnolipids on the male and female reproductive systems of *Rhipicephalus sanguineus* ticks (two high school research projects). UNESP, Rio Claro, Brazil, 2018–2019. With Dr. Maria Izabel Camargo-Mathias. Role: team member.
+- Direct and indirect actions of carvacrol and thymol as a control strategy for *Rhipicephalus sanguineus*. UNESP, Rio Claro, Brazil, 2015–2018. With Dr. Maria Izabel Camargo-Mathias. Role: team member.
+
+**Outreach projects**
+
+- First Steps in Science (*Primeiros Passos na Ciência*), 2016 and 2017. UNESP, Rio Claro, Brazil. Coordinator: Dr. Diogo Cavalcanti Cabral de Mello. Role: founder and organizer.
 
 ## Awards
 
 - Third place, best oral presentation, XIV Brazilian Symposium on Pharmacognosy, 2023.
-- Maurice Sabelis award, Latin American Society of Acarology, 2016 (two works, co-author).
-- Honourable mention, XXVIII UNESP Undergraduate Research Congress, 2016 (co-author).
+- Maurice Sabelis Award, Latin American Society of Acarology, 2016 (co-author). Morphological analysis and lipid presence on Gené's organ of *Rhipicephalus sanguineus* exposed to thymol.
+- Maurice Sabelis Award, Latin American Society of Acarology, 2016 (co-author). Action of the salivary gland extract of *Rhipicephalus sanguineus* on Walker 256 tumour cells.
+- Honourable mention, XXVIII UNESP Undergraduate Research Congress, 2016 (co-author). Osmium-imidazole for lipid staining in tick salivary glands.
 - Third place, bright-field category, III Life Sciences Image Contest, ICB/USP, 2016, for the photograph *Spermatids*.
 - Journal cover, *Microscopy Research and Technique* 79(8), 2016.
 
 ## Patent
 
-Pastre JC, Rodrigues RAF, Chagas ACS, Anholeto LA, Correa DS, Santos DM, Rodrigues MVN, Brancaglion GA, Oliveira ASS, Brito ES, Canuto KM, Alves TC, Minho AP, Castro KNC. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp. Brazilian patent BR 10 2022 017075-4, filed 2022, granted 3 March 2026. International application PCT/BR2023/050285.
+Pastre JC, Rodrigues RAF, Chagas ACS, Anholeto LA, Correa DS, Santos DM, Rodrigues MVN, Brancaglion GA, Oliveira ASS, Brito ES, Canuto KM, Alves TC, Minho AP, Castro KNC. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp. Brazilian patent BR 10 2022 017075-4, filed 26 August 2022, granted 3 March 2026. International application PCT/BR2023/050285.
 
 ## Journal articles
 
@@ -112,55 +136,125 @@ Pastre JC, Rodrigues RAF, Chagas ACS, Anholeto LA, Correa DS, Santos DM, Rodrigu
 
 {{< include _chapters.md >}}
 
+## Theses
+
+{{< include _thesis.md >}}
+
 ## Other publications
 
 {{< include _other.md >}}
 
-## Selected presentations
+## Presentations
 
-- Repellent efficacy of a novel essential oil-based fabric spray formulation against *Ixodes scapularis* and *Dermacentor variabilis* ticks in laboratory conditions and human trials. TickNet Canada Scientific Symposium, Gatineau, Canada, 2026 (poster).
-- Repellent efficacy of a novel essential oil-based fabric spray formulation against *Ixodes scapularis* and *Dermacentor variabilis* ticks in laboratory conditions and human trials. Atlantic Canada Association of Parasitologists, Pictou, Canada, 2025 (oral).
-- Host volatiles and their effects on tick responses. XV Brazilian Symposium on Pharmacognosy, São Paulo, Brazil, 2025 (poster).
-- Effect of temperature and humidity on tick response to repellents and acaricides: implications of climate change for tick control strategies. Atlantic Canada Association of Parasitologists, Wolfville, Canada, 2024 (oral).
-- Isolation and identification of *Clonostachys rosea* from deceased ticks. 63rd Annual Meeting of the Canadian Society of Zoologists, Moncton, Canada, 2024 (poster).
-- Isolation of *Clonostachys rosea* from deceased ticks. TickNet Canada Scientific Symposium, Toronto, Canada, 2023 (poster).
-- *In vitro* evaluation of essential oils and their binary mixtures against *Ixodes scapularis*. XIV Brazilian Symposium on Pharmacognosy, Maranhão, Brazil, 2023 (oral, third place).
-- Acaricidal activity of a synthetic spilanthol derivative. XV Jornada Científica, Embrapa São Carlos, Brazil, 2023 (oral).
-- Association of zein nanoparticles with botanical compounds for cattle tick control. Joint ESA, ESC and ESBC Annual Meeting, Vancouver, Canada, 2022 (oral).
+{{< include _talks.md >}}
 
-The [full list of presentations](https://lanholeto.github.io/training/training.html) is on my website.
+## Scientific reports and research proposals
 
-## Professional training
-
-{{< include _training.md >}}
-
-The [full list of courses and certificates](https://lanholeto.github.io/training/training.html#courses-and-certificates) is on my website.
+- **2018** Research proposal (FAPESP 2018/08166-9): *in vitro* acaricidal activity of spilanthol against *Rhipicephalus microplus* cell lines. With Camargo-Mathias MI.
+- **2016–2017** Three scientific reports to FAPESP (2015/01496-5) on the acaricide action of jambu (*Acmella oleracea*) in *Amblyomma cajennense*. With Camargo-Mathias MI and Oliveira PR.
+- **2015** Research proposal (FAPESP 2015/01496-5): the acaricide action of jambu and its effects on the reproductive systems of *Amblyomma cajennense*. With Oliveira PR and Camargo-Mathias MI.
+- **2015** Research proposal: direct and indirect actions of carvacrol and thymol as a control strategy for *Rhipicephalus sanguineus*. With Camargo-Mathias MI, Arnosti A, Oliveira PR and others.
+- **2014–2015** Two scientific reports to FAPESP (2013/00654-0) on tick salivary gland extract and tumour cell lines. With Moraes KCM and Camargo-Mathias MI.
+- **2014** Research proposal: morphology and physiology of tumour cell lines exposed to the salivary gland extract of *Rhipicephalus sanguineus*. With Matos APA and Camargo-Mathias MI.
+- **2013** Research proposal (FAPESP 2013/00654-0): action of the salivary gland extract of *Rhipicephalus sanguineus* on tumour cell lines. With Moraes KCM and Camargo-Mathias MI.
 
 ## Teaching
 
-- **Instructor:** Aging and Cell Death, UNESP, 2017.
-- **Guest lecturer, graduate:** Alternative Control of Cattle and Sheep Parasites, Veterinary Sciences, UNESP Jaboticabal, 2022 to 2026, every year.
-- **Guest lecturer, undergraduate:** Biology, Histology, Developmental Biology and Cell Biology, UNESP, 2014–2016.
-- **Teaching assistant:** Histology (2014–2016), Cell Biology (2015) and Functional Histology (2015), UNESP.
-- **Short courses and workshops:** Laboratory Bioassays with *Rhipicephalus microplus*, Embrapa, online (2022); Practical Training in Histology (2019); training for the UNESP Office of Research (2018); Biological Control Applied to Pests and Vectors of Zoonoses (2018); Cells Up Close, for high school students (2017); Unity and Diversity, for high school students (2016); Fundamentals of Histology and Light Microscopy (2016).
+{{< include _teaching.md >}}
 
-## Mentoring
+## Supervision
 
-- **Graduate:** Melissa Carolina Pereira, MSc, UNESP, 2021 (co-advisor).
-- **Undergraduate, Acadia University (co-supervisor):** Jaclyn Delahunt (2025), Creighton Jarvis (2024–2025), Kennedy Jefferson (2024), Leilia Fraser (2024), Bronwyn Naugler (2024), Sophia Blanchard (2023).
-- **Undergraduate, UNESP:** Thais Scopinho Ceccato, honours thesis, 2021 (co-advisor).
-- **High school:** three research interns from public schools, 2018–2019.
-- **Examination committees:** undergraduate, master's and doctoral, at UNESP and UFRRJ, Brazil, 2019–2026.
+### Graduate
 
-## Service and outreach
+- **2021** Melissa Carolina Pereira, MSc, UNESP, Brazil (co-advisor). Essential oils of *Egletes viscosa* and *Lippia schaueriana* against *Rhipicephalus sanguineus* ticks.
 
-- Founder and organizer, First Steps in Science (*Primeiros Passos na Ciência*), UNESP, 2016 and 2017.
-- Graduate student representative, Graduate Council and Permanent Research Commission, UNESP, 2017–2019.
-- Chair, Parasitology session, 63rd Annual Meeting of the Canadian Society of Zoologists, Moncton, Canada, 2024.
-- Organizer, UNESP Undergraduate Research Congress, 2016 and 2017; Symposium on Cell and Molecular Biology, 2013, 2015 and 2017; Workshop on 40 Years of Graduate Studies, Institute of Biosciences, 2016.
-- Reviewer of undergraduate research grants and abstracts, State University of Rio Grande do Sul (UERGS), 2019; judge, UNESP Undergraduate Research Congress, 2016 and 2019.
-- Member, Brazilian Central of Studies on Ticks Morphology (BCSTM) research group, since 2010.
-- **Reviewer for** *Experimental and Applied Acarology*, *Journal of Insect Science*, *Veterinary Parasitology*, *Environmental Entomology*, *iScience*, *Parasitology International*, *International Journal of Acarology*, *Parasites & Vectors*, *Acta Parasitologica* and *Revista Brasileira de Parasitologia Veterinária*.
+### Undergraduate
+
+- **2025** Jaclyn Delahunt, Acadia University, Canada (co-supervisor).
+- **2024–2025** Creighton Jarvis, Acadia University, Canada (co-supervisor).
+- **2024** Kennedy Jefferson, Acadia University, Canada (co-supervisor).
+- **2024** Leilia Fraser, Acadia University, Canada (co-supervisor).
+- **2024** Bronwyn Naugler, Acadia University, Canada (co-supervisor).
+- **2023** Sophia Blanchard, Acadia University, Canada (co-supervisor).
+- **2021** Thais Scopinho Ceccato, honours thesis, UNESP, Brazil (co-advisor). Effects of jambu (*Acmella oleracea*) extract on *Amblyomma cajennense*.
+
+### High school
+
+- **2018–2019** Three research interns from public schools in Rio Claro, Brazil.
+
+## Examination committees
+
+- **2026** Velizie Caldarelli Vazquez, MSc, UNESP, Jaboticabal, Brazil. Comparative larvicidal efficacy of essential oils rich in monoterpenes and phenolic compounds against the ticks *Amblyomma sculptum* and *Rhipicephalus microplus*.
+- **2024** Bianca Augusto de Souza, MSc, Federal Rural University of Rio de Janeiro (UFRRJ), Brazil. Chemical composition of the essential oil of *Schinus terebinthifolius* and its activity against *Leishmania* *in vitro*.
+- **2023** Leonardo Aparecido Lima dos Santos, MSc, UNESP, Jaboticabal, Brazil. Photodynamic therapy and laser equipment for the control of *Rhipicephalus (Boophilus) microplus*.
+- **2023** João Vitor Carvalho Constantini, MSc qualifying examination, UNESP, Brazil. Acaricidal effect of coffee (*Coffea arabica*) residue extracts on *Rhipicephalus microplus*.
+- **2021** Ana Victória Gonçalves, undergraduate thesis, UNESP, Brazil. Chemical and herbal drugs against *Rhipicephalus microplus* *in vitro*.
+- **2019** Cleiton Pereira de Souza, PhD, UNESP, Rio Claro, Brazil. Toxic potential of vinasse after phytoremediation with *Eichhornia crassipes*.
+- **2019** Iago Bueno da Silva, PhD project evaluation, UNESP, Rio Claro, Brazil.
+
+## Peer review and evaluation
+
+### Journals
+
+- *Veterinary Parasitology*, 2025–2026
+- *iScience*, 2026
+- *Environmental Entomology*, 2026
+- *Revista Brasileira de Parasitologia Veterinária*, 2023–2026
+- *Experimental and Applied Acarology*, 2022–2025
+- *Parasitology International*, 2025
+- *International Journal of Acarology*, 2025
+- *Acta Parasitologica*, 2023–2024
+- *Frontiers in Pharmacology*, 2024
+- *Journal of Insect Science*, 2022–2023
+- *Parasites & Vectors*, 2018, 2021 and 2022
+
+### Grants, abstracts and congresses
+
+- **2019** Project reviewer, undergraduate research fellowships (Edital 28/2018), State University of Rio Grande do Sul (UERGS), Brazil.
+- **2019** Reviewer of five works, 9th SIEPEX, UERGS, Brazil.
+- **2019** Reviewer, XXXI UNESP Undergraduate Research Congress, first phase, Rio Claro, Brazil.
+- **2016** Reviewer, XXVIII UNESP Undergraduate Research Congress, Rio Claro, Brazil.
+
+## Academic service
+
+- **2024** Chair, Parasitology session, 63rd Annual Meeting of the Canadian Society of Zoologists, Moncton, Canada.
+- **2017–2019** Graduate student representative (full member), Graduate Council, Cell and Molecular Biology, UNESP, Rio Claro, Brazil. Two terms.
+- **2017–2019** Graduate student representative (alternate member), Permanent Research Committee, Institute of Biosciences, UNESP, Rio Claro, Brazil. Two terms.
+- **Since 2010** Member, Brazilian Central of Studies on Ticks Morphology (BCSTM) research group.
+
+## Outreach
+
+- **2019** The microscope as a tool for the study of the cell. Lecture, IV First Steps in Science, UNESP, Rio Claro, Brazil (6 hours).
+- **2019** Getting to know UNESP Rio Claro: microscopy. Practical class, Worker's Week, UNESP, Rio Claro, Brazil (4 hours).
+- **2017** Cells up close, from the cytoplasm to the nucleus. Course for high school students, First Steps in Science, UNESP, Rio Claro, Brazil.
+- **2016** Cells up close: an introduction to bright-field microscopy. Lecture, UNESP, Rio Claro, Brazil.
+- **2016** Unity and diversity: the cell up close. Course for high school students, First Steps in Science, UNESP, Rio Claro, Brazil.
+- **2015** Fundamentals of cell biology and microscopy. Lecture for students of the public school EE Prof. Délcio Báccaro, Rio Claro, Brazil.
+
+## Events organized
+
+{{< include _organized.md >}}
+
+## Events attended
+
+Conferences where I presented work are listed under Presentations.
+
+{{< include _attended.md >}}
+
+## Courses and certificates
+
+{{< include _training.md >}}
+
+## Media
+
+{{< include _media.md >}}
+
+## Technical skills
+
+- **Efficacy and safety testing:** repellency and acaricide bioassays, laboratory and human trials, toxicology of natural extracts, tests on cell lines, tick colony maintenance.
+- **Molecular and cell biology:** DNA and RNA extraction, PCR and real-time PCR (qPCR), including pathogen detection in ticks, cell culture including tick cell lines, histology, immunohistochemistry, SEM, TEM and confocal microscopy.
+- **Analytical chemistry and formulation:** HPLC, GC-MS, UV-Vis, nanoparticle analysis, plant-based and nanoemulsion formulations.
+- **Regulatory and quality:** efficacy data for pesticide registration in Canada and Brazil, ISO/IEC 17025 reporting, standard operating procedures, equipment maintenance and calibration.
 
 ## Languages
 

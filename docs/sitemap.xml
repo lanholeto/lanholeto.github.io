@@ -1,55 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lanholeto.github.io/training/training.html</loc>
-    <lastmod>2026-12-24T02:52:36.636Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/science/science.html</loc>
-    <lastmod>2026-12-24T02:52:36.637Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/science/how-repellents-work/index.html</loc>
-    <lastmod>2026-12-24T02:52:36.638Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/research/research.html</loc>
-    <lastmod>2026-12-24T02:53:19.952Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/publications/posts/1/index.html</loc>
-    <lastmod>2026-12-23T23:40:51.933Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/cv/cv.html</loc>
-    <lastmod>2026-12-24T12:17:12.057Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/about/about.html</loc>
-    <lastmod>2026-12-24T12:17:12.061Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/contact/contact.html</loc>
-    <lastmod>2026-12-24T02:52:36.633Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/index.html</loc>
-    <lastmod>2026-12-24T02:52:36.632Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/publications/publications.html</loc>
+    <loc>https://lanholeto.github.io/teaching/teaching.html</loc>
     <lastmod>2026-12-24T11:58:57.660Z</lastmod>
-  </url>
-  <url>
-    <loc>https://lanholeto.github.io/science/clonostachys-tick-fungus/index.html</loc>
-    <lastmod>2026-12-24T02:53:01.134Z</lastmod>
   </url>
   <url>
     <loc>https://lanholeto.github.io/science/jambu-plant/index.html</loc>
     <lastmod>2026-12-24T02:52:36.638Z</lastmod>
   </url>
   <url>
-    <loc>https://lanholeto.github.io/teaching/teaching.html</loc>
+    <loc>https://lanholeto.github.io/science/clonostachys-tick-fungus/index.html</loc>
+    <lastmod>2026-12-24T02:53:01.134Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/publications/publications.html</loc>
     <lastmod>2026-12-24T11:58:57.660Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/index.html</loc>
+    <lastmod>2026-12-24T02:52:36.632Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/contact/contact.html</loc>
+    <lastmod>2026-12-24T02:52:36.633Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/about/about.html</loc>
+    <lastmod>2026-12-24T12:17:12.061Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/cv/cv.html</loc>
+    <lastmod>2026-12-24T12:28:30.976Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/publications/posts/1/index.html</loc>
+    <lastmod>2026-12-23T23:40:51.933Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/research/research.html</loc>
+    <lastmod>2026-12-24T02:53:19.952Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/science/how-repellents-work/index.html</loc>
+    <lastmod>2026-12-24T02:52:36.638Z</lastmod>
+  </url>
+  <url>
+    <loc>https://lanholeto.github.io/science/science.html</loc>
+    <lastmod>2026-12-24T02:52:36.637Z</lastmod>
   </url>
 </urlset>

@@ -1,29 +1,33 @@
-# Courses and certificates. Shown on "Talks and training"; items with `cv: true` also go on the CV and its PDF.
+# Courses and certificates. Shown on the CV page and its PDF.
 # To add one: copy a block, paste it at the top, change the text, then render the site.
 #   area: Research methods | Parasitology and control | Professional skills | General
 #   hours is optional. original = the name printed on the certificate (optional).
 
-- {title: "Project Management", original: "Project Management In-Person Workshop", institution: "Mitacs, Halifax, Canada", year: 2025, hours: 16, area: Professional skills, cv: true}
-- {title: "Mitacs Accelerate Program", institution: "Mitacs, Canada", year: 2024, area: Professional skills, cv: true}
-- {title: "Animal Care Training: Core and Animals Housed in Vivaria", institution: "Canadian Council on Animal Care, Acadia University, Canada", year: 2022, area: Research methods, cv: true}
-- {title: "WHMIS 2015 (Workplace Hazardous Materials Information System)", institution: "Acadia University, Canada", year: 2022, area: Professional skills, cv: true}
-- {title: "Standard First Aid, CPR Level C with AED", institution: "St. John Ambulance, Canada", year: 2022, hours: 16, area: Professional skills, cv: true}
-- {title: "Biological Control of Parasites", original: "Controle biológico de parasitos", institution: "Brazilian College of Veterinary Parasitology", year: 2021, hours: 10, area: Parasitology and control, cv: true}
-- {title: "Practical Biostatistics with R", original: "Bioestatística na Prática Utilizando o Ambiente R", institution: "Biorevisei, Brazil", year: 2020, hours: 34, area: Research methods, cv: true}
-- {title: "Tick Cell Culture: Techniques and Application in Research and Development", institution: "University of Liverpool, UK", year: 2019, hours: 21, area: Parasitology and control, cv: true}
-- {title: "Use and Handling of Laboratory Animals", original: "Capacitação no uso e manejo de animais de laboratório", institution: "University of São Paulo (USP), Brazil", year: "2018–2019", hours: 60, area: Research methods, cv: true}
-- {title: "Real-Time Quantitative PCR (qPCR): Theory and Practice", original: "Fundamentos teóricos e práticos de PCR quantitativa em tempo real", institution: "UNESP, Brazil", year: 2018, hours: 17, area: Research methods, cv: true}
-- {title: "Electron Microscopy and Cell Ultrastructure", original: "Microscopia Eletrônica e Ultraestrutura Celular", institution: "UNESP, Brazil", year: 2018, hours: 60, area: Research methods, cv: true}
-- {title: "Pathology and Microbial Control of Arthropods", original: "Patologia e Controle Microbiano de Artrópodes", institution: "University of São Paulo (ESALQ/USP), Brazil", year: 2017, hours: 120, area: Parasitology and control, cv: true}
-- {title: "Data Analysis in Ecotoxicology", original: "Análises de dados em Ecotoxicologia", institution: "UNESP, Brazil", year: 2017, hours: 30, area: Research methods, cv: true}
+- {title: "Project Management", original: "Project Management In-Person Workshop", institution: "Mitacs, Halifax, Canada", year: 2025, hours: 16, area: Professional skills}
+- {title: "Mitacs Accelerate Program", institution: "Mitacs, Canada", year: 2024, area: Professional skills}
+- {title: "Mitacs Accelerate e-Campus", institution: "Mitacs, online", year: 2024, area: Professional skills}
+- {title: "Animal Care Training: Core and Animals Housed in Vivaria", institution: "Canadian Council on Animal Care, Acadia University, Canada", year: 2022, area: Research methods}
+- {title: "WHMIS 2015 (Workplace Hazardous Materials Information System)", institution: "Acadia University, Canada", year: 2022, area: Professional skills}
+- {title: "Standard First Aid, CPR Level C with AED", institution: "St. John Ambulance, Canada", year: 2022, hours: 16, area: Professional skills}
+- {title: "Biological Control of Parasites", original: "Controle biológico de parasitos", institution: "Brazilian College of Veterinary Parasitology", year: 2021, hours: 10, area: Parasitology and control}
+- {title: "Practical Biostatistics with R", original: "Bioestatística na Prática Utilizando o Ambiente R", institution: "Biorevisei, Brazil", year: 2020, hours: 34, area: Research methods}
+- {title: "Spotted Fever in the State of São Paulo: Myths and Truths (lecture)", original: "Febre maculosa no Estado de São Paulo: mitos e verdades", institution: "Online, Brazil", year: 2020, hours: 2.5, area: Parasitology and control}
+- {title: "Tick Cell Culture: Techniques and Application in Research and Development", institution: "Tick Cell Biobank, University of Liverpool, held at Fiocruz, Rio de Janeiro, Brazil", year: 2019, hours: 21, area: Parasitology and control}
+- {title: "EF SET English Certificate, 67/100 (C1 Advanced)", institution: "EF SET, online", year: 2019, area: Professional skills}
+- {title: "Use and Handling of Laboratory Animals", original: "Capacitação no uso e manejo de animais de laboratório", institution: "University of São Paulo (USP), Brazil", year: "2018–2019", hours: 60, area: Research methods}
+- {title: "Real-Time Quantitative PCR (qPCR): Theory and Practice", original: "Fundamentos teóricos e práticos de PCR quantitativa em tempo real", institution: "UNESP, Brazil", year: 2018, hours: 17, area: Research methods}
+- {title: "Electron Microscopy and Cell Ultrastructure", original: "Microscopia Eletrônica e Ultraestrutura Celular", institution: "UNESP, Brazil", year: 2018, hours: 60, area: Research methods}
+- {title: "Pathology and Microbial Control of Arthropods", original: "Patologia e Controle Microbiano de Artrópodes", institution: "University of São Paulo (ESALQ/USP), Brazil", year: 2017, hours: 120, area: Parasitology and control}
+- {title: "Data Analysis in Ecotoxicology", original: "Análises de dados em Ecotoxicologia", institution: "UNESP, Brazil", year: 2017, hours: 30, area: Research methods}
 - {title: "XV International Course on Environmental Law", original: "XV Curso Internacional de Direito Ambiental", institution: "UNIMEP, Brazil", year: 2017, hours: 9, area: Professional skills}
 - {title: "XIV International Course on Environmental Law", original: "XIV Curso Internacional de Direito Ambiental", institution: "UNIMEP, Brazil", year: 2016, hours: 9, area: Professional skills}
-- {title: "Recombinant Protein Expression: From Gene to Biotechnological Product", original: "Expressão de proteínas recombinantes: do gene ao produto biotecnológico", institution: "UNESP, Brazil", year: 2016, hours: 40, area: Research methods, cv: true}
-- {title: "Microscopy: Basic and Advanced Techniques", original: "Microscopia - Técnicas Básicas e Avançadas", institution: "TOXOPAT Science & Safety, Brazil", year: 2016, hours: 22, area: Research methods, cv: true}
+- {title: "Recombinant Protein Expression: From Gene to Biotechnological Product", original: "Expressão de proteínas recombinantes: do gene ao produto biotecnológico", institution: "UNESP, Brazil", year: 2016, hours: 40, area: Research methods}
+- {title: "Microscopy: Basic and Advanced Techniques", original: "Microscopia - Técnicas Básicas e Avançadas", institution: "TOXOPAT Science & Safety, Brazil", year: 2016, hours: 22, area: Research methods}
 - {title: "Fundamentals of Histology and Light Microscopy", original: "Fundamentos da histologia e da microscopia de luz", institution: "UNESP, Brazil", year: 2016, hours: 15, area: Research methods}
 - {title: "Bioinformatics", original: "Bioinformática", institution: "Center for Nuclear Energy in Agriculture (CENA/USP), Brazil", year: 2016, hours: 4, area: Research methods}
-- {title: "IELTS Preparation Course", original: "Curso de inglês preparatório para exame IELTS", institution: "UNESP, Brazil", year: 2016, hours: 24, area: Professional skills}
+- {title: "IELTS Preparation Course", original: "Curso de inglês preparatório para exame IELTS", institution: "UNESP and British Council, Brazil", year: 2016, hours: 24, area: Professional skills}
 - {title: "The Four Steps of the Lattes CV", original: "Os quatro passos do Currículo Lattes", institution: "UNESP, Brazil", year: 2015, hours: 1.5, area: Professional skills}
+- {title: "English Course, Level 3", institution: "My English Online, Brazil", year: 2015, hours: 60, area: Professional skills}
 - {title: "Bioinformatics", original: "Bioinformática", institution: "UNESP, Brazil", year: 2015, hours: 4, area: Research methods}
 - {title: "Scientific Writing", original: "Comunicação Científica Escrita", institution: "UNESP, Brazil", year: 2012, hours: 8, area: Professional skills}
 - {title: "3D Tools for the Study of Tumour Cells", original: "Ferramentas 3D Para Estudo de Células Tumorais", institution: "UNESP, Brazil", year: 2012, hours: 8, area: Research methods}

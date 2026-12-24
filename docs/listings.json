@@ -1,14 +1,8 @@
 [
   {
-    "listing": "/training/training.html",
-    "items": []
-  },
-  {
-    "listing": "/science/science.html",
+    "listing": "/publications/publications.html",
     "items": [
-      "/science/clonostachys-tick-fungus/index.html",
-      "/science/how-repellents-work/index.html",
-      "/science/jambu-plant/index.html"
+      "/publications/publications.html"
     ]
   },
   {
@@ -20,9 +14,11 @@
     ]
   },
   {
-    "listing": "/publications/publications.html",
+    "listing": "/science/science.html",
     "items": [
-      "/publications/publications.html"
+      "/science/clonostachys-tick-fungus/index.html",
+      "/science/how-repellents-work/index.html",
+      "/science/jambu-plant/index.html"
     ]
   }
 ]
