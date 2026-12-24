@@ -73,6 +73,7 @@ Cell and molecular biologist specializing in tick biology and control. Experienc
 
 ## Grants and fellowships
 
+- **Mitacs Accelerate** IT37536, postdoctoral internship with AtlanTick, 2024–2026.
 - **Canadian Lyme Disease Foundation (CanLyme)**, 2024–2025. Entomopathogenic fungus *Clonostachys rosea* as a novel tick biocontrol agent against *Ixodes scapularis* and *Dermacentor variabilis*. CAD 30,000.
 - **FAPESP** 2021/10004-0, research internship abroad, 2022–2023. Nanotechnology applied for the development of botanical acaricides and repellents against ticks.
 - **FAPESP** 2019/20185-1, postdoctoral fellowship, 2020–2023. Antiparasitic and antimicrobial activity of spilanthol.

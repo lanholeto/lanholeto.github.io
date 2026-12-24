@@ -10,7 +10,7 @@ page-layout: full
 :::: {.g-col-12 .g-col-md-8}
 [I fell in love with ticks as an undergraduate in Brazil. I have been trying to outsmart them ever since.]{.lead-text}
 
-I am a cell and molecular biologist trained in the toxicology, parasitology and morphology of arthropods that matter to human and animal health. Today I manage the laboratory at the [Canadian Tick Research & Innovation Centre](https://faraonelab.github.io/ctric/) (CTRIC) at Acadia University, in Wolfville, Nova Scotia. I joined Acadia in 2022 as a postdoctoral researcher in [Dr. Nicoletta Faraone's lab](https://faraonelab.github.io/).
+I am a cell and molecular biologist trained in the toxicology, parasitology and morphology of arthropods that matter to human and animal health. Today I manage the laboratory at the [Canadian Tick Research & Innovation Centre](https://faraonelab.github.io/ctric/) (CTRIC) at Acadia University, in Wolfville, Nova Scotia. Before that I was a postdoctoral researcher in [Dr. Nicoletta Faraone's lab](https://faraonelab.github.io/) at Acadia, from 2022 to March 2026.
 
 My work follows an idea from the bench to the field: find a promising plant compound or microorganism, understand what it does to a tick's cells, organs and behaviour, and help turn it into something people and farmers can use. That means bringing together biology, chemistry, microscopy, nanotechnology and regulation, and working with people from all of them.
 
