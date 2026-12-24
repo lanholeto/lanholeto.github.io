@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-subtitle: "Journal articles, book chapters, theses and preprints, searchable by type and topic."
+subtitle: "Journal articles, book chapters and theses, searchable by type and topic."
 description-meta: "Peer-reviewed articles, book chapters and other publications by Luís Adriano Anholeto."
 aliases:
   - /publications/index.html

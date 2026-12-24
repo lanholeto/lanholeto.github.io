@@ -1,7 +1,7 @@
 ```{=html}
 <%
 const md = s => String(s || '').replace(/\*(.+?)\*/g, '<em>$1</em>');
-const kinds = [['article','Journal articles'],['chapter','Book chapters'],['thesis','Theses'],['preprint','Preprints'],['other','Other']];
+const kinds = [['article','Journal articles'],['chapter','Book chapters'],['thesis','Theses'],['preprint','Preprints'],['other','Other']].filter(([k]) => items.some(i => i.kind === k));
 const topics = [...new Set(items.flatMap(i => i.categories || []))].sort();
 %>
 <div class="filters" id="pub-filters" hidden>

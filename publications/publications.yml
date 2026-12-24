@@ -566,33 +566,3 @@
   journal: "BSc honours thesis, São Paulo State University (UNESP), Rio Claro (in Portuguese)"
   details: ""
   categories: ["Morphology & microscopy"]
-
-- title: "Acaricidal compounds for *Amblyomma sculptum* control (Brazilian spotted fever agent): An *in vitro* and semi-field comparative study with *Rhipicephalus microplus*"
-  path: https://doi.org/10.2139/ssrn.5649553
-  date: 2025-01-01
-  kind: preprint
-  authors: "Chagas ACS, Sousa GA, Kapritchkoff RTI, Anholeto LA, Santos LAL, Castro VL, Barion-Júnior W, Minho AP"
-  journal: "SSRN"
-  details: "later published in Veterinary Parasitology, 2026"
-  doi: 10.2139/ssrn.5649553
-  categories: ["Livestock parasites"]
-
-- title: "Effect of *Tagetes minuta* essential oil on the central nervous system (synganglion) of unfed *Rhipicephalus sanguineus* sensu lato ticks"
-  path: https://doi.org/10.21203/rs.3.rs-2223090/v1
-  date: 2022-06-01
-  kind: preprint
-  authors: "Cepeda DF, Ascari J, Oliveira MS, Antonioli G, Barcellos T, Anholeto LA, Nunes PH"
-  journal: "Research Square"
-  details: "later published in Experimental and Applied Acarology, 2023"
-  doi: 10.21203/rs.3.rs-2223090/v1
-  categories: ["Plant-based control", "Morphology & microscopy"]
-
-- title: "Investigating the Benefits of Target Selective Treatment by Average Daily Weight Gain Against Gastrointestinal Nematodes in Morada Nova Lambs"
-  path: https://doi.org/10.21203/rs.3.rs-1499122/v1
-  date: 2022-01-01
-  kind: preprint
-  authors: "Santos IB, Anholeto LA, Sousa GA, Nucci AS, Gainza YA, Figueiredo A, Santos LAL, Minho AP, Barioni-Junior W, Esteves SN, Niciura SCM, Chagas ACS"
-  journal: "Research Square"
-  details: "later published in Parasitology Research, 2022"
-  doi: 10.21203/rs.3.rs-1499122/v1
-  categories: ["Livestock parasites"]
