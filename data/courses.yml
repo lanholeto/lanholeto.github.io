@@ -5,6 +5,8 @@
 
 - {title: "Project Management", original: "Project Management In-Person Workshop", institution: "Mitacs, Halifax, Canada", year: 2025, hours: 16, area: Professional skills, cv: true}
 - {title: "Mitacs Accelerate Program", institution: "Mitacs, Canada", year: 2024, area: Professional skills, cv: true}
+- {title: "Animal Care Training: Core and Animals Housed in Vivaria", institution: "Canadian Council on Animal Care, Acadia University, Canada", year: 2022, area: Research methods, cv: true}
+- {title: "WHMIS 2015 (Workplace Hazardous Materials Information System)", institution: "Acadia University, Canada", year: 2022, area: Professional skills, cv: true}
 - {title: "Standard First Aid, CPR Level C with AED", institution: "St. John Ambulance, Canada", year: 2022, hours: 16, area: Professional skills, cv: true}
 - {title: "Biological Control of Parasites", original: "Controle biológico de parasitos", institution: "Brazilian College of Veterinary Parasitology", year: 2021, hours: 10, area: Parasitology and control, cv: true}
 - {title: "Practical Biostatistics with R", original: "Bioestatística na Prática Utilizando o Ambiente R", institution: "Biorevisei, Brazil", year: 2020, hours: 34, area: Research methods, cv: true}

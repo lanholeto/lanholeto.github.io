@@ -1,5 +1,7 @@
 - Project Management. Mitacs, Halifax, Canada, 2025 (16 hours).
 - Mitacs Accelerate Program. Mitacs, Canada, 2024.
+- Animal Care Training: Core and Animals Housed in Vivaria. Canadian Council on Animal Care, Acadia University, Canada, 2022.
+- WHMIS 2015 (Workplace Hazardous Materials Information System). Acadia University, Canada, 2022.
 - Standard First Aid, CPR Level C with AED. St. John Ambulance, Canada, 2022 (16 hours).
 - Biological Control of Parasites. Brazilian College of Veterinary Parasitology, 2021 (10 hours).
 - Practical Biostatistics with R. Biorevisei, Brazil, 2020 (34 hours).
