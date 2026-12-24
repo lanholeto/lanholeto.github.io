@@ -1,10 +1,14 @@
 ---
 title: "Research"
 subtitle: "Ticks spread disease to people, pets and livestock, and they are becoming resistant to the chemicals used against them. I look for alternatives that work, and I study how they work."
-description-meta: "Plant-based repellents and acaricides, fungal biocontrol, tick sensory biology, and tick cells and microscopy."
+description-meta: "Tick pathogen testing by real-time PCR, plant-based repellents and acaricides, fungal biocontrol, tick sensory biology, and tick cells and microscopy."
 toc: true
 toc-title: "Research themes"
 ---
+
+## Tick pathogen testing
+
+A tick bite matters most when the tick is carrying something. I test ticks for pathogens using real-time PCR: I extract the genetic material from the tick, then look for sequences that belong to the pathogen. The result shows whether that tick was carrying it.
 
 ## Natural repellents and acaricides
 
@@ -42,7 +46,7 @@ I also work with tick cell cultures, which let us study ticks and the microbes t
 **Bioassays:** immersion, repellency arena and Y-tube tests, human trials.
 **Chemistry and formulation:** HPLC, GC-MS, nanoparticle analysis, spray-drying and freeze-drying.
 **Microscopy:** histology, histochemistry, immunohistochemistry, confocal, SEM and TEM.
-**Cell and molecular biology:** tick and mammalian cell culture, DNA and RNA extraction, PCR, qPCR.
+**Cell and molecular biology:** tick and mammalian cell culture, DNA and RNA extraction, PCR, real-time PCR (qPCR) for tick pathogen testing.
 **Data:** R, GraphPad Prism, SPSS, MedCalc, ImageJ.
 
 ## Funding

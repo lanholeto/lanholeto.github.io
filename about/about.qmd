@@ -14,6 +14,8 @@ I am a cell and molecular biologist trained in the toxicology, parasitology and 
 
 My work follows an idea from the bench to the field: find a promising plant compound or microorganism, understand what it does to a tick's cells, organs and behaviour, and help turn it into something people and farmers can use. That means bringing together biology, chemistry, microscopy, nanotechnology and regulation, and working with people from all of them.
 
+I also test ticks for pathogens using real-time PCR.
+
 I care about a One Health approach. Ticks move between wildlife, livestock, pets and people, and their range is growing as the climate warms. Controlling them should not come at the cost of the environment.
 ::::
 

@@ -37,7 +37,7 @@ listing:
 
 [Lab Manager, Canadian Tick Research & Innovation Centre, Acadia University]{.role}
 
-I am a cell and molecular biologist working on better ways to control ticks and prevent the diseases they carry. I develop plant-based repellents and acaricides, study fungi that kill ticks, and look at how ticks sense the world around them.
+I am a cell and molecular biologist working on better ways to control ticks and prevent the diseases they carry. I develop plant-based repellents and acaricides, study fungi that kill ticks, and test ticks for pathogens using real-time PCR.
 
 ::: {.actions}
 [Get in touch](contact/contact.qmd){.cta .solid} [See my CV](cv/cv.qmd){.cta}
@@ -58,6 +58,10 @@ I am a cell and molecular biologist working on better ways to control ticks and 
 ## What I work on
 
 :::: {.themes}
+### Tick pathogen testing
+
+Ticks can carry the microbes that cause disease in people and animals. I test ticks for these pathogens using real-time PCR, which detects a pathogen's genetic material inside the tick.
+
 ### Natural repellents and acaricides
 
 Turning plant compounds into products that work. Our lemon eucalyptus fabric spray kept repelling blacklegged ticks for days after treatment, in the lab and in human trials.

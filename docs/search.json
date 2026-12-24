@@ -81,14 +81,21 @@
     "href": "research/research.html",
     "title": "Research",
     "section": "",
-    "text": "Plants have been defending themselves against arthropods for a very long time. I test what they make (essential oils, extracts and single molecules) against ticks, then work on formulations that keep those compounds stable and effective.\n\nFabric spray. With an industry partner, we tested a spray based on lemon eucalyptus oil. In arena tests it repelled every tick for up to three days on cotton, and in human trials repellency against blacklegged ticks stayed above 95% for up to a week. Read the paper.\nOil mixtures. Mixing essential oils does not always help. We mapped which combinations work together against blacklegged ticks and which get in each other’s way. Read the paper.\nJambu and spilanthol. My PhD showed how an extract of the Amazonian herb jambu (Acmella oleracea) damages tick reproductive organs. At Embrapa, with chemists in Brazil, we moved on to a synthetic derivative of its active molecule. This work also led to an acaricidal and repellent nanoemulsion (Brazilian patent BR 10 2022 017075-4, granted in 2026 to Embrapa and Unicamp).\nNanotechnology. We packaged acaricides in zein nanoparticles, made from a corn protein, aiming for a lower-impact way to control cattle ticks."
+    "text": "A tick bite matters most when the tick is carrying something. I test ticks for pathogens using real-time PCR: I extract the genetic material from the tick, then look for sequences that belong to the pathogen. The result shows whether that tick was carrying it."
+  },
+  {
+    "objectID": "research/research.html#tick-pathogen-testing",
+    "href": "research/research.html#tick-pathogen-testing",
+    "title": "Research",
+    "section": "",
+    "text": "A tick bite matters most when the tick is carrying something. I test ticks for pathogens using real-time PCR: I extract the genetic material from the tick, then look for sequences that belong to the pathogen. The result shows whether that tick was carrying it."
   },
   {
     "objectID": "research/research.html#natural-repellents-and-acaricides",
     "href": "research/research.html#natural-repellents-and-acaricides",
     "title": "Research",
-    "section": "",
-    "text": "Plants have been defending themselves against arthropods for a very long time. I test what they make (essential oils, extracts and single molecules) against ticks, then work on formulations that keep those compounds stable and effective.\n\nFabric spray. With an industry partner, we tested a spray based on lemon eucalyptus oil. In arena tests it repelled every tick for up to three days on cotton, and in human trials repellency against blacklegged ticks stayed above 95% for up to a week. Read the paper.\nOil mixtures. Mixing essential oils does not always help. We mapped which combinations work together against blacklegged ticks and which get in each other’s way. Read the paper.\nJambu and spilanthol. My PhD showed how an extract of the Amazonian herb jambu (Acmella oleracea) damages tick reproductive organs. At Embrapa, with chemists in Brazil, we moved on to a synthetic derivative of its active molecule. This work also led to an acaricidal and repellent nanoemulsion (Brazilian patent BR 10 2022 017075-4, granted in 2026 to Embrapa and Unicamp).\nNanotechnology. We packaged acaricides in zein nanoparticles, made from a corn protein, aiming for a lower-impact way to control cattle ticks."
+    "section": "Natural repellents and acaricides",
+    "text": "Natural repellents and acaricides\nPlants have been defending themselves against arthropods for a very long time. I test what they make (essential oils, extracts and single molecules) against ticks, then work on formulations that keep those compounds stable and effective.\n\nFabric spray. With an industry partner, we tested a spray based on lemon eucalyptus oil. In arena tests it repelled every tick for up to three days on cotton, and in human trials repellency against blacklegged ticks stayed above 95% for up to a week. Read the paper.\nOil mixtures. Mixing essential oils does not always help. We mapped which combinations work together against blacklegged ticks and which get in each other’s way. Read the paper.\nJambu and spilanthol. My PhD showed how an extract of the Amazonian herb jambu (Acmella oleracea) damages tick reproductive organs. At Embrapa, with chemists in Brazil, we moved on to a synthetic derivative of its active molecule. This work also led to an acaricidal and repellent nanoemulsion (Brazilian patent BR 10 2022 017075-4, granted in 2026 to Embrapa and Unicamp).\nNanotechnology. We packaged acaricides in zein nanoparticles, made from a corn protein, aiming for a lower-impact way to control cattle ticks."
   },
   {
     "objectID": "research/research.html#fungi-that-kill-ticks",
@@ -116,7 +123,7 @@
     "href": "research/research.html#methods",
     "title": "Research",
     "section": "Methods",
-    "text": "Methods\nBioassays: immersion, repellency arena and Y-tube tests, human trials. Chemistry and formulation: HPLC, GC-MS, nanoparticle analysis, spray-drying and freeze-drying. Microscopy: histology, histochemistry, immunohistochemistry, confocal, SEM and TEM. Cell and molecular biology: tick and mammalian cell culture, DNA and RNA extraction, PCR, qPCR. Data: R, GraphPad Prism, SPSS, MedCalc, ImageJ."
+    "text": "Methods\nBioassays: immersion, repellency arena and Y-tube tests, human trials. Chemistry and formulation: HPLC, GC-MS, nanoparticle analysis, spray-drying and freeze-drying. Microscopy: histology, histochemistry, immunohistochemistry, confocal, SEM and TEM. Cell and molecular biology: tick and mammalian cell culture, DNA and RNA extraction, PCR, real-time PCR (qPCR) for tick pathogen testing. Data: R, GraphPad Prism, SPSS, MedCalc, ImageJ."
   },
   {
     "objectID": "research/research.html#funding",
@@ -151,7 +158,7 @@
     "href": "cv/cv.html",
     "title": "Curriculum vitae",
     "section": "",
-    "text": "Download as PDF\nCell and molecular biologist specializing in tick biology and control. Experience across academia, public research and industry in developing and testing plant-based repellents and acaricides, fungal biocontrol, nanoformulation, tick electrophysiology, microscopy and tick cell culture."
+    "text": "Download as PDF\nCell and molecular biologist specializing in tick biology and control. Experience across academia, public research and industry in developing and testing plant-based repellents and acaricides, fungal biocontrol, nanoformulation, tick electrophysiology, microscopy and tick cell culture. Tests ticks for pathogens using real-time PCR."
   },
   {
     "objectID": "cv/cv.html#appointments",
@@ -263,7 +270,7 @@
     "href": "about/about.html",
     "title": "About me",
     "section": "",
-    "text": "I fell in love with ticks as an undergraduate in Brazil. I have been trying to outsmart them ever since.\nI am a cell and molecular biologist trained in the toxicology, parasitology and morphology of arthropods that matter to human and animal health. Today I manage the laboratory at the Canadian Tick Research & Innovation Centre (CTRIC) at Acadia University, in Wolfville, Nova Scotia. Before that I was a postdoctoral fellow in Dr. Nicoletta Faraone’s lab at Acadia, from 2022 to March 2026.\nMy work follows an idea from the bench to the field: find a promising plant compound or microorganism, understand what it does to a tick’s cells, organs and behaviour, and help turn it into something people and farmers can use. That means bringing together biology, chemistry, microscopy, nanotechnology and regulation, and working with people from all of them.\nI care about a One Health approach. Ticks move between wildlife, livestock, pets and people, and their range is growing as the climate warms. Controlling them should not come at the cost of the environment."
+    "text": "I fell in love with ticks as an undergraduate in Brazil. I have been trying to outsmart them ever since.\nI am a cell and molecular biologist trained in the toxicology, parasitology and morphology of arthropods that matter to human and animal health. Today I manage the laboratory at the Canadian Tick Research & Innovation Centre (CTRIC) at Acadia University, in Wolfville, Nova Scotia. Before that I was a postdoctoral fellow in Dr. Nicoletta Faraone’s lab at Acadia, from 2022 to March 2026.\nMy work follows an idea from the bench to the field: find a promising plant compound or microorganism, understand what it does to a tick’s cells, organs and behaviour, and help turn it into something people and farmers can use. That means bringing together biology, chemistry, microscopy, nanotechnology and regulation, and working with people from all of them.\nI also test ticks for pathogens using real-time PCR.\nI care about a One Health approach. Ticks move between wildlife, livestock, pets and people, and their range is growing as the climate warms. Controlling them should not come at the cost of the environment."
   },
   {
     "objectID": "about/about.html#my-path",
@@ -298,7 +305,7 @@
     "href": "index.html#what-i-work-on",
     "title": "Luís Adriano Anholeto",
     "section": "What I work on",
-    "text": "What I work on\n\n\nNatural repellents and acaricides\nTurning plant compounds into products that work. Our lemon eucalyptus fabric spray kept repelling blacklegged ticks for days after treatment, in the lab and in human trials.\n\n\nFungi that kill ticks\nWhen ticks collected in Nova Scotia died in our lab, we found a fungus on them. That fungus, Clonostachys rosea, killed about 70% of blacklegged ticks in our tests.\n\n\nHow ticks sense us\nRecording how ticks detect odours, and how repellents interfere with that detection.\n\n\nProducts that reach people and farms\nI am a co-inventor of a nanoemulsion against cattle ticks, developed at Embrapa in Brazil (patent granted in 2026), and I have worked with companies on the data needed to register new repellents in Canada.\n\n\n\nMore about my research"
+    "text": "What I work on\n\n\nTick pathogen testing\nTicks can carry the microbes that cause disease in people and animals. I test ticks for these pathogens using real-time PCR, which detects a pathogen’s genetic material inside the tick.\n\n\nNatural repellents and acaricides\nTurning plant compounds into products that work. Our lemon eucalyptus fabric spray kept repelling blacklegged ticks for days after treatment, in the lab and in human trials.\n\n\nFungi that kill ticks\nWhen ticks collected in Nova Scotia died in our lab, we found a fungus on them. That fungus, Clonostachys rosea, killed about 70% of blacklegged ticks in our tests.\n\n\nHow ticks sense us\nRecording how ticks detect odours, and how repellents interfere with that detection.\n\n\nProducts that reach people and farms\nI am a co-inventor of a nanoemulsion against cattle ticks, developed at Embrapa in Brazil (patent granted in 2026), and I have worked with companies on the data needed to register new repellents in Canada.\n\n\n\nMore about my research"
   },
   {
     "objectID": "index.html#recent-papers",
