@@ -116,9 +116,9 @@ I am a co-inventor of a nanoemulsion against cattle ticks, developed at Embrapa 
 :::::::
 
 ::::: {.wrap .closing}
-## Working together
+## Get in touch
 
-I am open to research projects, product development and testing, teaching, and talks for any audience. I work in English and Portuguese, with basic Spanish.
+If you have a question about ticks, my research or one of my papers, write to me. I speak English and Portuguese, and basic Spanish.
 
 ::: {.actions}
 [Contact me](contact/contact.qmd){.cta .solid}

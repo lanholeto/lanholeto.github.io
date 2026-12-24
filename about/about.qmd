@@ -50,8 +50,8 @@ Honorary research assistant at the Tick Cell Biobank, UK, with Dr. Lesley Bell-S
 BSc, teaching degree, master's and PhD at São Paulo State University, Rio Claro, with Dr. Maria Izabel Camargo-Mathias.
 ::::
 
-## Working together
+## Get in touch
 
-I enjoy collaborations that cross disciplines, and I am open to new ones: research projects, product development and testing, teaching, and talks for any audience. I work in English and Portuguese, with basic Spanish.
+If you have a question about ticks, my research or one of my papers, write to me. I speak English and Portuguese, and basic Spanish.
 
-[Get in touch](../contact/contact.qmd){.cta .solid}
+[Contact me](../contact/contact.qmd){.cta .solid}
