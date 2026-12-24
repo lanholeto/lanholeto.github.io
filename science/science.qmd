@@ -1,6 +1,6 @@
 ---
-title: "Science for everyone"
-subtitle: "Short, plain-language stories about ticks and the research behind them."
+title: "Science communication"
+subtitle: "Plain-language summaries of published research, written for readers outside the field."
 description-meta: "Plain-language articles about ticks, repellents and tick control."
 author: ""
 listing:
@@ -17,5 +17,5 @@ listing:
 :::
 
 ::: {.note}
-Worried about a tick bite? This site shares research, not medical advice. Please see a health professional or the [Government of Canada's Lyme disease pages](https://www.canada.ca/en/public-health/services/diseases/lyme-disease.html).
+This site presents research and does not offer medical advice. If you are concerned about a tick bite, please consult a health professional or the [Government of Canada's Lyme disease pages](https://www.canada.ca/en/public-health/services/diseases/lyme-disease.html).
 :::

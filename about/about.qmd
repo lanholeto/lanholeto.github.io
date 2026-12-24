@@ -8,15 +8,13 @@ page-layout: full
 
 ::::: {.grid}
 :::: {.g-col-12 .g-col-md-8}
-[I fell in love with ticks as an undergraduate in Brazil. I have been trying to outsmart them ever since.]{.lead-text}
+[I began studying ticks as an undergraduate in Brazil, and they have been at the centre of my research ever since.]{.lead-text}
 
-I am a cell and molecular biologist trained in the toxicology, parasitology and morphology of arthropods that matter to human and animal health. Today I manage the laboratory at the [Canadian Tick Research & Innovation Centre](https://faraonelab.github.io/ctric/) (CTRIC) at Acadia University, in Wolfville, Nova Scotia. Before that I was a postdoctoral fellow in [Dr. Nicoletta Faraone's lab](https://faraonelab.github.io/) at Acadia, from 2022 to March 2026.
+I am a cell and molecular biologist with training in the toxicology, parasitology and morphology of arthropods of medical and veterinary importance. I manage the laboratory of the [Canadian Tick Research & Innovation Centre](https://faraonelab.github.io/ctric/) (CTRIC) at Acadia University in Wolfville, Nova Scotia, where my work includes screening ticks for pathogens by real-time PCR. From 2022 to March 2026 I was a postdoctoral fellow in [Dr. Nicoletta Faraone's laboratory](https://faraonelab.github.io/), also at Acadia.
 
-My work follows an idea from the bench to the field: find a promising plant compound or microorganism, understand what it does to a tick's cells, organs and behaviour, and help turn it into something people and farmers can use. That means bringing together biology, chemistry, microscopy, nanotechnology and regulation, and working with people from all of them.
+My research examines how plant-derived compounds and microorganisms affect ticks, from cellular damage to changes in behaviour, and how those effects can be turned into reliable control products. It draws on microscopy, analytical chemistry, electrophysiology and nanotechnology, and I have worked with chemists, veterinary parasitologists and industry partners to carry it out.
 
-I also test ticks for pathogens using real-time PCR.
-
-I care about a One Health approach. Ticks move between wildlife, livestock, pets and people, and their range is growing as the climate warms. Controlling them should not come at the cost of the environment.
+I approach this work from a One Health perspective. Ticks move between wildlife, livestock, companion animals and people, and their range in Canada is expanding as the climate warms. Effective control has to protect human and animal health without adding to the environmental burden of synthetic acaricides.
 ::::
 
 :::: {.g-col-8 .g-col-md-4 .about-photo}
@@ -24,36 +22,36 @@ I care about a One Health approach. Ticks move between wildlife, livestock, pets
 ::::
 :::::
 
-## My path
+## Career
 
 :::: {.rows}
 ### 2026 to now: CTRIC
 
-Lab manager of the Canadian Tick Research & Innovation Centre, a new facility at Acadia University for rearing and studying ticks.
+Lab Manager, Canadian Tick Research & Innovation Centre, a new facility at Acadia University for rearing and studying ticks. Laboratory operations and pathogen testing.
 
 ### 2022 to 2026: Acadia
 
-Postdoctoral fellow in Wolfville, Canada. Plant-based repellents, tick-killing fungi, and the tick's sense of smell.
+Postdoctoral Fellow, Department of Chemistry. Plant-based repellents, entomopathogenic fungi and tick chemosensation.
 
 ### 2020 to 2023: Embrapa
 
-Postdoctoral fellow at the Brazilian Agricultural Research Corporation in São Carlos. Led the project behind a nanoemulsion for controlling cattle ticks, patented in Brazil in 2026.
+Postdoctoral Fellow, Brazilian Agricultural Research Corporation, São Carlos. Led the project that produced an acaricidal and repellent nanoemulsion, patented in Brazil in 2026.
 
 ### 2020: Eurofins
 
-Analytical services specialist in Rio Claro, Brazil, reporting environmental analyses under ISO/IEC 17025.
+Analytical Services Specialist, Rio Claro, Brazil. Environmental analyses reported under ISO/IEC 17025.
 
 ### 2018 to 2019: University of Liverpool
 
-Honorary research assistant at the Tick Cell Biobank, UK, with Dr. Lesley Bell-Sakyi. Testing a plant compound on tick cells resistant to acaricides.
+Honorary Research Assistant, Tick Cell Biobank, UK, with Dr. Lesley Bell-Sakyi. Activity of spilanthol against acaricide-resistant tick cell lines.
 
 ### 2008 to 2019: UNESP
 
-BSc, teaching degree, master's and PhD at São Paulo State University, Rio Claro, with Dr. Maria Izabel Camargo-Mathias.
+BSc, Licentiate, master's and PhD at São Paulo State University, Rio Claro, Brazil. Graduate research supervised by Dr. Maria Izabel Camargo-Mathias.
 ::::
 
-## Get in touch
+## Contact
 
-If you have a question about ticks, my research or one of my papers, write to me. I speak English and Portuguese, and basic Spanish.
+I welcome enquiries about my research, my publications and tick biology. I speak English and Portuguese, and basic Spanish.
 
-[Contact me](../contact/contact.qmd){.cta .solid}
+[Contact details](../contact/contact.qmd){.cta .solid}

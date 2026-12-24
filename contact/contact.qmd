@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-subtitle: "Questions about ticks, my research or one of my papers are always welcome."
+subtitle: "I welcome enquiries about my research, my publications and tick biology."
 description-meta: "How to reach Luís Adriano Anholeto."
 aliases:
   - /contact/index.html
@@ -10,7 +10,7 @@ aliases:
 
 **Office:** Department of Chemistry, Acadia University, Wolfville, Nova Scotia, Canada
 
-## Find me online
+## Academic and professional profiles
 
 - [LinkedIn](https://www.linkedin.com/in/lanholeto)
 - [ORCID](https://orcid.org/0000-0001-8712-2630)

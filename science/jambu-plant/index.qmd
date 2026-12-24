@@ -1,27 +1,25 @@
 ---
-title: "From the kitchen to the cattle: the plant that numbs your tongue and harms ticks"
-description: "Jambu makes your mouth tingle in a famous Amazonian soup. I spent my PhD studying what it does to ticks."
+title: "Jambu: from Amazonian cuisine to tick control"
+description: "The compound that gives an Amazonian herb its numbing effect also damages the reproductive organs of ticks."
 date: 2026-12-15
 order: 3
 ---
 
-If you visit the north of Brazil, try *tacacá*. It is a hot soup with a leafy green called jambu (*Acmella oleracea*), and within seconds your mouth starts to tingle and go numb. The molecule behind that feeling is called spilanthol.
+*Tacacá*, a traditional soup from northern Brazil, is served with a leafy herb called jambu (*Acmella oleracea*) that makes the mouth tingle and go numb. The molecule responsible for this effect is spilanthol.
 
 ![Jambu (*Acmella oleracea*).](../../publications/posts/1/jambu.jpg){fig-alt="Flower heads of the jambu plant."}
 
-It turns out that ticks do not enjoy it either.
+Jambu extract is also toxic to ticks, and that effect was the subject of my PhD.
 
 ## Looking inside the tick
 
-During my PhD I exposed ticks to an extract of jambu and then studied their organs under the microscope. The egg cells of treated females were misshapen and disorganized, full of empty spaces, with less of the yolk that feeds an embryo. The youngest egg cells were hit hardest.
+I exposed ticks to an extract of jambu and examined their organs under the microscope. The egg cells of treated females were misshapen and disorganized, full of empty spaces, with less of the yolk that feeds an embryo. The youngest egg cells were the most affected.
 
-In other words, the extract can harm the cells that would become the next generation of ticks.
+The extract therefore acts on the cells that would give rise to the next generation of ticks.
 
 ## From plant to product
 
-A plant extract is a starting point. The next step is a product that behaves the same way every time. At Embrapa, in Brazil, we worked with chemists on a lab-made version of the active molecule, and on nanotechnology to deliver it. That work led to a nanoemulsion against ticks, patented in Brazil in 2026.
-
-The story starts in a bowl of soup and ends, we hope, with farmers better able to protect their animals.
+The composition of a plant extract varies, whereas a commercial product has to perform consistently. At Embrapa, in Brazil, we worked with chemists on a synthetic version of the active molecule and on nanotechnology to deliver it. That work led to a nanoemulsion against ticks, patented in Brazil in 2026.
 
 ::: {.note}
 **The studies:** [Jambu extract and tick ovaries](https://doi.org/10.1002/jemt.23145), *Microscopy Research and Technique*, 2018. [Synthetic spilanthol derivative](https://doi.org/10.1016/j.vetpar.2024.110137), *Veterinary Parasitology*, 2024.

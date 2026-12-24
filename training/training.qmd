@@ -14,7 +14,7 @@ listing:
 
 ## Presentations
 
-Titles are in the language in which the work was presented.
+Titles are given in the language of presentation.
 
 ::: {#talks}
 :::

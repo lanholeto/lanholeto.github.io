@@ -9,7 +9,7 @@ project:
 website:
   title: "Luís Adriano Anholeto"
   site-url: https://lanholeto.github.io
-  description: "Tick biologist developing natural and biological ways to control ticks and prevent tick-borne disease."
+  description: "Cell and molecular biologist working on tick biology, natural and biological tick control, and pathogen detection."
   favicon: img/icons8-human.svg
   image: img/luis-lab.jpg
   open-graph:
@@ -33,7 +33,7 @@ website:
       - href: teaching/teaching.qmd
         text: Teaching
       - href: science/science.qmd
-        text: Science for everyone
+        text: Science communication
       - href: training/training.qmd
         text: Talks & training
       - href: cv/cv.qmd

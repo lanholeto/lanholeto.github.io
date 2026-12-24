@@ -1,36 +1,36 @@
 ---
 title: "Teaching and outreach"
-subtitle: "I teach science by starting with a question, then letting students find out for themselves."
+subtitle: "My teaching is inquiry-based: students begin with a question and build the concepts from their own observations."
 description-meta: "Teaching, mentoring and science outreach by Luís Adriano Anholeto."
 toc: true
 toc-depth: 2
 ---
 
-## My teaching philosophy
+## Teaching philosophy
 
-One day I took a biology class outside to collect water from an artificial lake. Back in the lab, everyone put a drop of their own sample under the microscope. I asked questions before I explained anything. From one drop of water we got to biodiversity, ecology, cells and even the physics of how a microscope forms an image. Later they wrote it all up like a short scientific paper, about organisms they had chosen themselves.
+In one of my biology classes, students collected water from an artificial lake and examined their own samples under the microscope. I opened with questions and introduced the concepts only afterwards. A single drop of water led us to biodiversity, ecology, cell structure and the physics of image formation. Students chose which organisms to study and reported their methods and results in the format of a scientific paper.
 
-I have taught many kinds of classes since I started, and that is still how I want them to feel. People are curious by nature. My job is to give that curiosity something to work on, and to hold back the explanation until someone needs it.
+That class represents how I approach teaching. Students are curious by nature, and scientific inquiry gives that curiosity a method. When an explanation answers a question they have already asked, they tend to understand it better and to remember it.
 
-### Learning by doing
+### Learning through practice
 
-I know this works because it worked on me. As an undergraduate I went on field courses in the Atlantic Forest, the Cerrado and the Pantanal, and those trips had a big influence on what I did next in my career. So I put as much practical work into a course as I can.
+My own training shaped this view. As an undergraduate I took research-based field courses in the Atlantic Forest, the Cerrado and the Pantanal, and they strongly influenced my choice of career. I therefore give laboratory and field work a central place in my courses, and ask students to collect, analyse and interpret their own data.
 
-### When it gets hard
+### Supporting students through difficulty
 
-Histology can be frustrating at first. Every slide looks like the same pink and purple blur. In one lab the students were getting stuck and frustrated, so I stopped the class, gathered everyone around a single slide and worked through it with them, one feature at a time. They practised on simpler slides before moving on to the difficult ones, and by the end they were much more comfortable. I would rather slow down for a while than lose people for the rest of the term.
+Some subjects are demanding at first, and histology is a good example. In one laboratory session, students were struggling to identify structures and becoming frustrated. I paused the class, worked through a shared slide with the whole group, one feature at a time, and had them practise on simpler sections before returning to the complex ones. By the end of the session they were working with much more confidence. Experiences like this have taught me to adjust the pace of a class to what students actually understand.
 
-People also learn at different speeds and show what they know in different ways. Some speak up in a discussion, and others do their best thinking in writing or at the bench. I mix group work, seminars, essays and lab work so that everyone gets a fair chance, and I ask students what is working while there is still time to change it.
+Students also differ in how quickly they learn and in how they best demonstrate what they know. I combine group work, seminars, written assignments and practical assessment, and I ask for feedback during the course, while there is still time to act on it.
 
-### In the lab
+### Mentoring in research
 
-Mentoring is teaching too, only slower and closer. I agree on clear goals and deadlines with each student, then I try to find out what they actually care about. I want them to feel safe asking a basic question, disagreeing with me or telling me an experiment went wrong. If they leave able to work and think without me, I have done my part.
+I consider mentoring an extension of teaching. With each student I agree on clear goals, expectations and deadlines, and I try to understand what motivates them. I want the laboratory to be a place where people can ask basic questions, disagree with me and report a failed experiment without hesitation. My aim is for them to leave as independent researchers.
 
-### Who gets to do science
+### Access to science
 
-I trained as a school teacher as well as a biologist, and I believe education changes people's lives. It should not depend on where someone went to school. That is why I started [First Steps in Science](#first-steps-in-science), which brought public high school students into our university labs.
+I hold a teaching degree as well as a doctorate, and I am convinced that education changes lives. Access to it should not depend on the school a person attended. This conviction led me to found [First Steps in Science](#first-steps-in-science), a programme that brought public high school students into university laboratories.
 
-**Subjects I teach:** cell and molecular biology, histology and histochemistry, parasitology, developmental biology, and microscopy.
+**Teaching areas:** cell and molecular biology, histology and histochemistry, parasitology, developmental biology, and microscopy.
 
 ## Courses
 
@@ -41,7 +41,7 @@ I trained as a school teacher as well as a biologist, and I believe education ch
 
 ### 2022 to 2026: Guest lecturer
 
-**Alternative Control of Cattle and Sheep Parasites**, graduate programme in Veterinary Sciences, UNESP Jaboticabal. One lecture every year on tick morphology, electrophysiology and, in 2026, how ticks sense odours.
+**Alternative Control of Cattle and Sheep Parasites**, graduate programme in Veterinary Sciences, UNESP Jaboticabal. Annual lecture on tick morphology and electrophysiology, extended in 2026 to chemosensation.
 
 ### 2014 to 2016: Teaching assistant
 
@@ -51,28 +51,28 @@ I trained as a school teacher as well as a biologist, and I believe education ch
 
 **Practical Training in Histology** (2019), **Biological Control of Pests and Vectors of Zoonoses** (2018), **Cells Up Close** (2017), **Unity and Diversity** (2016) and **Fundamentals of Histology and Light Microscopy** (2016), UNESP. In 2018 I also gave technical training to the staff of the UNESP Office of Research.
 
-### 2015 and 2019: School students
+### 2015 and 2019: High school classes
 
 **The Microscope as a Tool for Studying the Cell** (2019) and **Fundamentals of Cell Biology and Microscopy** (2015), classes for high school students visiting UNESP.
 ::::
 
-## Students I have mentored
+## Student supervision
 
 - **Master's:** Melissa Carolina Pereira, UNESP, 2021 (co-advisor)
 - **Undergraduate, Acadia University (co-supervisor):** Jaclyn Delahunt, Creighton Jarvis, Kennedy Jefferson, Leilia Fraser, Bronwyn Naugler, Sophia Blanchard
 - **Undergraduate, UNESP:** Thais Scopinho Ceccato, honours thesis, 2021 (co-advisor)
 - **High school:** three public school students on research internships, 2018 to 2019
 
-Several of them are co-authors on [our papers](../publications/publications.qmd).
+Several of these students are co-authors on [peer-reviewed publications](../publications/publications.qmd).
 
-I have also served on examination committees for undergraduate, master's and doctoral students in Brazil.
+I have also served on undergraduate, master's and doctoral examination committees in Brazil.
 
 ## First Steps in Science
 
-I am the founder of *Primeiros Passos na Ciência* (First Steps in Science), which I organized in 2016 and 2017. Graduate students at UNESP worked with a public high school in Rio Claro to bring its students into the daily life of a university laboratory, where they learned the scientific method by using it.
+I founded *Primeiros Passos na Ciência* (First Steps in Science) at UNESP and organized its 2016 and 2017 editions. In partnership with a public high school in Rio Claro, graduate students hosted its pupils in university laboratories, where they learned the scientific method by applying it.
 
-We described what we learned in a [paper on breaking social barriers](https://doi.org/10.36661/2358-0399.2020v11i1.10768) between universities and public schools (in Portuguese).
+The programme and its results are described in a [peer-reviewed article](https://doi.org/10.36661/2358-0399.2020v11i1.10768) on reducing social barriers between universities and public schools (in Portuguese).
 
-## Invite me
+## Public talks
 
-I am happy to talk about ticks, microscopy or life as a scientist with schools, community groups, farmers and the media. [Send me a message](../contact/contact.qmd).
+I give talks on ticks, microscopy and scientific careers to schools, community groups, producers and the media. Requests can be sent through the [contact page](../contact/contact.qmd).

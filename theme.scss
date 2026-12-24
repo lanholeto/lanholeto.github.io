@@ -83,7 +83,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 
 .themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
 .themes > section, .themes > div { background: $main-soft; border-radius: $radius; padding: 1.4rem 1.5rem; }
-.themes > :first-child:nth-last-child(odd) { grid-column: 1 / -1; }   // odd number of cards: the first one fills the row
 .themes h3 { margin: 0 0 .5rem; color: $main-deep; font-size: 1.22rem; }
 .themes p:last-child { margin-bottom: 0; }
 

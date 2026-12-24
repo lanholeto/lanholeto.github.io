@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-subtitle: "Journal articles, book chapters, theses and more. Titles link to the paper."
+subtitle: "Journal articles, book chapters, theses and preprints, searchable by type and topic."
 description-meta: "Peer-reviewed articles, book chapters and other publications by Luís Adriano Anholeto."
 aliases:
   - /publications/index.html
@@ -18,7 +18,7 @@ listing:
   field-required: [title]
 ---
 
-You can also find my work on [Google Scholar](https://scholar.google.com/citations?user=dlkP2zUAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-8712-2630). If you cannot open a paper, [write to me](../contact/contact.qmd) and I will gladly send you a copy.
+My publications are also indexed on [Google Scholar](https://scholar.google.com/citations?user=dlkP2zUAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-8712-2630). Copies of articles that are not open access are available [on request](../contact/contact.qmd).
 
 **Patent.** Pastre JC, Rodrigues RAF, Chagas ACS, Anholeto LA, Correa DS, Santos DM, Rodrigues MVN, Brancaglion GA, Oliveira ASS, Brito ES, Canuto KM, Alves TC, Minho AP, Castro KNC. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp. Brazilian patent BR 10 2022 017075-4, granted in March 2026. International application [PCT/BR2023/050285](https://bv.fapesp.br/en/papi-nuplitec/1537/nanoemulsao-acaricida-e-repelente).
 

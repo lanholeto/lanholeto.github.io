@@ -37,10 +37,10 @@ listing:
 
 [Lab Manager, Canadian Tick Research & Innovation Centre, Acadia University]{.role}
 
-I am a cell and molecular biologist working on better ways to control ticks and prevent the diseases they carry. I develop plant-based repellents and acaricides, study fungi that kill ticks, and test ticks for pathogens using real-time PCR.
+I am a cell and molecular biologist specializing in tick biology, from the pathogens ticks carry to the tools we use to control them. My research covers plant-based repellents and acaricides, biological control with entomopathogenic fungi, and the sensory biology of host-seeking.
 
 ::: {.actions}
-[Get in touch](contact/contact.qmd){.cta .solid} [See my CV](cv/cv.qmd){.cta}
+[Contact](contact/contact.qmd){.cta .solid} [Curriculum vitae](cv/cv.qmd){.cta}
 :::
 
 ::: {.profiles}
@@ -55,32 +55,28 @@ I am a cell and molecular biologist working on better ways to control ticks and 
 :::::::
 
 ::::: {.wrap}
-## What I work on
+## Research areas
 
 :::: {.themes}
-### Tick pathogen testing
+### Botanical repellents and acaricides
 
-Ticks can carry the microbes that cause disease in people and animals. I test ticks for these pathogens using real-time PCR, which detects a pathogen's genetic material inside the tick.
+Plant-derived compounds, evaluated in bioassays and human trials and formulated for practical use. This work includes a lemon eucalyptus fabric spray and an acaricidal nanoemulsion patented in Brazil in 2026.
 
-### Natural repellents and acaricides
+### Biological control
 
-Turning plant compounds into products that work. Our lemon eucalyptus fabric spray kept repelling blacklegged ticks for days after treatment, in the lab and in human trials.
+Entomopathogenic fungi as an alternative to synthetic acaricides. We isolated *Clonostachys rosea* from field-collected ticks in Nova Scotia; in laboratory assays it killed about 70% of female blacklegged ticks within 14 days.
 
-### Fungi that kill ticks
+### Sensory biology and host-seeking
 
-When ticks collected in Nova Scotia died in our lab, we found a fungus on them. That fungus, *Clonostachys rosea*, killed about 70% of blacklegged ticks in our tests.
+Electrophysiology and behavioural assays that show how ticks detect host odours, and how repellents disrupt that detection.
 
-### How ticks sense us
+### Pathogen detection
 
-Recording how ticks detect odours, and how repellents interfere with that detection.
-
-### Products that reach people and farms
-
-I am a co-inventor of a nanoemulsion against cattle ticks, developed at Embrapa in Brazil (patent granted in 2026), and I have worked with companies on the data needed to register new repellents in Canada.
+The risk posed by a tick depends on what it carries. I screen ticks for pathogens by real-time PCR, which links our work on tick biology and control to tick-borne disease.
 ::::
 
 ::: {.actions}
-[More about my research](research/research.qmd){.cta}
+[Research in detail](research/research.qmd){.cta}
 :::
 :::::
 
@@ -97,7 +93,7 @@ I am a co-inventor of a nanoemulsion against cattle ticks, developed at Embrapa 
 :::::
 
 ::::: {}
-## In the news
+## Media coverage
 
 ::: {#news}
 :::
@@ -111,7 +107,7 @@ I am a co-inventor of a nanoemulsion against cattle ticks, developed at Embrapa 
 ::::
 
 :::: {}
-## Science for everyone
+## Science communication
 
 ::: {#stories}
 :::
@@ -120,11 +116,11 @@ I am a co-inventor of a nanoemulsion against cattle ticks, developed at Embrapa 
 :::::::
 
 ::::: {.wrap .closing}
-## Get in touch
+## Contact
 
-If you have a question about ticks, my research or one of my papers, write to me. I speak English and Portuguese, and basic Spanish.
+I welcome enquiries about my research, my publications and tick biology, in English or Portuguese.
 
 ::: {.actions}
-[Contact me](contact/contact.qmd){.cta .solid}
+[Contact details](contact/contact.qmd){.cta .solid}
 :::
 :::::

@@ -8,7 +8,7 @@
 <title>Luís Adriano Anholeto</title>
 <link>https://lanholeto.github.io/science/science.html</link>
 <atom:link href="https://lanholeto.github.io/science/science.xml" rel="self" type="application/rss+xml"/>
-<description>Tick biologist developing natural and biological ways to control ticks and prevent tick-borne disease.</description>
+<description>Cell and molecular biologist working on tick biology, natural and biological tick control, and pathogen detection.</description>
 <image>
 <url>https://lanholeto.github.io/img/luis-lab.jpg</url>
 <title>Luís Adriano Anholeto</title>
@@ -17,7 +17,7 @@
 <generator>quarto-1.8.26</generator>
 <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>The fungus that was killing our ticks</title>
+  <title>A naturally occurring fungus that kills ticks</title>
   <dc:creator>Luís Adriano Anholeto</dc:creator>
   <link>https://lanholeto.github.io/science/clonostachys-tick-fungus/</link>
   <description><![CDATA[ 
@@ -25,21 +25,21 @@
 
 
 
-<p>In the spring of 2023 we were collecting ticks in Nova Scotia the usual way: dragging a piece of cloth through the vegetation and picking off whatever grabbed on. Back in the lab, some of those ticks died, and some had a fungus growing on them.</p>
-<section id="finding-the-culprit" class="level2">
-<h2 class="anchored" data-anchor-id="finding-the-culprit">Finding the culprit</h2>
-<p>We isolated the fungus, grew it on its own, and identified it by its shape and its DNA. It was <em>Clonostachys rosea</em>, a common soil fungus.</p>
-<p>Finding a fungus on a dead tick does not prove that the fungus killed it. So we ran the test in reverse. We took healthy ticks reared in the lab, exposed them to the fungus’s spores, and waited.</p>
-<p>After 14 days, the fungus had killed about <strong>70% of the blacklegged ticks</strong>, the species that carries Lyme disease here, and about <strong>30% of the American dog ticks</strong>. The fungus damaged their bodies too: claws and legs came off, and the outer shell lost its integrity.</p>
+<p>In the spring of 2023 we collected ticks in Nova Scotia by dragging, a standard method in which a cloth is pulled through vegetation and the ticks that attach to it are removed. Some of those ticks later died in the laboratory, and some had a fungus growing on them.</p>
+<section id="identifying-the-cause" class="level2">
+<h2 class="anchored" data-anchor-id="identifying-the-cause">Identifying the cause</h2>
+<p>We isolated the fungus in pure culture and identified it from its morphology and DNA as <em>Clonostachys rosea</em>, a common soil fungus.</p>
+<p>A fungus growing on a dead tick may have arrived after the tick died. To establish whether it was the cause, we exposed healthy, laboratory-reared ticks to its spores and monitored their survival.</p>
+<p>After 14 days, the fungus had killed about <strong>70% of the blacklegged ticks</strong>, the species that carries Lyme disease here, and about <strong>30% of the American dog ticks</strong>. Infected ticks also showed physical damage, including the loss of claws and legs and a weakened outer cuticle.</p>
 </section>
 <section id="why-it-matters" class="level2">
 <h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
-<p>Most tick control relies on synthetic chemicals, which can harm other species, and ticks can become resistant to them. A fungus that already occurs naturally in Nova Scotia could become another tool.</p>
+<p>Most tick control relies on synthetic chemicals, which can harm other species, and ticks can become resistant to them. A fungus that already occurs naturally in Nova Scotia could complement existing methods.</p>
 </section>
-<section id="what-we-do-not-know-yet" class="level2">
-<h2 class="anchored" data-anchor-id="what-we-do-not-know-yet">What we do not know yet</h2>
-<p>This was a laboratory study. We still need to learn how well the fungus works outdoors, how best to apply it, and whether it affects insects we want to keep. No single method will get rid of ticks. Several methods together could make a real difference.</p>
-<p>Until then, the best protection is still simple: use a repellent, and check your skin, clothes and shoes after being outside.</p>
+<section id="open-questions" class="level2">
+<h2 class="anchored" data-anchor-id="open-questions">Open questions</h2>
+<p>This was a laboratory study. Further work is needed to determine how the fungus performs outdoors, how it should be applied, and whether it affects beneficial insects. Tick control is likely to depend on several methods used together.</p>
+<p>In the meantime, the most effective protection is to use a repellent and to check skin, clothing and shoes after time outdoors.</p>
 <div class="note">
 <p><strong>The study:</strong> Anholeto LA, Jarvis CM, Ferguson L, Faraone N. <em>Ticks and Tick-borne Diseases</em>, 2026. <a href="https://doi.org/10.1016/j.ttbdis.2025.102599">Free to read</a>. Funded by the Canadian Lyme Disease Foundation.</p>
 <p><strong>In the news:</strong> <a href="https://www.cbc.ca/news/canada/nova-scotia/fungus-to-help-with-tick-control-1.7567273">CBC News, June 2025</a>.</p>
@@ -53,7 +53,7 @@
   <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>How do you hide from a tick? Block its sense of smell</title>
+  <title>How repellents interfere with a tick’s sense of smell</title>
   <dc:creator>Luís Adriano Anholeto</dc:creator>
   <link>https://lanholeto.github.io/science/how-repellents-work/</link>
   <description><![CDATA[ 
@@ -61,21 +61,21 @@
 
 
 
-<p>A tick cannot jump or fly. It climbs a blade of grass, holds out its front legs, and waits. Those legs carry its version of a nose: sensory organs that pick up heat, moisture and the odours animals give off.</p>
-<p>So if you want to keep a tick away, its sense of smell is a good place to start.</p>
-<section id="listening-to-a-ticks-nose" class="level2">
-<h2 class="anchored" data-anchor-id="listening-to-a-ticks-nose">Listening to a tick’s nose</h2>
-<p>We used a technique called electrophysiology, which measures the tiny electrical signals a sensory organ produces when it detects an odour. First we gave blacklegged ticks butyric acid, an odour given off by animals that ticks are drawn to, and then measured what changed when a repellent was present.</p>
+<p>Ticks cannot jump or fly. They climb vegetation, extend their front legs and wait for a host to pass. Those legs carry sensory organs that detect heat, moisture and the odours that animals release.</p>
+<p>This makes the sense of smell a logical target for repellents.</p>
+<section id="measuring-the-response" class="level2">
+<h2 class="anchored" data-anchor-id="measuring-the-response">Measuring the response</h2>
+<p>We used electrophysiology, a technique that records the small electrical signals a sensory organ produces when it detects an odour. We exposed blacklegged ticks to butyric acid, an animal odour that attracts them, and measured how the signal changed when a repellent was present.</p>
 <p>With DEET, lemongrass oil, or two of lemongrass oil’s ingredients (citral and geraniol) in the air, the ticks’ ability to detect butyric acid dropped significantly.</p>
-<p>Then we let ticks choose a path in a Y-shaped tube. The result agreed: exposed to a repellent, they responded less to the attractive odour.</p>
+<p>Behavioural tests in a Y-shaped tube, where ticks choose between two paths, supported this result: ticks exposed to a repellent responded less to the attractive odour.</p>
 </section>
-<section id="does-infection-change-anything" class="level2">
-<h2 class="anchored" data-anchor-id="does-infection-change-anything">Does infection change anything?</h2>
-<p>We also tested wild ticks for the microbes that cause diseases such as Lyme. Infection made no significant difference to how they searched for a host.</p>
+<section id="the-role-of-infection" class="level2">
+<h2 class="anchored" data-anchor-id="the-role-of-infection">The role of infection</h2>
+<p>We also tested field-collected ticks for the pathogens that cause diseases such as Lyme disease. Infection had no significant effect on how they searched for a host.</p>
 </section>
 <section id="why-it-matters" class="level2">
 <h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
-<p>If we know <em>how</em> a repellent works, we can look for better ones on purpose. And it shows that a plant oil can act on the same sense as DEET, which helps when people ask us for natural options. Natural does not automatically mean effective, or safe, so every product still has to be tested.</p>
+<p>Knowing how a repellent works makes it possible to search for better ones systematically. The study also shows that a plant oil can act on the same sense as DEET, which is relevant to the growing interest in natural products. A natural origin does not guarantee efficacy or safety, so each product still has to be tested.</p>
 <div class="note">
 <p><strong>The study:</strong> Gaudet K, Anholeto LA, Hillier NK, Faraone N. <em>Current Research in Insect Science</em>, 2024. <a href="https://doi.org/10.1016/j.cris.2024.100096">Free to read</a>.</p>
 </div>
@@ -88,7 +88,7 @@
   <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>From the kitchen to the cattle: the plant that numbs your tongue and harms ticks</title>
+  <title>Jambu: from Amazonian cuisine to tick control</title>
   <dc:creator>Luís Adriano Anholeto</dc:creator>
   <link>https://lanholeto.github.io/science/jambu-plant/</link>
   <description><![CDATA[ 
@@ -96,23 +96,22 @@
 
 
 
-<p>If you visit the north of Brazil, try <em>tacacá</em>. It is a hot soup with a leafy green called jambu (<em>Acmella oleracea</em>), and within seconds your mouth starts to tingle and go numb. The molecule behind that feeling is called spilanthol.</p>
+<p><em>Tacacá</em>, a traditional soup from northern Brazil, is served with a leafy herb called jambu (<em>Acmella oleracea</em>) that makes the mouth tingle and go numb. The molecule responsible for this effect is spilanthol.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="https://lanholeto.github.io/publications/posts/1/jambu.jpg" class="img-fluid figure-img" alt="Flower heads of the jambu plant."></p>
 <figcaption>Jambu (<em>Acmella oleracea</em>).</figcaption>
 </figure>
 </div>
-<p>It turns out that ticks do not enjoy it either.</p>
+<p>Jambu extract is also toxic to ticks, and that effect was the subject of my PhD.</p>
 <section id="looking-inside-the-tick" class="level2">
 <h2 class="anchored" data-anchor-id="looking-inside-the-tick">Looking inside the tick</h2>
-<p>During my PhD I exposed ticks to an extract of jambu and then studied their organs under the microscope. The egg cells of treated females were misshapen and disorganized, full of empty spaces, with less of the yolk that feeds an embryo. The youngest egg cells were hit hardest.</p>
-<p>In other words, the extract can harm the cells that would become the next generation of ticks.</p>
+<p>I exposed ticks to an extract of jambu and examined their organs under the microscope. The egg cells of treated females were misshapen and disorganized, full of empty spaces, with less of the yolk that feeds an embryo. The youngest egg cells were the most affected.</p>
+<p>The extract therefore acts on the cells that would give rise to the next generation of ticks.</p>
 </section>
 <section id="from-plant-to-product" class="level2">
 <h2 class="anchored" data-anchor-id="from-plant-to-product">From plant to product</h2>
-<p>A plant extract is a starting point. The next step is a product that behaves the same way every time. At Embrapa, in Brazil, we worked with chemists on a lab-made version of the active molecule, and on nanotechnology to deliver it. That work led to a nanoemulsion against ticks, patented in Brazil in 2026.</p>
-<p>The story starts in a bowl of soup and ends, we hope, with farmers better able to protect their animals.</p>
+<p>The composition of a plant extract varies, whereas a commercial product has to perform consistently. At Embrapa, in Brazil, we worked with chemists on a synthetic version of the active molecule and on nanotechnology to deliver it. That work led to a nanoemulsion against ticks, patented in Brazil in 2026.</p>
 <div class="note">
 <p><strong>The studies:</strong> <a href="https://doi.org/10.1002/jemt.23145">Jambu extract and tick ovaries</a>, <em>Microscopy Research and Technique</em>, 2018. <a href="https://doi.org/10.1016/j.vetpar.2024.110137">Synthetic spilanthol derivative</a>, <em>Veterinary Parasitology</em>, 2024.</p>
 </div>

@@ -1,53 +1,55 @@
 ---
 title: "Research"
-subtitle: "Ticks spread disease to people, pets and livestock, and they are becoming resistant to the chemicals used against them. I look for alternatives that work, and I study how they work."
-description-meta: "Tick pathogen testing by real-time PCR, plant-based repellents and acaricides, fungal biocontrol, tick sensory biology, and tick cells and microscopy."
+subtitle: "Ticks transmit disease to people, companion animals and livestock, and resistance to synthetic acaricides is increasing. My research develops alternatives and investigates the mechanisms by which they act."
+description-meta: "Plant-based repellents and acaricides, biological control, tick sensory biology, pathogen detection by real-time PCR, and tick cell biology and microscopy."
 toc: true
 toc-title: "Research themes"
 ---
 
-## Tick pathogen testing
+## Botanical repellents and acaricides
 
-A tick bite matters most when the tick is carrying something. I test ticks for pathogens using real-time PCR: I extract the genetic material from the tick, then look for sequences that belong to the pathogen. The result shows whether that tick was carrying it.
+Plants produce a wide range of compounds that act on arthropods. I evaluate essential oils, extracts and purified molecules against ticks, and work on formulations that improve their stability and duration of action.
 
-## Natural repellents and acaricides
+- **Fabric spray.** With an industry partner, we evaluated a formulation based on lemon eucalyptus oil. On treated cotton it repelled all ticks for up to three days in arena bioassays, and in human trials repellency against blacklegged ticks remained above 95% for up to one week. [Journal of Medical Entomology, 2026](https://doi.org/10.1093/jme/tjag011).
+- **Essential oil mixtures.** Combining oils can increase or reduce their efficacy. We characterized the interactions between essential oils in binary mixtures against blacklegged ticks. [Ticks and Tick-borne Diseases, 2024](https://doi.org/10.1016/j.ttbdis.2024.102309).
+- **Jambu and spilanthol.** My doctoral research described how an extract of *Acmella oleracea* damages the reproductive organs of *Amblyomma cajennense*. At Embrapa we extended this work to a [synthetic derivative](https://doi.org/10.1016/j.vetpar.2024.110137) of spilanthol, its active molecule, and to an acaricidal and repellent nanoemulsion (Brazilian patent BR 10 2022 017075-4, granted in 2026 to Embrapa and Unicamp).
+- **Nanoformulation.** We encapsulated acaricides in [zein nanoparticles](https://doi.org/10.1016/j.vetpar.2023.109918), a carrier derived from maize protein, for the control of cattle ticks.
 
-Plants have been defending themselves against arthropods for a very long time. I test what they make (essential oils, extracts and single molecules) against ticks, then work on formulations that keep those compounds stable and effective.
+## Biological control
 
-- **Fabric spray.** With an industry partner, we tested a spray based on lemon eucalyptus oil. In arena tests it repelled every tick for up to three days on cotton, and in human trials repellency against blacklegged ticks stayed above 95% for up to a week. [Read the paper](https://doi.org/10.1093/jme/tjag011).
-- **Oil mixtures.** Mixing essential oils does not always help. We mapped which combinations work together against blacklegged ticks and which get in each other's way. [Read the paper](https://doi.org/10.1016/j.ttbdis.2024.102309).
-- **Jambu and spilanthol.** My PhD showed how an extract of the Amazonian herb jambu (*Acmella oleracea*) damages tick reproductive organs. At Embrapa, with chemists in Brazil, we moved on to a [synthetic derivative](https://doi.org/10.1016/j.vetpar.2024.110137) of its active molecule. This work also led to an acaricidal and repellent nanoemulsion (Brazilian patent BR 10 2022 017075-4, granted in 2026 to Embrapa and Unicamp).
-- **Nanotechnology.** We packaged acaricides in [zein nanoparticles](https://doi.org/10.1016/j.vetpar.2023.109918), made from a corn protein, aiming for a lower-impact way to control cattle ticks.
+In 2023 we isolated the fungus *Clonostachys rosea* from dead ticks collected in Nova Scotia and assessed its pathogenicity to healthy ticks. After 14 days, mortality reached about 70% in female blacklegged ticks (*Ixodes scapularis*) and 30% in American dog ticks (*Dermacentor variabilis*).
 
-## Fungi that kill ticks
+Because the fungus occurs naturally in the region, it is a promising candidate for local biological control. Its performance under field conditions and its effects on non-target species remain to be determined. The project was funded by the Canadian Lyme Disease Foundation.
 
-In 2023 we isolated a fungus, *Clonostachys rosea*, from dead ticks collected in Nova Scotia, and tested it on healthy ticks. After 14 days it had killed about 70% of female blacklegged ticks (*Ixodes scapularis*) and 30% of American dog ticks (*Dermacentor variabilis*).
+[Ticks and Tick-borne Diseases, 2026](https://doi.org/10.1016/j.ttbdis.2025.102599) · [Plain-language summary](../science/clonostachys-tick-fungus/index.qmd)
 
-Because the fungus occurs naturally in Nova Scotia, it is a promising candidate for biological control here. There is more to learn first, including how it affects other species. The project was funded by the Canadian Lyme Disease Foundation.
+## Sensory biology and host-seeking
 
-[Read the paper](https://doi.org/10.1016/j.ttbdis.2025.102599) or the [plain-language version](../science/clonostachys-tick-fungus/index.qmd).
+Ticks locate their hosts largely through chemical cues. We use electrophysiology to record the responses of their sensory organs to odours, and behavioural assays to determine whether those responses change what the tick does.
 
-## How ticks sense the world
+This approach showed that DEET, lemongrass oil and two of its constituents inhibit the detection of butyric acid, a host odour, in blacklegged ticks. Identifying the mechanism behind repellency allows new repellents to be selected on a rational basis.
 
-Ticks find us largely by smell. Using electrophysiology, we record the response of their sensory organs to odours, then watch how they behave when given a choice.
+[Current Research in Insect Science, 2024](https://doi.org/10.1016/j.cris.2024.100096) · [Plain-language summary](../science/how-repellents-work/index.qmd)
 
-We found that DEET, lemongrass oil and two of its components stop blacklegged ticks from detecting butyric acid, an odour that attracts them. Whether the tick was infected made no significant difference to its host-seeking. Understanding this helps us design repellents on purpose rather than by trial and error.
+## Pathogen detection
 
-[Read the paper](https://doi.org/10.1016/j.cris.2024.100096).
+Whether a tick is infected matters to the person or animal it bites, and it also matters to the research: infection could change how a tick behaves, so it has to be measured. In the host-seeking study above, field-collected ticks were tested for pathogens, and infection status had no significant effect on their response.
 
-## Inside the tick: cells and microscopy
+Pathogen testing is now part of my work. I extract nucleic acids from ticks and screen them by real-time PCR (qPCR), a sensitive method for detecting pathogen genetic material in very small samples.
 
-To know how a treatment works, you have to look inside. I use histology, histochemistry, and confocal and electron microscopy to see what happens to ovaries, salivary glands, the gut and the nervous system after exposure.
+## Cell biology and microscopy
 
-I also work with tick cell cultures, which let us study ticks and the microbes they carry without live animals. I contributed to two new cell lines from Brazilian ticks, [*Amblyomma sculptum*](https://doi.org/10.1016/j.ttbdis.2022.101951) and [*Rhipicephalus microplus*](https://doi.org/10.1016/j.ttbdis.2021.101770), and trained at the Tick Cell Biobank in Liverpool.
+Understanding how a treatment works requires examining its effects on tissues and cells. I use histology, histochemistry, and confocal and electron microscopy to characterize changes in the ovaries, salivary glands, midgut and nervous system of treated ticks.
+
+I also work with tick cell lines, which allow ticks and the microorganisms they carry to be studied *in vitro*. I contributed to the establishment of two lines from Brazilian ticks, [*Amblyomma sculptum*](https://doi.org/10.1016/j.ttbdis.2022.101951) and [*Rhipicephalus microplus*](https://doi.org/10.1016/j.ttbdis.2021.101770), and trained at the Tick Cell Biobank, University of Liverpool.
 
 ## Methods
 
-**Bioassays:** immersion, repellency arena and Y-tube tests, human trials.
-**Chemistry and formulation:** HPLC, GC-MS, nanoparticle analysis, spray-drying and freeze-drying.
-**Microscopy:** histology, histochemistry, immunohistochemistry, confocal, SEM and TEM.
-**Cell and molecular biology:** tick and mammalian cell culture, DNA and RNA extraction, PCR, real-time PCR (qPCR) for tick pathogen testing.
-**Data:** R, GraphPad Prism, SPSS, MedCalc, ImageJ.
+- **Bioassays:** immersion, repellency arena and Y-tube tests, human trials.
+- **Chemistry and formulation:** HPLC, GC-MS, nanoparticle analysis, spray-drying and freeze-drying.
+- **Microscopy:** histology, histochemistry, immunohistochemistry, confocal, SEM and TEM.
+- **Cell and molecular biology:** tick and mammalian cell culture, DNA and RNA extraction, PCR, real-time PCR (qPCR), including pathogen detection in ticks.
+- **Data:** R, GraphPad Prism, SPSS, MedCalc, ImageJ.
 
 ## Funding
 
