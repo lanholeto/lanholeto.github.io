@@ -73,8 +73,8 @@ Cell and molecular biologist specializing in tick biology and control. Experienc
 
 ## Grants and fellowships
 
-- **Mitacs Accelerate** IT37536, postdoctoral internship with AtlanTick, 2024–2026.
-- **Canadian Lyme Disease Foundation (CanLyme)**, 2024–2025. Entomopathogenic fungus *Clonostachys rosea* as a novel tick biocontrol agent against *Ixodes scapularis* and *Dermacentor variabilis*. CAD 30,000.
+- **Mitacs Accelerate**, postdoctoral salary funding, with AtlanTick (project IT37536), 2024–2026.
+- **Canadian Lyme Disease Foundation (CanLyme)** Venture Grant, 2024–2025. Entomopathogenic fungus *Clonostachys rosea* as a novel tick biocontrol agent against *Ixodes scapularis* and *Dermacentor variabilis*. CAD 30,000.
 - **FAPESP** 2021/10004-0, research internship abroad, 2022–2023. Nanotechnology applied for the development of botanical acaricides and repellents against ticks.
 - **FAPESP** 2019/20185-1, postdoctoral fellowship, 2020–2023. Antiparasitic and antimicrobial activity of spilanthol.
 - **FAPESP** 2018/08166-9, research internship abroad, 2018–2019. *In vitro* acaricidal activity of spilanthol against tick cell lines.
@@ -84,7 +84,7 @@ Cell and molecular biologist specializing in tick biology and control. Experienc
 
 ## Research projects
 
-- NSERC Alliance grant ALLRP 586763-23, with Mitacs and AtlanTick, awarded December 2023. Acadia University, Canada. Principal investigator: Dr. Nicoletta Faraone. Role: postdoctoral researcher.
+- NSERC Alliance grant ALLRP 586763-23, with Mitacs and AtlanTick. Acadia University, Canada, 2024–2026. Principal investigator: Dr. Nicoletta Faraone. Role: postdoctoral researcher.
 - BIODEFENSE: alternative methods to control ectoparasites of veterinary interest. Embrapa, Brazil, 2019–present. Team member.
 - Parasite-host-environment approach to control anthelmintic resistance in sheep flocks. Embrapa, Brazil, 2021–2026. Team member.
 - Tick cell lines as a substrate for *Anaplasma marginale*. UNESP Jaboticabal, Brazil, 2020–2022. Collaborator.

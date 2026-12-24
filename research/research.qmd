@@ -47,9 +47,9 @@ I also work with tick cell cultures, which let us study ticks and the microbes t
 
 ## Funding
 
-- **2024–2026:** Mitacs Accelerate postdoctoral internship, with AtlanTick. IT37536.
-- **2023:** NSERC Alliance grant ALLRP 586763-23, with Mitacs and AtlanTick. Awarded to Dr. Nicoletta Faraone; I worked on the project during my postdoc.
-- **2024–2025:** *Clonostachys rosea* as a novel tick biocontrol agent. Canadian Lyme Disease Foundation (CanLyme).
+- **2024–2026:** Mitacs Accelerate, postdoctoral salary funding, with AtlanTick (project IT37536).
+- **2024–2026:** NSERC Alliance grant ALLRP 586763-23, with Mitacs and AtlanTick. Awarded to Dr. Nicoletta Faraone; I worked on the project during my postdoc.
+- **2024–2025:** *Clonostachys rosea* as a novel tick biocontrol agent. Venture Grant, Canadian Lyme Disease Foundation (CanLyme).
 - **2022–2023:** Nanotechnology for botanical acaricides and repellents. FAPESP 2021/10004-0.
 - **2020–2023:** Antiparasitic and antimicrobial activity of spilanthol. FAPESP 2019/20185-1.
 - **2018–2019:** Spilanthol against acaricide-resistant tick cell lines. FAPESP 2018/08166-9.
