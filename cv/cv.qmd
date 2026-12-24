@@ -117,6 +117,7 @@ Pastre JC, Rodrigues RAF, Chagas ACS, Anholeto LA, Correa DS, Santos DM, Rodrigu
 
 ## Selected presentations
 
+- Repellent efficacy of a novel essential oil-based fabric spray formulation against *Ixodes scapularis* and *Dermacentor variabilis* ticks in laboratory conditions and human trials. TickNet Canada Scientific Symposium, Gatineau, Canada, 2026 (poster).
 - Host volatiles and their effects on tick responses. XV Brazilian Symposium on Pharmacognosy, São Paulo, Brazil, 2025 (poster).
 - Effect of temperature and humidity on tick response to repellents and acaricides. Atlantic Canada Association of Parasitologists, Wolfville, Canada, 2024 (oral).
 - Isolation and identification of *Clonostachys rosea* from deceased ticks. 63rd Annual Meeting of the Canadian Society of Zoologists, Moncton, Canada, 2024 (poster).
@@ -136,7 +137,7 @@ The [full list of courses and certificates](https://lanholeto.github.io/training
 ## Teaching
 
 - **Instructor:** Aging and Cell Death, UNESP, 2017.
-- **Guest lecturer, graduate:** Alternative Control of Cattle and Sheep Parasites, Veterinary Sciences, UNESP Jaboticabal, 2022, 2023, 2024 and 2025.
+- **Guest lecturer, graduate:** Alternative Control of Cattle and Sheep Parasites, Veterinary Sciences, UNESP Jaboticabal, 2022 to 2026, every year.
 - **Guest lecturer, undergraduate:** Biology, Histology, Developmental Biology and Cell Biology, UNESP, 2014–2016.
 - **Teaching assistant:** Histology (2014–2016), Cell Biology (2015) and Functional Histology (2015), UNESP.
 - **Short courses and workshops:** Practical Training in Histology (2019); training for the UNESP Office of Research (2018); Biological Control Applied to Pests and Vectors of Zoonoses (2018); Cells Up Close, for high school students (2017); Unity and Diversity, for high school students (2016); Fundamentals of Histology and Light Microscopy (2016).
