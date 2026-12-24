@@ -20,7 +20,7 @@ listing:
 
 My publications are also indexed on [Google Scholar](https://scholar.google.com/citations?user=dlkP2zUAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-8712-2630). Copies of articles that are not open access are available [on request](../contact/contact.qmd).
 
-**Patent.** Pastre JC, Rodrigues RAF, Chagas ACS, Anholeto LA, Correa DS, Santos DM, Rodrigues MVN, Brancaglion GA, Oliveira ASS, Brito ES, Canuto KM, Alves TC, Minho AP, Castro KNC. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp. Brazilian patent BR 10 2022 017075-4, granted in March 2026. International application [PCT/BR2023/050285](https://bv.fapesp.br/en/papi-nuplitec/1537/nanoemulsao-acaricida-e-repelente).
+**Patent.** Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto KM, Castro KNC, Minho AP, Brito ES, Alves TC, Rodrigues RAF, Rodrigues MVN, Santos AS. *Nanoemulsão acaricida e repelente* (Acaricidal and repellent nanoemulsion). Embrapa and Unicamp. Brazilian patent BR 10 2022 017075-4, granted in March 2026. International application [PCT/BR2023/050285](https://bv.fapesp.br/en/papi-nuplitec/1537/nanoemulsao-acaricida-e-repelente).
 
 ::: {#pubs}
 :::
