@@ -10,7 +10,7 @@ page-layout: full
 :::: {.g-col-12 .g-col-md-8}
 [I began studying ticks as an undergraduate in Brazil, and they have been at the centre of my research ever since.]{.lead-text}
 
-I am a cell and molecular biologist with training in the toxicology, parasitology and morphology of arthropods of medical and veterinary importance. I manage the laboratory of the [Canadian Tick Research & Innovation Centre](https://faraonelab.github.io/ctric/) (CTRIC) at Acadia University in Wolfville, Nova Scotia, where my work includes screening ticks for pathogens by real-time PCR. From 2022 to March 2026 I was a postdoctoral fellow in [Dr. Nicoletta Faraone's laboratory](https://faraonelab.github.io/), also at Acadia.
+I am a cell and molecular biologist with training in the toxicology, parasitology and morphology of arthropods of medical and veterinary importance. I manage the laboratory of the [Canadian Tick Research & Innovation Centre](https://faraonelab.github.io/ctric/) (CTRIC) at Acadia University in Wolfville, Nova Scotia, where I maintain tick colonies by artificial feeding, optimize the feeding method, and screen ticks for pathogens by real-time PCR. From 2022 to March 2026 I was a postdoctoral fellow in [Dr. Nicoletta Faraone's laboratory](https://faraonelab.github.io/), also at Acadia.
 
 My research examines how plant-derived compounds and microorganisms affect ticks, from cellular damage to changes in behaviour, and how those effects can be turned into reliable control products. It draws on microscopy, analytical chemistry, electrophysiology and nanotechnology, and I have worked with chemists, veterinary parasitologists and industry partners to carry it out.
 
@@ -27,7 +27,7 @@ I approach this work from a One Health perspective. Ticks move between wildlife,
 :::: {.rows}
 ### 2026 to now: CTRIC
 
-Lab Manager, Canadian Tick Research & Innovation Centre, a new facility at Acadia University for rearing and studying ticks. Laboratory operations and pathogen testing.
+Lab Manager, Canadian Tick Research & Innovation Centre, a new facility at Acadia University for rearing and studying ticks. Laboratory operations, tick colonies maintained by artificial feeding, and pathogen testing.
 
 ### 2022 to 2026: Acadia
 
