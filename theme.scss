@@ -118,7 +118,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visibl
 .entry-meta strong { color: $ink; }
 .badge-kind { display: inline-block; background: $main-soft; color: $main-deep; border-radius: 5px; padding: .05rem .5rem; font-size: .82rem; font-weight: 600; margin-right: .5rem; }
 
-#posts .entry:first-child { border-top: 0; }
+#listing-posts .entry:first-child { border-top: 0; padding-top: 0; }   // the title block already draws a line
 
 // Filters
 .filters { background: $main-soft; border-radius: $radius; padding: 1.1rem 1.2rem; margin: 1.5rem 0 1.2rem; }
