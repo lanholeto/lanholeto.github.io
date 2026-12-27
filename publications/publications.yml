@@ -1,6 +1,6 @@
 # Publication list for the website AND the CV.
 # To add a paper: copy one block, paste it at the top, change the text, then render the site.
-#   kind: article | chapter | other | thesis | preprint      topics: shown as filters on the Publications page
+#   kind: article | chapter | patent | other | thesis | preprint      topics: shown as filters on the Publications page
 #   *asterisks* make species names italic. `date` controls the order (newest first).
 
 - title: "The Combined Effect of the Association of Extractives from *Schinus lentiscifolius* on the Fungus *Beauveria bassiana* Against the Tick *Rhipicephalus microplus*"
@@ -511,6 +511,15 @@
   journal: "Saúde do Ensino à Pesquisa (Editora Pasteur)"
   details: "1: 307–316"
   categories: ["Morphology & microscopy"]
+
+- title: "Acaricidal and repellent nanoemulsion (*Nanoemulsão acaricida e repelente*)"
+  path: https://bv.fapesp.br/en/papi-nuplitec/1537/nanoemulsao-acaricida-e-repelente
+  date: 2026-03-03
+  kind: patent
+  authors: "Anholeto LA, Chagas ACS, Pastre JC, Brancaglion GA, Correa DS, Santos DM, Canuto KM, Castro KNC, Minho AP, Brito ES, Alves TC, Rodrigues RAF, Rodrigues MVN, Santos AS"
+  journal: "Brazilian patent BR 10 2022 017075-4, Embrapa and Unicamp"
+  details: "granted 3 March 2026. International application PCT/BR2023/050285"
+  categories: ["Plant-based control", "Nanoformulation"]
 
 - title: "O uso de repelentes e acaricidas de origem natural contra carrapatos: uma abordagem One Health"
   path: publications.qmd

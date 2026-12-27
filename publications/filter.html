@@ -1,25 +1,50 @@
+<style>
+.chip:disabled { opacity: .45; cursor: default; }
+.chip .n { font-weight: 400; }
+#pub-clear { border: 0; background: none; padding: 0; margin-left: .5rem; font-weight: 600; text-decoration: underline; color: inherit; }
+</style>
 <script>
 (() => {
   const box = document.getElementById('pub-filters'), list = document.getElementById('pub-list');
   if (!box || !list) return;
   box.hidden = false;
-  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const rows = [...list.querySelectorAll('.entry')].map(el => ({ el, text: plain(el.textContent), kind: el.dataset.kind, topics: el.dataset.topics.split('|') }));
-  const state = { kind: '', topic: '' }, search = document.getElementById('pub-search'), count = document.getElementById('pub-count');
+  // Compare without accents, word by word, so "sao" finds "São" and "Lima" does not match inside another word.
+  const words = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  const rows = [...list.querySelectorAll('.entry')].map(el => {
+    const w = words(el.textContent);
+    if (w.includes('anholeto')) w.push('luis', 'adriano');
+    return { el, words: w, kind: el.dataset.kind, topic: el.dataset.topics.split('|') };
+  });
+  const groups = [...box.querySelectorAll('.chips')], state = { kind: '', topic: '' };
+  const search = document.getElementById('pub-search'), count = document.getElementById('pub-count'), clear = document.getElementById('pub-clear');
+  const fits = (r, group, value) => !value || (group === 'kind' ? r.kind === value : r.topic.includes(value));
   const update = () => {
-    const words = plain(search.value).split(/\s+/).filter(Boolean);
+    const query = words(search.value);
+    const found = rows.filter(r => query.every(q => r.words.some(w => w.startsWith(q))));
     let n = 0;
     for (const r of rows) {
-      const show = (!state.kind || r.kind === state.kind) && (!state.topic || r.topics.includes(state.topic)) && words.every(w => r.text.includes(w));
-      r.el.hidden = !show; r.el.style.display = show ? '' : 'none'; if (show) n++;
+      const show = found.includes(r) && fits(r, 'kind', state.kind) && fits(r, 'topic', state.topic);
+      r.el.style.display = show ? '' : 'none'; if (show) n++;
     }
-    count.textContent = n ? `Showing ${n} of ${rows.length}` : 'Nothing matches. Try another word, or set Type and Topic to All.';
+    // Each number is what a click on that button would show, given the search and the other filter.
+    for (const g of groups) {
+      const own = g.dataset.group, other = own === 'kind' ? 'topic' : 'kind';
+      for (const c of g.querySelectorAll('.chip')) {
+        const on = c.dataset.value === state[own];
+        c.setAttribute('aria-pressed', on);
+        const label = c.querySelector('.n'); if (!label) continue;
+        const k = found.filter(r => fits(r, other, state[other]) && fits(r, own, c.dataset.value)).length;
+        label.textContent = `(${k})`; c.disabled = !k && !on;
+      }
+    }
+    clear.hidden = !(query.length || state.kind || state.topic);
+    count.textContent = n ? `Showing ${n} of ${rows.length}` : 'Nothing matches this search and these filters.';
   };
-  box.querySelectorAll('.chips').forEach(g => g.addEventListener('click', e => {
+  groups.forEach(g => g.addEventListener('click', e => {
     const b = e.target.closest('.chip'); if (!b) return;
-    g.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === b));
     state[g.dataset.group] = b.dataset.value; update();
   }));
+  clear.addEventListener('click', () => { search.value = state.kind = state.topic = ''; update(); search.focus(); });
   search.addEventListener('input', update); update();
 })();
 </script>
